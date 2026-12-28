@@ -25,6 +25,7 @@ from src.config_loader import (
     load_config,
     validate_runtime_secrets,
 )
+from src.article_extractor import enrich_report_with_full_text
 from src.curator import CuratedReport, WeChatCardFields, curate_articles
 from src.dedup import (
     deduplicate_articles,
@@ -387,6 +388,12 @@ async def _build_pipeline(
     report = await curate_articles(
         dedup_result.kept,
         date_str,
+        app_config,
+        secrets,
+    )
+    report = await enrich_report_with_full_text(
+        report,
+        fetch_summary.articles,
         app_config,
         secrets,
     )

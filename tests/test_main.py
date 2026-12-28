@@ -320,8 +320,12 @@ def test_dry_run_renders_html_without_wechat_wait_or_history_write(
     async def forbid_call(*args: Any, **kwargs: Any) -> Any:
         raise AssertionError("Should not be called in --dry-run mode")
 
+    async def fake_enrich(report: CuratedReport, *args: Any, **kwargs: Any) -> CuratedReport:
+        return report
+
     monkeypatch.setattr(main_mod, "fetch_all_sources", fake_fetch)
     monkeypatch.setattr(main_mod, "curate_articles", fake_curate)
+    monkeypatch.setattr(main_mod, "enrich_report_with_full_text", fake_enrich)
     monkeypatch.setattr(main_mod, "send_daily_report", forbid_call)
     monkeypatch.setattr(main_mod, "send_alert", forbid_call)
     monkeypatch.setattr(main_mod, "poll_url_until_ready", forbid_call)
@@ -359,8 +363,12 @@ def test_build_only_and_notify_only_roundtrip(
     async def forbid_notify(*args: Any, **kwargs: Any) -> Any:
         raise AssertionError("--build-only must not poll, wait, or send WeChat")
 
+    async def fake_enrich(report: CuratedReport, *args: Any, **kwargs: Any) -> CuratedReport:
+        return report
+
     monkeypatch.setattr(main_mod, "fetch_all_sources", fake_fetch)
     monkeypatch.setattr(main_mod, "curate_articles", fake_curate)
+    monkeypatch.setattr(main_mod, "enrich_report_with_full_text", fake_enrich)
     monkeypatch.setattr(main_mod, "send_daily_report", forbid_notify)
     monkeypatch.setattr(main_mod, "poll_url_until_ready", forbid_notify)
     monkeypatch.setattr(main_mod, "wait_until_target_time", forbid_notify)

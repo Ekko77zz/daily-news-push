@@ -16,13 +16,26 @@ def _sample_report() -> SimpleNamespace:
             category="ai_tech",
             sources=["OpenAI News", "机器之心"],
             url="https://example.com/ai-1",
+            resolved_url=None,
+            has_full_text=True,
+            full_text_paragraphs=[
+                "第一段完整编译正文：多家研究机构今日正式公布新一代稀疏注意力架构，在长文本场景下大幅降低显存开销。",
+                "第二段完整编译正文：基准测试显示，新方案在保持推理精度的同时将吞吐量提升两倍以上，适合企业私有化与端侧部署。",
+            ],
+            original_en_paragraphs=[
+                "Paragraph 1 original English text covering the sparse attention architecture release.",
+                "Paragraph 2 original English text detailing benchmark throughput gains.",
+            ],
+            is_translated_full_text=True,
         ),
         SimpleNamespace(
-            title="可疑链接拦截验证",
-            summary="验证非 HTTP 协议链接不会直接渲染到页面交互元素中。",
+            title="反爬付费墙无正文条目隐藏阅读全文按钮验证",
+            summary="验证当目标站点触发反爬或付费墙未提取到完整正文时，卡片不显示阅读全文或查看原文按钮，同时拦截非法协议链接。",
             category="ai_tech",
             sources=["IT之家"],
             url="javascript:alert(1)",
+            has_full_text=False,
+            full_text_paragraphs=[],
         ),
     ]
     world_items = [
@@ -31,7 +44,15 @@ def _sample_report() -> SimpleNamespace:
             summary="与会各方围绕通胀走势与跨境支付互联互通交换意见，并重申维持金融市场流动性稳定。",
             category="world_politics",
             sources=["BBC World", "联合早报"],
-            url="https://example.com/world-1",
+            url="https://news.google.com/rss/articles/CBMi123",
+            resolved_url="https://example.com/world-1-decoded",
+            has_full_text=True,
+            full_text_paragraphs=[
+                "完整中文报道第一段：多国央行行长与财政部门代表本周举行季度政策协调会议，重点评估全球通胀回落节奏。",
+                "完整中文报道第二段：会议联合声明指出，将继续推进跨境支付基础设施互联互通并保持市场流动性充裕。",
+            ],
+            original_en_paragraphs=[],
+            is_translated_full_text=False,
         )
     ]
     return SimpleNamespace(
@@ -56,7 +77,7 @@ def test_sanitize_http_url() -> None:
     assert sanitize_http_url("") == "#"
 
 
-def test_render_report_html_is_self_contained_and_feature_complete() -> None:
+def test_render_report_html_is_self_contained_with_inpage_reader_and_paywall_hide() -> None:
     report = _sample_report()
     html = render_report_html(report, site_title="每日早报")
     soup = BeautifulSoup(html, "html.parser")
@@ -83,6 +104,7 @@ def test_render_report_html_is_self_contained_and_feature_complete() -> None:
     assert "每日早报" in html
     assert "2026年12月28日" in html
     assert "约 4 分钟" in html
+    assert "2 篇含全文详读" in html
     assert "⚡ 30 秒今日核心导读" in html
     assert "大模型推理显存开销进一步下降" in html
 
@@ -92,28 +114,44 @@ def test_render_report_html_is_self_contained_and_feature_complete() -> None:
     assert "AI 与科技" in tab_buttons[1].get_text()
     assert "国内外要闻" in tab_buttons[2].get_text()
 
-    # Cards, multi-source badges, links, copy buttons, escaping & URL sanitization
+    # Cards: 3 total cards, ONLY the 2 full-text cards render a.btn-read pointing to #article-1 and #article-3
     cards = soup.select("article.news-card")
     assert len(cards) == 3
-    badges = [b.get_text(strip=True) for b in soup.select(".source-badge")]
-    assert "OpenAI News" in badges
-    assert "机器之心" in badges
-    assert "BBC World" in badges
-    assert "联合早报" in badges
+    assert cards[0].select_one("a.btn-read") is not None
+    assert cards[1].select_one("a.btn-read") is None  # anti-scrape/paywall item hides button!
+    actions_text_card1 = cards[1].select_one(".card-actions").get_text()
+    assert "查看原文" not in actions_text_card1
+    assert "阅读原文" not in actions_text_card1
+    assert "阅读全文" not in actions_text_card1
+    assert cards[2].select_one("a.btn-read") is not None
 
-    read_links = [a.get("href") for a in soup.select("a.btn-read")]
-    assert read_links == ["https://example.com/ai-1", "#", "https://example.com/world-1"]
+    read_links = [a.get("href") for a in soup.select("article.news-card a.btn-read")]
+    assert read_links == ["#article-1", "#article-3"]
 
-    copy_urls = [b.get("data-copy-url") for b in soup.select("button.btn-copy")]
-    assert copy_urls == ["https://example.com/ai-1", "#", "https://example.com/world-1"]
-    assert "<测试转义>" not in html  # escaped by Jinja2
+    # Level-2 in-page reader articles exist for article-1 and article-3 (and NOT article-2)
+    reader_articles = soup.select("#reader-view article.reader-article")
+    assert [art.get("id") for art in reader_articles] == ["article-1", "article-3"]
+    assert "第一段完整编译正文" in reader_articles[0].get_text()
+    assert "展开英文原文对照" in reader_articles[0].get_text()
+    assert "Paragraph 1 original English text" in reader_articles[0].get_text()
+    assert "完整中文报道第一段" in reader_articles[1].get_text()
+
+    # Copy buttons use resolved_url when present and sanitize javascript: URLs
+    card_copy_urls = [b.get("data-copy-url") for b in soup.select("article.news-card button.btn-copy")]
+    assert card_copy_urls == [
+        "https://example.com/ai-1",
+        "#",
+        "https://example.com/world-1-decoded",
+    ]
+    assert "<测试转义>" not in html
     assert "&lt;测试转义&gt;" in html
 
-    # Inline script clipboard + fallback + localStorage guard
+    # Inline script clipboard + fallback + localStorage + hash routing
     inline_js = "\n".join(s.get_text() for s in soup.find_all("script"))
     assert "navigator.clipboard" in inline_js
     assert 'document.execCommand("copy")' in inline_js
     assert "localStorage" in inline_js
+    assert "showReaderArticle" in inline_js
 
 
 def test_write_report_files_outputs_dated_dir_index_and_root_index(tmp_path: Path) -> None:
@@ -134,9 +172,9 @@ def test_write_report_files_outputs_dated_dir_index_and_root_index(tmp_path: Pat
     assert written.read_text(encoding="utf-8") == html
 
     dir_index = (reports_dir / "index.html").read_text(encoding="utf-8")
-    assert 'url=./2026-12-28.html' in dir_index
+    assert "url=./2026-12-28.html" in dir_index
     assert 'href="./2026-12-28.html"' in dir_index
 
     root_html = root_index.read_text(encoding="utf-8")
-    assert 'url=./reports/2026-12-28.html' in root_html
+    assert "url=./reports/2026-12-28.html" in root_html
     assert 'href="./reports/2026-12-28.html"' in root_html

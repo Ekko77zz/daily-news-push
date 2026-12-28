@@ -246,7 +246,7 @@ def load_config(
         raise ConfigError(f"Invalid configuration in {path}: {exc}") from exc
 
     if env is None:
-        dotenv_vars = load_dotenv_if_present()
+        dotenv_vars = load_dotenv_if_present(path.parent / ".env")
         effective_env: Mapping[str, str] = {**dotenv_vars, **os.environ}
     else:
         effective_env = env

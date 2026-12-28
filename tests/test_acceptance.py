@@ -313,6 +313,13 @@ async def test_acceptance_end_to_end_mocked_pipeline_outputs_compliant_html_and_
     assert 7 <= len(report.ai_tech) <= 9
     assert 6 <= len(report.world_politics) <= 9
 
+    # Enrich 1 item with full text so Level-2 reader & 阅读全文 button are verified alongside paywall button-hiding
+    report.ai_tech[0].has_full_text = True
+    report.ai_tech[0].full_text_paragraphs = [
+        "新一代高效推理模型在长上下文场景中大幅降低显存占用，兼顾吞吐性能与精度表现。",
+        "多家云厂商与企业客户已启动集成测试，预计下季度进入规模化生产环境。",
+    ]
+
     # 4. Render & persist HTML + history
     html_content = render_report_html(report, site_title=app_config.site_title)
     report_path = write_report_files(report, html_content, app_config.reports_dir)
@@ -337,7 +344,8 @@ async def test_acceptance_end_to_end_mocked_pipeline_outputs_compliant_html_and_
     categories_rendered = {c.get("data-category") for c in cards}
     assert categories_rendered == {"ai_tech", "world_politics"}
     assert "30 秒今日核心导读" in rendered
-    assert "阅读原文" in rendered
+    assert "阅读全文" in rendered
+    assert "#article-1" in rendered
     assert "复制原文链接" in rendered
 
     updated_history = merge_history_with_report(

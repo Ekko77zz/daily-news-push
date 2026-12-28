@@ -42,7 +42,12 @@ class CuratedItem(BaseModel):
     category: Literal["ai_tech", "world_politics"]
     sources: list[str] = Field(min_length=1)
     url: str
+    resolved_url: Optional[str] = None
     published_at: Optional[str] = None
+    has_full_text: bool = False
+    full_text_paragraphs: list[str] = Field(default_factory=list)
+    original_en_paragraphs: list[str] = Field(default_factory=list)
+    is_translated_full_text: bool = False
 
     @field_validator("url")
     @classmethod

@@ -21,7 +21,9 @@ if TYPE_CHECKING:
 logger = logging.getLogger(__name__)
 
 MAX_SUMMARY_CHARS = 600
+MAX_FULL_RSS_CHARS = 16000
 MAX_UNDATED_ENTRIES_PER_SOURCE = 5
+_BLOCK_TAGS = ("p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "blockquote", "pre", "div", "section", "article")
 
 
 class FetchError(RuntimeError):
@@ -36,6 +38,7 @@ class RawArticle(BaseModel):
     lang: Literal["en", "zh"]
     published_at: datetime
     summary_text: str = ""
+    full_rss_text: str = ""
     weight: float = 1.0
 
     @field_validator("published_at")
@@ -84,6 +87,66 @@ def strip_html(raw_html: str) -> str:
     if last_space >= cutoff - 60:
         truncated = truncated[:last_space]
     return truncated.rstrip() + "…"
+
+
+def extract_html_paragraphs(raw_html: str, max_chars: int = MAX_FULL_RSS_CHARS) -> list[str]:
+    """Extract clean paragraph-preserved plain text blocks from RSS/Atom HTML content."""
+    if not raw_html or not raw_html.strip():
+        return []
+    soup = BeautifulSoup(raw_html, "html.parser")
+    for tag in soup(["script", "style", "noscript", "svg", "iframe", "form", "nav", "footer"]):
+        tag.decompose()
+    for br in soup.find_all("br"):
+        br.replace_with("\n")
+    for blk in soup.find_all(_BLOCK_TAGS):
+        blk.insert_before("\n\n")
+        blk.insert_after("\n\n")
+
+    raw_text = html.unescape(soup.get_text())
+    paragraphs: list[str] = []
+    total = 0
+    for chunk in re.split(r"\n\s*\n+", raw_text):
+        lines = [re.sub(r"[ \t\r\f\v]+", " ", ln).strip() for ln in chunk.splitlines()]
+        merged = " ".join(ln for ln in lines if ln)
+        if not merged:
+            continue
+        if paragraphs and merged == paragraphs[-1]:
+            continue
+        if total + len(merged) > max_chars:
+            remaining = max_chars - total
+            if remaining > 80:
+                paragraphs.append(merged[:remaining].rstrip() + "…")
+            break
+        paragraphs.append(merged)
+        total += len(merged)
+    return paragraphs
+
+
+def extract_entry_full_text(entry: Mapping[str, Any]) -> str:
+    """Extract the richest paragraph-preserved text available in an RSS/Atom entry."""
+    candidates: list[str] = []
+    content = entry.get("content")
+    if isinstance(content, Sequence) and not isinstance(content, (str, bytes)):
+        for item in content:
+            if isinstance(item, Mapping):
+                val = item.get("value")
+                if isinstance(val, str) and val.strip():
+                    candidates.append(val)
+
+    for key in ("description", "summary"):
+        value = entry.get(key)
+        if isinstance(value, str) and value.strip():
+            candidates.append(value)
+
+    best_paragraphs: list[str] = []
+    best_len = 0
+    for candidate in candidates:
+        paras = extract_html_paragraphs(candidate)
+        char_len = sum(len(p) for p in paras)
+        if char_len > best_len:
+            best_len = char_len
+            best_paragraphs = paras
+    return "\n\n".join(best_paragraphs)
 
 
 def extract_entry_summary(entry: Mapping[str, Any]) -> str:
@@ -223,6 +286,7 @@ def parse_feed_bytes(
             continue
 
         summary_text = extract_entry_summary(entry)
+        full_rss_text = extract_entry_full_text(entry)
         if is_blocked(f"{title} {summary_text}", blocked_keywords):
             continue
 
@@ -235,6 +299,7 @@ def parse_feed_bytes(
                 lang=source.lang,
                 published_at=published_at,
                 summary_text=summary_text,
+                full_rss_text=full_rss_text,
                 weight=source.weight,
             )
         )
