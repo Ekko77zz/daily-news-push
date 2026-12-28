@@ -1,5 +1,132 @@
 {
   "version": 1,
-  "updated_at": null,
-  "items": []
+  "updated_at": "2026-12-28T16:54:29.034970+00:00",
+  "items": [
+    {
+      "url": "https://bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
+      "title": "特朗普称拒签收紧AI芯片出口管制法案，但将允许其生效",
+      "norm_title": "特朗普称拒签收紧ai芯片出口管制法案 但将允许其生效",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS",
+      "title": "新加坡率先起诉Megaspeed，英伟达芯片走私案进入司法程序",
+      "norm_title": "新加坡率先起诉megaspeed 英伟达芯片走私案进入司法程序",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/782.htm",
+      "title": "OpenAI被曝拟明年外销自研芯片，目标2027年上半年上市",
+      "norm_title": "openai被曝拟明年外销自研芯片 目标2027年上半年上市",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RjJvUkhnT0MtaU5vcWw5RV9yaDNOQmI3ODJFWmk5cGpod3E5LW9wM05TNFR4MXdMZ3hvTGNiamhDS1VQZXVYVmJybHk0WmVvckF5Y3Y1VkFjUVJldkpGdU9OeFk5VzBkQi1n?oc=5",
+      "title": "Anthropic限制大模型使用引发反弹，多家中企出手抵制",
+      "norm_title": "anthropic限制大模型使用引发反弹 多家中企出手抵制",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "谷歌为Gemini加装安全护栏，限制削弱密码学相关能力",
+      "norm_title": "谷歌为gemini加装安全护栏 限制削弱密码学相关能力",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/780.htm",
+      "title": "英伟达正研发2万亿参数开源Nemotron模型，瞄准Vera Rubin平台",
+      "norm_title": "英伟达正研发2万亿参数开源nemotron模型 瞄准vera rubin平台",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/777.htm",
+      "title": "SK海力士明年拟推出sHBM样品，竞逐3D堆叠DRAM赛道",
+      "norm_title": "sk海力士明年拟推出shbm样品 竞逐3d堆叠dram赛道",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/787.htm",
+      "title": "腾讯混元发布物理世界智能体Hypa，打通通用AI控机器人路径",
+      "norm_title": "腾讯混元发布物理世界智能体hypa 打通通用ai控机器人路径",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "title": "施普林格·自然遭网络攻击，Nature等旗下网站停摆多日",
+      "norm_title": "施普林格 自然遭网络攻击 nature等旗下网站停摆多日",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+      "title": "美军打击古巴哈瓦那海军设施，古方断交备战并引发多国谴责",
+      "norm_title": "美军打击古巴哈瓦那海军设施 古方断交备战并引发多国谴责",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX25yZjlZUmM3ZTBGQ0Fvd1A2WWRoVVA3NWlSQzc3Z0pzMlBsaExZcXVsdHcxWTFIc1Vtc2hndTBZSjBwdjliWXJtNzExNHNTbHJKSVhnMERraHpycEFVV2g1cWVwUjMyUmJ4a2tRb0lQY1ZDcG0tV242cHZreHVBYUln?oc=5",
+      "title": "中国公布2027年关税调整方案，延续对42个最不发达国家零关税",
+      "norm_title": "中国公布2027年关税调整方案 延续对42个最不发达国家零关税",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocG5wNVhNNjVpU2FhS2YtNnFGQW9uTlYzSU1WQndHS0lHNXFMUGktRi1CZDRsU0s2YU4tb19Td0dORDB0aUtKNjJTWFkwemI2RFN1MEEwelg0YWFtUDMxWUdyaS1tUQ?oc=5",
+      "title": "市场监管总局部署2027年重点任务，深入整治“内卷式”竞争",
+      "norm_title": "市场监管总局部署2027年重点任务 深入整治 内卷式 竞争",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/cx2447z85m8do?at_campaign=rss&at_medium=RSS",
+      "title": "泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标",
+      "norm_title": "泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
+      "title": "斯洛伐克总理菲佐赴莫斯科会晤普京，商讨乌克兰与能源议题",
+      "norm_title": "斯洛伐克总理菲佐赴莫斯科会晤普京 商讨乌克兰与能源议题",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCblh5aWRhMVVESm8wNXFEQlFkNW1sUHUwakcwUEJjVHlHeTZtY3NUSmNTLVpKdVpHV1hJeTU2MWp5a1J3RWo0aHlpS2E?oc=5",
+      "title": "美高官被曝密信伊朗寻求直接谈判，伊方称并非正式信函",
+      "norm_title": "美高官被曝密信伊朗寻求直接谈判 伊方称并非正式信函",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/cw2447qzr0vro?at_campaign=rss&at_medium=RSS",
+      "title": "塞尔维亚学生运动候选人萨伊契奇大幅赢得总统选举",
+      "norm_title": "塞尔维亚学生运动候选人萨伊契奇大幅赢得总统选举",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
+      "title": "马来西亚最高元首介入稳定政局，安瓦尔将小幅改组内阁",
+      "norm_title": "马来西亚最高元首介入稳定政局 安瓦尔将小幅改组内阁",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://chinanews.com.cn/gj/2026/12-28/10756275.shtml",
+      "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+      "norm_title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+      "seen_at": "2026-12-28T16:54:29.034970Z",
+      "category": "world_politics"
+    }
+  ]
 }
