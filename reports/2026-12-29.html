@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>每日早报 · 2026-12-29</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-muted: #eef2f7;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-strong: #1d4ed8;
+      --highlight-bg: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+      --highlight-border: #bfdbfe;
+      --badge-bg: #eef2ff;
+      --badge-text: #3730a3;
+      --btn-bg: #f8fafc;
+      --btn-hover: #e2e8f0;
+      --toast-bg: rgba(15, 23, 42, 0.92);
+      --toast-text: #f8fafc;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0b1120;
+        --surface: #131c31;
+        --surface-muted: #1b2640;
+        --text: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --border: #253352;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.16);
+        --accent-strong: #93c5fd;
+        --highlight-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.16) 0%, rgba(124, 58, 237, 0.16) 100%);
+        --highlight-border: #2c4a82;
+        --badge-bg: rgba(99, 102, 241, 0.22);
+        --badge-text: #c7d2fe;
+        --btn-bg: #1b2640;
+        --btn-hover: #253352;
+        --toast-bg: rgba(241, 245, 249, 0.94);
+        --toast-text: #0f172a;
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-muted: #1b2640;
+      --text: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --border: #253352;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-strong: #93c5fd;
+      --highlight-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.16) 0%, rgba(124, 58, 237, 0.16) 100%);
+      --highlight-border: #2c4a82;
+      --badge-bg: rgba(99, 102, 241, 0.22);
+      --badge-text: #c7d2fe;
+      --btn-bg: #1b2640;
+      --btn-hover: #253352;
+      --toast-bg: rgba(241, 245, 249, 0.94);
+      --toast-text: #0f172a;
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-muted: #eef2f7;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-strong: #1d4ed8;
+      --highlight-bg: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+      --highlight-border: #bfdbfe;
+      --badge-bg: #eef2ff;
+      --badge-text: #3730a3;
+      --btn-bg: #f8fafc;
+      --btn-hover: #e2e8f0;
+      --toast-bg: rgba(15, 23, 42, 0.92);
+      --toast-text: #f8fafc;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+    }
+
+    .page-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 2px 14px;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .meta-row {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .theme-toggle {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+
+    .theme-toggle:hover {
+      background: var(--surface-muted);
+    }
+
+    .highlight-card {
+      background: var(--highlight-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-title {
+      margin: 0 0 10px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+    }
+
+    .highlight-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .highlight-list li {
+      margin-bottom: 6px;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .highlight-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .tab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      gap: 8px;
+      padding: 10px 4px;
+      margin: 0 -4px 14px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .news-section {
+      margin-bottom: 22px;
+    }
+
+    .section-heading {
+      margin: 8px 2px 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .news-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .news-summary {
+      margin: 0 0 11px;
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .source-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .source-badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn-read,
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-read {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid transparent;
+    }
+
+    .btn-copy {
+      background: var(--btn-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-copy:hover {
+      background: var(--btn-hover);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .page-footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--toast-bg);
+      color: var(--toast-text);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 24px 20px 56px;
+      }
+      .site-title {
+        font-size: 1.65rem;
+      }
+      .news-card {
+        padding: 18px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <h1 class="site-title">每日早报</h1>
+        <div class="meta-row">
+          <span>2026年12月29日 · 周二</span>
+          <span>共 18 条精选</span>
+          <span>约 4 分钟</span>
+        </div>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓 主题</button>
+    </header>
+
+    <section class="highlight-card" aria-label="30秒核心导读">
+      <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+      <ul class="highlight-list">
+        <li>美国对古巴哈瓦那军事设施发动打击，古巴宣布与美断交并进入全面战备状态，联合国、中国及拉美多国发声谴责。</li>
+        <li>全球AI芯片监管骤然升温：特朗普拒签但放行对华AI芯片出口管制法案，新加坡率先起诉涉英伟达芯片走私案企业Megaspeed。</li>
+        <li>前沿大模型巨头面临商业化与安全信任考验：OpenAI被曝拟外售自研芯片并冲刺IPO，Anthropic陷入客户端检测与抵制风波。</li>
+        <li>算力硬件与AI智能体持续演进：英伟达研发2万亿参数Nemotron模型，SK海力士推进3D堆叠sHBM，腾讯混元发布物理世界智能体Hypa。</li>
+        <li>中国部署2027年重点政策，聚焦深入整治“内卷式”竞争与关税调整方案，澜湄合作第五次领导人会议通过《桂林宣言》。</li>
+      </ul>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="板块筛选">
+      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (18)</button>
+      <button type="button" class="tab-btn" data-tab="ai_tech" role="tab" aria-selected="false">AI 与科技 (9)</button>
+      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (9)</button>
+    </nav>
+
+    <section class="news-section" data-section="ai_tech">
+      <h2 class="section-heading">🤖 AI 与科技</h2>
+      <article class="news-card" data-category="ai_tech">
+        <h3>特朗普拒签但放行对华AI芯片出口管制法案</h3>
+        <p class="news-summary">美国总统特朗普表示不会签署进一步限制中国获取先进AI芯片的出口管制法案，称其将严重损害美中关系，但仍将允许该法案在未经其签署的情况下生效成为法律。中方敦促美方停止将经贸和科技问题政治化，该法案生效后预计将对全球半导体供应链及美中科技博弈产生深远影响。</p>
+        <div class="source-list">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="source-badge">Google News Nation ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>新加坡率先起诉涉英伟达芯片走私案企业Megaspeed</h3>
+        <p class="news-summary">新加坡成为全球首个就英伟达芯片案起诉Megaspeed公司的国家，该公司因涉嫌芯片走私及前高管与黄仁勋的绯闻而备受审查。此举标志东南亚节点在先进算力芯片转口与出口合规执法方面显著收紧，或加速全球AI硬件渠道监管升级。</p>
+        <div class="source-list">
+          <span class="source-badge">BBC World</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>OpenAI被曝计划外售自研芯片，面临万亿估值IPO考验</h3>
+        <p class="news-summary">据英国《金融时报》报道，OpenAI计划于2027年上半年以超1万亿美元估值冲刺IPO，并被曝明年将对外销售自研芯片、寄望广告收入覆盖免费用户成本。在竞争对手Anthropic抢先上市及自身营收增速放缓、Q4未达内部目标的背景下，投资人对OpenAI新一轮1.25万亿美元估值融资及高管变动后的战略重心持保留态度。</p>
+        <div class="source-list">
+          <span class="source-badge">IT之家</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.ithome.com/1/048/782.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/782.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>Anthropic陷入客户端检测与封号争议，多家中企抵制其限制</h3>
+        <p class="news-summary">黑客新闻热议Anthropic工程师证实曾在Claude Desktop中置入检测机制并封禁部分账号，随后36氪报道称该工程师证实针对倒卖账号的专项测试已全面关闭。与此同时，Anthropic收紧大模型使用限制已引发多家中企抵制，凸显前沿AI厂商在合规风控、知识产权边界与用户信任之间的激烈摩擦。</p>
+        <div class="source-list">
+          <span class="source-badge">Hacker News Top</span>
+          <span class="source-badge">36氪</span>
+          <span class="source-badge">联合早报实时国际</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE05djhwRzRtSFZzdmxObTRuQlo0VXFONVJGTlpjUFlNSGpyNjFiM0FXMzBqem9fcU5ZOHczY01HMXhWQ2dQYnNlUjA2akRNUUZINFY4?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMiU0FVX3lxTE05djhwRzRtSFZzdmxObTRuQlo0VXFONVJGTlpjUFlNSGpyNjFiM0FXMzBqem9fcU5ZOHczY01HMXhWQ2dQYnNlUjA2akRNUUZINFY4?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>谷歌为Gemini加装安全护栏，防止模型削弱加密体系</h3>
+        <p class="news-summary">谷歌宣布为Gemini模型新增安全护栏，限制其在密码学及部分高敏感数学任务上的输出，以防止模型能力被滥用于削弱现有加密体系。随着前沿大模型推理能力逼近网络安全红线，科技巨头正集体收紧能力边界，但安全与开放可用的权衡仍引发业界关注。</p>
+        <div class="source-list">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="source-badge">量子位</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>英伟达正研发2万亿参数旗舰开放权重模型Nemotron</h3>
+        <p class="news-summary">英伟达预训练研究员透露，公司正在研发旗舰级开放权重模型Nemotron，总参数量约2万亿、采用稀疏MoE架构且每Token仅激活约1000亿参数，预计2027年晚些时候发布。该模型针对下一代Vera Rubin平台调优并瞄准6倍推理提速，显示英伟达正从算力卖方进一步向开源前沿模型生态纵深布局。</p>
+        <div class="source-list">
+          <span class="source-badge">IT之家</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.ithome.com/1/048/780.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/780.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>SK海力士拟明年推出sHBM样品，竞逐3D堆叠DRAM</h3>
+        <p class="news-summary">业内人士披露，SK海力士正推进将DRAM直接堆叠在GPU之上的3D堆叠内存技术“sHBM”，计划于2027年推出原型样品。继三星zHBM与美光vHBM之后，三大存储巨头全面押注新一代堆叠架构，目标实现超过7万个数据I/O通道（逾HBM4的34倍），有望在2030年前后商业化并重塑AI芯片封装生态。</p>
+        <div class="source-list">
+          <span class="source-badge">IT之家</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.ithome.com/1/048/777.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/777.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>腾讯混元发布物理世界智能体Hypa，打通通用AI操控机器人路径</h3>
+        <p class="news-summary">腾讯混元发布物理世界智能体框架Hypa及专向模型Hy4-Hypa，通过复用编程智能体框架与五个基础接口，使通用数字AI智能体可直接完成机械臂状态读取、视觉观测与指令执行。该研究探索了数字与物理智能的统一范式，为具身智能降低研发割裂与调用成本提供了新路径。</p>
+        <div class="source-list">
+          <span class="source-badge">IT之家</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.ithome.com/1/048/787.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/787.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <h3>亚太年末拉响高危网安警报，AI辅助攻击威胁金融支付体系</h3>
+        <p class="news-summary">TechCrunch报道指出，亚太地区在2026年末进入高度网络安全戒备状态，包括疑似AI辅助攻击波及中国支付领域及多起大规模数据泄露在内的事件危及数百万用户信息。同期360也发布针对金融行业的专项AI安全防护方案，警示企业在AI驱动的新型攻击下应急处置窗口正被大幅压缩。</p>
+        <div class="source-list">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="source-badge">量子位</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="news-section" data-section="world_politics">
+      <h2 class="section-heading">🌍 国内外要闻</h2>
+      <article class="news-card" data-category="world_politics">
+        <h3>美国军事打击古巴哈瓦那设施，古巴宣布断交并进入全面战备</h3>
+        <p class="news-summary">特朗普称美军对哈瓦那港一处海军设施实施了“精准打击”，并暗示美国务卿鲁比奥或于近两日与古巴高层会谈；古巴随后否认美国指控、宣布与美断交并进入全面战备状态，要求美外交人员立即撤离。联合国秘书长、中国、墨西哥和巴西等多方谴责美方行动并呼吁避免升级，多家国际航司已取消往返古巴航班或绕飞古巴空域，但也有美前情报官员质疑美方公布的无人机威胁证据。</p>
+        <div class="source-list">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">Google News Nation ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">澎湃新闻聚合</span>
+          <span class="source-badge">中国新闻网要闻</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>俄乌战事持续：乌首用国产导弹打击俄方，俄空袭致停火前停电</h3>
+        <p class="news-summary">乌克兰总统泽连斯基宣布，乌军已首次仅依靠国产弹道导弹和巡航导弹完成对俄打击，实现年底前投入实战的目标。与此同时，俄罗斯在计划中的临时停火前对乌克兰发动新一轮空袭，造成4人死亡并引发新的停电，且俄方明确拒绝接受乌方“长期停火”方案。</p>
+        <div class="source-list">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>斯洛伐克总理菲佐访莫斯科会晤普京，批评欧盟对俄制裁</h3>
+        <p class="news-summary">斯洛伐克总理菲佐赴莫斯科与俄罗斯总统普京举行非正式会谈，这是欧盟成员国领导人罕见访俄，双方讨论了乌克兰局势与能源供应问题。菲佐同时公开批评欧盟对俄制裁政策，进一步凸显欧盟内部在能源安全与对俄立场上存在显著分歧。</p>
+        <div class="source-list">
+          <span class="source-badge">Google News World EN</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>市场监管总局部署2027年重点：深入整治“内卷式”竞争</h3>
+        <p class="news-summary">中国市场监管总局部署2027年监管重点，明确深入整治“内卷式”竞争、全链条治理涉企乱收费，以促进全国统一大市场建设和“双循环”顺畅运行。在多行业面临低价恶性竞争的背景下，该政策释放了纠偏价格战、保护优质供给与改善企业经营预期的明确信号。</p>
+        <div class="source-list">
+          <span class="source-badge">Google News Nation ZH</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocG5wNVhNNjVpU2FhS2YtNnFGQW9uTlYzSU1WQndHS0lHNXFMUGktRi1CZDRsU0s2YU4tb19Td0dORDB0aUtKNjJTWFkwemI2RFN1MEEwelg0YWFtUDMxWUdyaS1tUQ?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocG5wNVhNNjVpU2FhS2YtNnFGQW9uTlYzSU1WQndHS0lHNXFMUGktRi1CZDRsU0s2YU4tb19Td0dORDB0aUtKNjJTWFkwemI2RFN1MEEwelg0YWFtUDMxWUdyaS1tUQ?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>中国解读2027年关税调整方案，聚焦促发展与惠民生</h3>
+        <p class="news-summary">新华社发文解读中国2027年关税调整方案，重点围绕“促发展、惠民生”优化相关进出口税率安排。作为年度核心经贸政策之一，此次关税调整将直接引导关键产业资源配置、降低民生与产业链成本，并为外贸稳中提质提供支撑。</p>
+        <div class="source-list">
+          <span class="source-badge">Google News World ZH</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1SYnphendUVEV3WWVzaWx0eUQ0S21WSW15d2N2Mmc1YWdTTHJsVnN0MV9PNjJiUUpSMGt6YmhBUS16dXJvZlJLZUJKQU9pZzR1c0t2ZzdfQ205VE1tQ1NqTVZ3LXhGNy0yb0NiekJaN0tOWFlWU3pNODkwTGk5QQ?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMifkFVX3lxTE1SYnphendUVEV3WWVzaWx0eUQ0S21WSW15d2N2Mmc1YWdTTHJsVnN0MV9PNjJiUUpSMGt6YmhBUS16dXJvZlJLZUJKQU9pZzR1c0t2ZzdfQ205VE1tQ1NqTVZ3LXhGNy0yb0NiekJaN0tOWFlWU3pNODkwTGk5QQ?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>十四届全国人大常委会第二十六次会议在京举行，审议多部法案</h3>
+        <p class="news-summary">十四届全国人大常委会第二十六次会议在北京举行，由赵乐际主持，重点审议国有资产法草案、刑事诉讼法修正草案及托育服务法草案二审稿等。上述立法议程涵盖国有资产监管、诉讼程序完善与民生托育保障，将对2027年法治建设与公共治理产生直接影响。</p>
+        <div class="source-list">
+          <span class="source-badge">Google News Nation ZH</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE44dUFFMVF5SmVrM3FjZzdHUnlGOGZCQTJMWEhiS2hmazlsbzhObHQ3NkVscTFXZWx2TXhlbzVWbjNvOUNMVHNUQXdhRVJZc2NOTUlmX0ZDbkJ4aWRQZGIyVjFYUFhUWVl3aFlqV1QtSkJRb0JyRWcw?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMid0FVX3lxTE44dUFFMVF5SmVrM3FjZzdHUnlGOGZCQTJMWEhiS2hmazlsbzhObHQ3NkVscTFXZWx2TXhlbzVWbjNvOUNMVHNUQXdhRVJZc2NOTUlmX0ZDbkJ4aWRQZGIyVjFYUFhUWVl3aFlqV1QtSkJRb0JyRWcw?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>塞尔维亚学生运动宣布赢得总统选举</h3>
+        <p class="news-summary">据民调机构CRTA初步数据，塞尔维亚学生主导运动推出的候选人拉多米尔·赛契奇在总统选举中获得83.7%的选票，该运动已宣布胜选。这一结果标志着巴尔干关键国家政治版图出现重大剧变，其后续内外政策走向及与欧盟、俄罗斯的互动备受关注。</p>
+        <div class="source-list">
+          <span class="source-badge">BBC World</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>马来西亚最高元首介入稳住政局，安瓦尔将小幅改组内阁</h3>
+        <p class="news-summary">随着马来西亚近期政治风波持续发酵，最高元首易卜拉欣介入并谕令联邦政府维持现状，关键政治联盟随后表态同意继续留在政府内。最高元首已同意总理安瓦尔提出的内阁小幅改组建议，安瓦尔表示将于29日公布具体调整安排，暂时缓解了政府倒台风险。</p>
+        <div class="source-list">
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">中国新闻网要闻</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <h3>澜湄合作第五次领导人会议通过《桂林宣言》等9份成果文件</h3>
+        <p class="news-summary">澜沧江—湄公河合作第五次领导人会议于12月27日至29日在广西桂林举行，28日通过《桂林宣言》等9份成果文件，提出共启区域合作“金色新十年”。会议期间国务院总理李强分别会见了越南总理黎明兴与泰国总理阿努廷，推动中国与中南半岛国家在互联互通及经贸领域的机制化协作。</p>
+        <div class="source-list">
+          <span class="source-badge">中国新闻网要闻</span>
+          <span class="source-badge">Google News Nation ZH</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-read" href="https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <div>生成时间：2026-12-29T00:34:47.669887+08:00</div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var THEME_KEY = "daily-news-theme";
+      var root = document.documentElement;
+      var toggleBtn = document.getElementById("theme-toggle");
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+
+      function getStoredTheme() {
+        try {
+          return localStorage.getItem(THEME_KEY);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function saveStoredTheme(theme) {
+        try {
+          localStorage.setItem(THEME_KEY, theme);
+        } catch (e) {
+          /* ignore storage errors in private WebViews */
+        }
+      }
+
+      function applyTheme(theme) {
+        if (theme === "dark" || theme === "light") {
+          root.setAttribute("data-theme", theme);
+        } else {
+          root.removeAttribute("data-theme");
+        }
+      }
+
+      var savedTheme = getStoredTheme();
+      if (savedTheme === "dark" || savedTheme === "light") {
+        applyTheme(savedTheme);
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          var current = root.getAttribute("data-theme");
+          var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+          applyTheme(nextTheme);
+          saveStoredTheme(nextTheme);
+        });
+      }
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+        }
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2000);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        showToast(ok ? "已复制原文链接" : "复制失败，请手动复制");
+      }
+
+      var tabButtons = document.querySelectorAll(".tab-btn");
+      var sections = document.querySelectorAll(".news-section");
+      var cards = document.querySelectorAll(".news-card");
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tab = btn.getAttribute("data-tab") || "all";
+          tabButtons.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle("active", active);
+            other.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          sections.forEach(function (sec) {
+            var secCat = sec.getAttribute("data-section");
+            var visible = tab === "all" || secCat === tab;
+            sec.classList.toggle("hidden", !visible);
+            sec.hidden = !visible;
+          });
+          cards.forEach(function (card) {
+            var cardCat = card.getAttribute("data-category");
+            var visible = tab === "all" || cardCat === tab;
+            card.classList.toggle("hidden", !visible);
+            card.hidden = !visible;
+          });
+        });
+      });
+
+      document.querySelectorAll(".btn-copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-url") || "";
+          if (!url || url === "#") {
+            showToast("暂无可复制链接");
+            return;
+          }
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(url).then(function () {
+              showToast("已复制原文链接");
+            }).catch(function () {
+              fallbackCopy(url);
+            });
+          } else {
+            fallbackCopy(url);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
