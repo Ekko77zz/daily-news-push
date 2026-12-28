@@ -1,0 +1,149 @@
+name: 每日微信新闻早报
+
+on:
+  schedule:
+    # 每日北京时间 08:40 (UTC 00:40) 提前构建部署，09:00:00 准时推送微信
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_wait:
+        description: "跳过 09:00 等待并立即推送"
+        required: false
+        type: boolean
+        default: true
+      dry_run:
+        description: "仅生成早报网页，不推送微信与不回写历史"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news-push
+  cancel-in-progress: false
+
+jobs:
+  daily-news:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+      OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+      WECHAT_APP_ID: ${{ secrets.WECHAT_APP_ID }}
+      WECHAT_APP_SECRET: ${{ secrets.WECHAT_APP_SECRET }}
+      WECHAT_OPENID: ${{ secrets.WECHAT_OPENID }}
+      WECHAT_TEMPLATE_ID: ${{ secrets.WECHAT_TEMPLATE_ID }}
+      WECHAT_ALERT_TEMPLATE_ID: ${{ secrets.WECHAT_ALERT_TEMPLATE_ID }}
+      PAGES_BASE_URL: ${{ secrets.PAGES_BASE_URL }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Build daily news report (dry-run)
+        if: ${{ inputs.dry_run == true }}
+        run: python -m src.main --dry-run
+
+      - name: Build daily news report (live)
+        if: ${{ inputs.dry_run != true }}
+        run: python -m src.main --build-only
+
+      - name: Assemble GitHub Pages site directory
+        if: ${{ inputs.dry_run != true }}
+        shell: bash
+        run: |
+          rm -rf _site
+          mkdir -p _site/reports
+          cp reports/*.html _site/reports/
+          python - <<'PY'
+          import html
+          import json
+          from pathlib import Path
+
+          meta = json.loads(Path("reports/latest.meta.json").read_text(encoding="utf-8"))
+          date_str = str(meta["date_str"]).strip()
+          safe_date = html.escape(date_str, quote=True)
+          target_url = f"./reports/{safe_date}.html"
+
+          root_index = f"""<!DOCTYPE html>
+          <html lang="zh-CN">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta http-equiv="refresh" content="0; url={target_url}">
+            <title>每日早报 · {safe_date}</title>
+            <style>
+              body {{
+                margin: 0;
+                padding: 40px 20px;
+                font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+                text-align: center;
+                color: #1e293b;
+                background: #f8fafc;
+              }}
+              a {{
+                color: #2563eb;
+                text-decoration: none;
+                font-weight: 600;
+              }}
+            </style>
+          </head>
+          <body>
+            <p>正在跳转到最新早报（{safe_date}）…</p>
+            <p><a href="{target_url}">如果未自动跳转，请点击这里查看</a></p>
+          </body>
+          </html>
+          """
+          Path("_site/index.html").write_text(root_index, encoding="utf-8")
+          print(f"Assembled _site/index.html redirecting to {target_url}")
+          PY
+
+      - name: Deploy to GitHub Pages (gh-pages)
+        if: ${{ inputs.dry_run != true }}
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: gh-pages
+          keep_files: true
+
+      - name: Commit and push seen_history.json
+        if: ${{ inputs.dry_run != true }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- data/seen_history.json; then
+            git add data/seen_history.json
+            git commit -m "chore: update seen_history.json [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No changes in data/seen_history.json"
+          fi
+
+      - name: Poll report readiness and send WeChat notification
+        if: ${{ inputs.dry_run != true }}
+        shell: bash
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_wait }}" = "true" ]; then
+            EXTRA_ARGS="--no-wait"
+          fi
+          python -m src.main --notify-only $EXTRA_ARGS
+
+      - name: Send failure alert via WeChat
+        if: ${{ failure() && inputs.dry_run != true }}
+        run: python -m src.main --alert-only --error-msg "GitHub Actions构建或推送失败"

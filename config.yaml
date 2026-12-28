@@ -1,0 +1,324 @@
+# ==============================================================================
+# 每日微信新闻早报 —— 主配置文件 (config.yaml)
+# ------------------------------------------------------------------------------
+# 说明：
+# 1. 日常增删 RSS 订阅源、调整板块条数、修改屏蔽词或推送时间，只需直接编辑本文件。
+# 2. 敏感密钥（GEMINI_API_KEY、WECHAT_APP_ID 等）切勿写入本文件，请放在 .env 或
+#    GitHub Repository Secrets 中。
+# ==============================================================================
+
+# 早报网页顶部标题与浏览器标签页前缀
+site_title: "每日早报"
+
+# GitHub Pages 根地址（建议留空 null：在 GitHub Actions 中会自动根据 GITHUB_REPOSITORY 推导，
+# 如 https://用户名.github.io/daily-news-push；若绑定了自定义域名，再取消注释并填写完整 URL，末尾不加 /）
+pages_base_url: null
+
+# 近 7 天已推送新闻指纹库路径（用于跨日去重，防止同一事件连续多天重复上榜）
+history_file: "data/seen_history.json"
+
+# 每日生成的独立早报 HTML 及元数据输出目录
+reports_dir: "reports"
+
+# ==============================================================================
+# 调度与卡点推送时间配置
+# ==============================================================================
+schedule:
+  # 业务时区（用于判定早报日期与 09:00:00 准点卡点等待）
+  timezone: "Asia/Shanghai"
+
+  # 每日目标微信推送时间（24 小时制 HH:MM:SS）；Actions 于 08:40 提前构建部署，
+  # 网页可访问后脚本将精准等待至该时刻再发送微信模板消息
+  target_push_time: "09:00:00"
+
+  # RSS 抓取回溯时间窗口（小时，允许范围 12~72）：仅保留近 36 小时内发布的新闻
+  lookback_hours: 36
+
+  # 最长卡点等待分钟数（允许范围 0~120）：若距离 target_push_time 超过此阈值
+  # （例如晚上本地测试或 Actions 严重延迟跨过窗口），则自动跳过等待避免进程长时间挂起
+  max_wait_minutes: 35
+
+  # GitHub Pages 部署后轮询等待 HTTP 200 的最长超时时间（秒，0~900）
+  page_poll_timeout_seconds: 300
+
+  # 轮询探测间隔（秒，1~60）
+  page_poll_interval_seconds: 10
+
+# ==============================================================================
+# 板块配比、内容过滤边界与跨日去重配置
+# ==============================================================================
+filters:
+  # 「AI 与科技互联网」板块入选条数区间（目标 7~9 条）
+  ai_tech_min: 7
+  ai_tech_max: 9
+
+  # 「国内外时政与社会热点」板块入选条数区间（目标 6~9 条）
+  world_politics_min: 6
+  world_politics_max: 9
+
+  # 早报总条数区间（控制为 3~5 分钟晨读体量：共 12~18 条）
+  total_min: 12
+  total_max: 18
+
+  # 跨日去重保留天数（1~30 天）：近 7 天已推送过的新闻（URL 或高相似标题）不会重复收录
+  dedup_days: 7
+
+  # 跨日标题相似度去重阈值（0.4~1.0）：数值越低越严格，默认 0.78 兼顾中英文标题改写去重
+  title_similarity_threshold: 0.78
+
+  # 单个 RSS 源每次最多保留的候选条数（1~50），防止高频媒体刷屏挤占 LLM 上下文
+  max_items_per_source: 15
+
+  # 硬屏蔽关键词（大小写不敏感，命中标题或摘要即在抓取阶段直接丢弃）：
+  # 过滤手机促销/优惠券/带货返利、娱乐八卦、体育赛事比分等非核心资讯
+  blocked_keywords:
+    # 促销 / 优惠券 / 带货水文
+    - "优惠券"
+    - "补贴价"
+    - "到手价"
+    - "史低"
+    - "限时秒杀"
+    - "京东自营"
+    - "淘宝"
+    - "拼多多"
+    - "领券"
+    - "好价"
+    - "买一送一"
+    - "promo code"
+    - "coupon"
+    - "deal alert"
+    - "sponsored"
+    # 娱乐八卦与饭圈
+    - "明星恋情"
+    - "绯闻"
+    - "综艺"
+    - "选秀"
+    - "饭圈"
+    - "八卦"
+    - "红毯造型"
+    - "票房"
+    # 体育赛事比分
+    - "NBA"
+    - "CBA"
+    - "英超"
+    - "欧冠"
+    - "西甲"
+    - "中超"
+    - "世界杯预选赛"
+    - "比分"
+    - "绝杀"
+    - "首发阵容"
+
+  # 优先关注主题词（提供给 AI 总编作为排序与筛选加权参考，不会硬性剔除其他重大新闻）
+  focus_keywords:
+    - "大模型"
+    - "LLM"
+    - "AI Agent"
+    - "多模态"
+    - "算力"
+    - "芯片"
+    - "半导体"
+    - "OpenAI"
+    - "Anthropic"
+    - "Gemini"
+    - "NVIDIA"
+    - "开源"
+    - "宏观经济"
+    - "央行"
+    - "利率"
+    - "地缘政治"
+    - "关税"
+    - "产业政策"
+    - "科技监管"
+
+# ==============================================================================
+# AI 编译引擎配置
+# ==============================================================================
+ai:
+  # 主驱动：可选 "gemini"（推荐，直连 Google Gemini）或 "openai_compatible"（任意兼容 OpenAI 接口）
+  provider: "gemini"
+
+  # 默认 Gemini 模型（使用最新官方 google-genai SDK Interactions API 调用）
+  gemini_model: "gemini-helium"
+
+  # OpenAI 兼容备用驱动参数（当 provider=openai_compatible，或 Gemini 重试失败且配置了
+  # OPENAI_API_KEY 时自动降级启用；环境变量 OPENAI_MODEL / OPENAI_BASE_URL 可覆盖此处）
+  openai_model: "gpt-4o-mini"
+  openai_base_url: "https://api.openai.com/v1"
+
+  # 单次 AI 请求超时时间（秒）
+  timeout_seconds: 90.0
+
+  # 驱动请求失败时的最大重试次数
+  max_retries: 2
+
+  # 生成温度（0.0~1.0，越低越稳定严谨）
+  temperature: 0.2
+
+# ==============================================================================
+# 微信官方接口测试号配置
+# ==============================================================================
+wechat:
+  # 微信公众平台官方 API 根地址（一般无需修改）
+  api_base: "https://api.weixin.qq.com"
+
+  # 模板卡片单字段最大字符数（微信官方在 20 字左右会强制截断，默认设为 18 字留出余量）
+  max_field_chars: 18
+
+  # 微信接口请求超时时间（秒）
+  request_timeout_seconds: 15.0
+
+# ==============================================================================
+# 信息源矩阵（共 19 个预设源，均可自由增删或通过 enabled: false 临时停用）
+# ------------------------------------------------------------------------------
+# 添加新信息源格式示例：
+#   - name: "媒体名称"            # 显示在早报标签上的来源名
+#     url: "https://.../rss.xml"  # RSS 或 Atom 订阅地址
+#     category: "ai_tech"         # 所属板块：ai_tech（AI与科技）或 world_politics（国内外要闻）
+#     lang: "zh"                  # 语言：en（自动编译为中文）或 zh
+#     weight: 1.2                 # 权重 0.1~5.0（越高越靠前展示给 AI 总编）
+#     enabled: true               # true 启用 / false 停用（无需删除整段配置）
+#     timeout_seconds: 15         # 可选：覆盖单个慢速源的超时秒数（1~60）
+# ==============================================================================
+sources:
+  # ----------------------------------------------------------------------------
+  # 板块一：AI 与科技互联网（海外一手科技/AI 源 + 国内头部科技媒体）
+  # ----------------------------------------------------------------------------
+  - name: "OpenAI News"
+    url: "https://openai.com/news/rss.xml"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.5
+    enabled: true
+
+  - name: "Google AI Blog"
+    url: "https://blog.google/technology/ai/rss/"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.5
+    enabled: true
+
+  - name: "Hugging Face Blog"
+    url: "https://huggingface.co/blog/feed.xml"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.3
+    enabled: true
+
+  - name: "TechCrunch AI"
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.2
+    enabled: true
+
+  - name: "The Verge"
+    url: "https://www.theverge.com/rss/index.xml"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.1
+    enabled: true
+
+  - name: "Ars Technica"
+    url: "https://feeds.arstechnica.com/arstechnica/index"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.1
+    enabled: true
+
+  - name: "Hacker News Top"
+    url: "https://hnrss.org/frontpage?points=100"
+    category: "ai_tech"
+    lang: "en"
+    weight: 1.2
+    enabled: true
+
+  # 通过 Google News 聚合机器之心近期 AI 动态（原站 /rss 已跳转至网页端）
+  - name: "机器之心"
+    url: "https://news.google.com/rss/search?q=%22%E6%9C%BA%E5%99%A8%E4%B9%8B%E5%BF%83%22+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "ai_tech"
+    lang: "zh"
+    weight: 1.3
+    enabled: true
+
+  - name: "量子位"
+    url: "https://www.qbitai.com/feed"
+    category: "ai_tech"
+    lang: "zh"
+    weight: 1.2
+    enabled: true
+
+  # 通过 Google News 聚合 36氪近 2 天科技与创投要闻（原站 /feed 返回 HTML 页面）
+  - name: "36氪"
+    url: "https://news.google.com/rss/search?q=site:36kr.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "ai_tech"
+    lang: "zh"
+    weight: 1.1
+    enabled: true
+
+  - name: "少数派"
+    url: "https://sspai.com/feed"
+    category: "ai_tech"
+    lang: "zh"
+    weight: 0.9
+    enabled: true
+
+  - name: "IT之家"
+    url: "https://www.ithome.com/rss/"
+    category: "ai_tech"
+    lang: "zh"
+    weight: 0.9
+    enabled: true
+
+  # ----------------------------------------------------------------------------
+  # 板块二：国内外时政与社会综合热点（国际权威视野 + 国内主流要闻）
+  # ----------------------------------------------------------------------------
+  - name: "BBC World"
+    url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    category: "world_politics"
+    lang: "en"
+    weight: 1.4
+    enabled: true
+
+  - name: "Google News World EN"
+    url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"
+    category: "world_politics"
+    lang: "en"
+    weight: 1.3
+    enabled: true
+
+  - name: "Google News World ZH"
+    url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "world_politics"
+    lang: "zh"
+    weight: 1.2
+    enabled: true
+
+  - name: "Google News Nation ZH"
+    url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "world_politics"
+    lang: "zh"
+    weight: 1.2
+    enabled: true
+
+  # 使用 zaobao.com.sg 域名聚合联合早报最新国际与亚太时政报道
+  - name: "联合早报实时国际"
+    url: "https://news.google.com/rss/search?q=site:zaobao.com.sg&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "world_politics"
+    lang: "zh"
+    weight: 1.2
+    enabled: true
+
+  - name: "中国新闻网要闻"
+    url: "https://www.chinanews.com.cn/rss/scroll-news.xml"
+    category: "world_politics"
+    lang: "zh"
+    weight: 1.1
+    enabled: true
+
+  - name: "澎湃新闻聚合"
+    url: "https://news.google.com/rss/search?q=site:thepaper.cn&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    category: "world_politics"
+    lang: "zh"
+    weight: 1.2
+    enabled: true
