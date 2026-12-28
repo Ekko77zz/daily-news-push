@@ -7,93 +7,135 @@
   <title>每日早报 · 2026-12-29</title>
   <style>
     :root {
-      --bg: #f5f7fb;
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
       --surface: #ffffff;
-      --surface-muted: #eef2f7;
-      --text: #0f172a;
-      --text-secondary: #475569;
-      --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-      --accent-strong: #1d4ed8;
-      --highlight-bg: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
-      --highlight-border: #bfdbfe;
-      --badge-bg: #eef2ff;
-      --badge-text: #3730a3;
-      --btn-bg: #f8fafc;
-      --btn-hover: #e2e8f0;
-      --toast-bg: rgba(15, 23, 42, 0.92);
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
       --toast-text: #f8fafc;
-      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+      --reader-font-size: 1.05rem;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #0b1120;
-        --surface: #131c31;
-        --surface-muted: #1b2640;
-        --text: #f1f5f9;
-        --text-secondary: #94a3b8;
-        --border: #253352;
+        --bg: #0c1017;
+        --bg-glass: rgba(12, 16, 23, 0.86);
+        --surface: #141a24;
+        --surface-soft: #18202c;
+        --surface-muted: #1e2736;
+        --text: #eef2f6;
+        --text-body: #d5dde7;
+        --text-secondary: #94a0b2;
+        --text-muted: #697588;
+        --border: #232d3f;
+        --border-strong: #303d54;
         --accent: #60a5fa;
-        --accent-soft: rgba(59, 130, 246, 0.16);
+        --accent-soft: rgba(59, 130, 246, 0.15);
         --accent-strong: #93c5fd;
-        --highlight-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.16) 0%, rgba(124, 58, 237, 0.16) 100%);
-        --highlight-border: #2c4a82;
-        --badge-bg: rgba(99, 102, 241, 0.22);
-        --badge-text: #c7d2fe;
-        --btn-bg: #1b2640;
-        --btn-hover: #253352;
-        --toast-bg: rgba(241, 245, 249, 0.94);
+        --accent-border: rgba(96, 165, 250, 0.32);
+        --world-accent: #34d399;
+        --world-soft: rgba(16, 185, 129, 0.14);
+        --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+        --highlight-border: #293a5a;
+        --badge-bg: #1e2736;
+        --badge-text: #c6d0df;
+        --btn-bg: #1a2230;
+        --btn-hover: #253043;
+        --toast-bg: rgba(241, 245, 249, 0.95);
         --toast-text: #0f172a;
-        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
       }
     }
 
     :root[data-theme="dark"] {
-      --bg: #0b1120;
-      --surface: #131c31;
-      --surface-muted: #1b2640;
-      --text: #f1f5f9;
-      --text-secondary: #94a3b8;
-      --border: #253352;
+      --bg: #0c1017;
+      --bg-glass: rgba(12, 16, 23, 0.86);
+      --surface: #141a24;
+      --surface-soft: #18202c;
+      --surface-muted: #1e2736;
+      --text: #eef2f6;
+      --text-body: #d5dde7;
+      --text-secondary: #94a0b2;
+      --text-muted: #697588;
+      --border: #232d3f;
+      --border-strong: #303d54;
       --accent: #60a5fa;
-      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-soft: rgba(59, 130, 246, 0.15);
       --accent-strong: #93c5fd;
-      --highlight-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.16) 0%, rgba(124, 58, 237, 0.16) 100%);
-      --highlight-border: #2c4a82;
-      --badge-bg: rgba(99, 102, 241, 0.22);
-      --badge-text: #c7d2fe;
-      --btn-bg: #1b2640;
-      --btn-hover: #253352;
-      --toast-bg: rgba(241, 245, 249, 0.94);
+      --accent-border: rgba(96, 165, 250, 0.32);
+      --world-accent: #34d399;
+      --world-soft: rgba(16, 185, 129, 0.14);
+      --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+      --highlight-border: #293a5a;
+      --badge-bg: #1e2736;
+      --badge-text: #c6d0df;
+      --btn-bg: #1a2230;
+      --btn-hover: #253043;
+      --toast-bg: rgba(241, 245, 249, 0.95);
       --toast-text: #0f172a;
-      --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
     }
 
     :root[data-theme="light"] {
-      --bg: #f5f7fb;
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
       --surface: #ffffff;
-      --surface-muted: #eef2f7;
-      --text: #0f172a;
-      --text-secondary: #475569;
-      --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-      --accent-strong: #1d4ed8;
-      --highlight-bg: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
-      --highlight-border: #bfdbfe;
-      --badge-bg: #eef2ff;
-      --badge-text: #3730a3;
-      --btn-bg: #f8fafc;
-      --btn-hover: #e2e8f0;
-      --toast-bg: rgba(15, 23, 42, 0.92);
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
       --toast-text: #f8fafc;
-      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
     }
+
+    :root[data-font="sm"] { --reader-font-size: 0.98rem; }
+    :root[data-font="md"] { --reader-font-size: 1.06rem; }
+    :root[data-font="lg"] { --reader-font-size: 1.16rem; }
 
     * {
       box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
     }
 
     html, body {
@@ -101,102 +143,181 @@
       padding: 0;
       background-color: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
     .container {
-      max-width: 760px;
+      max-width: 740px;
       margin: 0 auto;
-      padding: 16px 14px 48px;
+      padding: 18px 15px 56px;
     }
 
+    /* Masthead */
     .page-header {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
-      padding: 8px 2px 14px;
+      padding: 8px 2px 18px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
     }
 
     .site-title {
       margin: 0;
-      font-size: 1.45rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
       color: var(--text);
     }
 
     .meta-row {
-      margin-top: 6px;
+      margin-top: 8px;
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 12px;
-      font-size: 0.85rem;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 0.83rem;
       color: var(--text-secondary);
+    }
+
+    .meta-dot {
+      color: var(--text-muted);
     }
 
     .theme-toggle {
       flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
       border-radius: 999px;
-      padding: 6px 12px;
+      padding: 7px 13px;
       font-size: 0.82rem;
-      font-weight: 500;
+      font-weight: 600;
       cursor: pointer;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
     .theme-toggle:hover {
       background: var(--surface-muted);
     }
 
+    /* 30s Highlights Bento Card */
     .highlight-card {
+      position: relative;
       background: var(--highlight-bg);
       border: 1px solid var(--highlight-border);
-      border-radius: 16px;
-      padding: 16px 18px;
-      margin-bottom: 16px;
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      margin-bottom: 18px;
       box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .highlight-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+    }
+
+    .highlight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
     }
 
     .highlight-title {
-      margin: 0 0 10px;
+      margin: 0;
       font-size: 1.02rem;
       font-weight: 700;
       color: var(--accent-strong);
+      letter-spacing: 0.01em;
+    }
+
+    .highlight-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
     }
 
     .highlight-list {
+      list-style: none;
       margin: 0;
-      padding-left: 18px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
     .highlight-list li {
-      margin-bottom: 6px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
       font-size: 0.94rem;
-      color: var(--text);
+      line-height: 1.65;
+      color: var(--text-body);
     }
 
-    .highlight-list li:last-child {
-      margin-bottom: 0;
+    .hl-num {
+      flex-shrink: 0;
+      margin-top: 3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
+    /* Sticky Frosted Tab Bar */
     .tab-bar {
       position: sticky;
       top: 0;
       z-index: 20;
       display: flex;
-      gap: 8px;
+      gap: 6px;
       padding: 10px 4px;
-      margin: 0 -4px 14px;
-      background: var(--bg);
+      margin: 0 -4px 18px;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
       overflow-x: auto;
+      scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
     }
 
     .tab-btn {
@@ -205,79 +326,165 @@
       background: var(--surface);
       color: var(--text-secondary);
       border-radius: 999px;
-      padding: 8px 14px;
-      font-size: 0.88rem;
+      padding: 8px 15px;
+      font-size: 0.86rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
     }
 
     .tab-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
+      background: var(--text);
+      border-color: var(--text);
+      color: var(--surface);
+      box-shadow: var(--shadow-sm);
     }
 
+    /* Sections & Editorial News Cards */
     .news-section {
-      margin-bottom: 22px;
+      margin-bottom: 28px;
     }
 
     .section-heading {
-      margin: 8px 2px 12px;
-      font-size: 1.05rem;
-      font-weight: 700;
+      margin: 10px 2px 14px;
+      font-size: 1.08rem;
+      font-weight: 800;
       color: var(--text);
       display: flex;
       align-items: center;
-      gap: 6px;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+
+    .section-heading-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-pill {
+      width: 4px;
+      height: 16px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    .news-section[data-section="world_politics"] .section-pill {
+      background: var(--world-accent);
+    }
+
+    .section-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
     }
 
     .news-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 15px 16px;
-      margin-bottom: 12px;
+      border-radius: 16px;
+      padding: 17px 17px 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .news-card.has-full:hover {
+      border-color: var(--accent-border);
       box-shadow: var(--shadow);
     }
 
-    .news-card h3 {
-      margin: 0 0 8px;
-      font-size: 1.04rem;
-      font-weight: 700;
-      line-height: 1.45;
-      color: var(--text);
-    }
-
-    .news-summary {
-      margin: 0 0 11px;
-      font-size: 0.93rem;
-      color: var(--text-secondary);
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
     }
 
     .source-list {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 6px;
-      margin-bottom: 12px;
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 2px;
     }
 
     .source-badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
       background: var(--badge-bg);
       color: var(--badge-text);
       border-radius: 6px;
       padding: 2px 8px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .full-badge {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+
+    .news-card h3 {
+      margin: 0 0 9px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.48;
+      letter-spacing: -0.005em;
+      color: var(--text);
+    }
+
+    .card-title-link {
+      color: inherit;
+      text-decoration: none;
+      display: block;
+    }
+
+    .card-title-link:hover {
+      color: var(--accent);
+    }
+
+    .news-summary {
+      margin: 0;
+      font-size: 0.945rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+      text-align: justify;
     }
 
     .card-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
       align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .card-actions.compact {
+      justify-content: flex-end;
     }
 
     .btn-read,
@@ -285,28 +492,319 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border-radius: 8px;
-      padding: 7px 12px;
+      gap: 5px;
+      border-radius: 10px;
+      padding: 7px 13px;
       font-size: 0.83rem;
-      font-weight: 600;
+      font-weight: 650;
       text-decoration: none;
       cursor: pointer;
+      transition: all 0.15s ease;
     }
 
     .btn-read {
       background: var(--accent-soft);
       color: var(--accent-strong);
-      border: 1px solid transparent;
+      border: 1px solid var(--accent-border);
+    }
+
+    .btn-read:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-read-meta {
+      font-weight: 500;
+      opacity: 0.82;
+      font-size: 0.77rem;
     }
 
     .btn-copy {
       background: var(--btn-bg);
-      color: var(--text);
+      color: var(--text-secondary);
       border: 1px solid var(--border);
+      font-weight: 500;
     }
 
     .btn-copy:hover {
       background: var(--btn-hover);
+      color: var(--text);
+    }
+
+    /* Level-2 In-Page Full-Screen Reader View */
+    .reader-view {
+      min-height: 100vh;
+      background: var(--bg);
+    }
+
+    .reader-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 60;
+    }
+
+    .reader-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+      transition: width 0.08s linear;
+    }
+
+    .reader-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reader-topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.84rem;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-back:hover {
+      background: var(--surface-muted);
+    }
+
+    .reader-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .font-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .font-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border-color: var(--accent-border);
+    }
+
+    .reader-container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    .reader-article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .reader-cat-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .reader-cat-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .reader-cat-pill.world {
+      background: var(--world-soft);
+      color: var(--world-accent);
+    }
+
+    .reader-trans-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+    }
+
+    .reader-title {
+      margin: 0 0 14px;
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .reader-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .reader-lead {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 15px;
+      margin-bottom: 22px;
+    }
+
+    .reader-lead-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .reader-lead p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .reader-body p {
+      margin: 0 0 1.15em;
+      font-size: var(--reader-font-size);
+      line-height: 1.9;
+      color: var(--text-body);
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }
+
+    .reader-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .orig-drawer {
+      margin-top: 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .orig-drawer summary {
+      padding: 11px 15px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .orig-drawer-body {
+      padding: 4px 15px 15px;
+      border-top: 1px solid var(--border);
+    }
+
+    .orig-drawer-body p {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, sans-serif;
+    }
+
+    .reader-footer-actions {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reader-nav-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .reader-nav-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+
+    .reader-nav-btn.next {
+      text-align: right;
+    }
+
+    .reader-nav-btn:hover {
+      border-color: var(--accent-border);
+    }
+
+    .reader-nav-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .reader-nav-title {
+      font-size: 0.86rem;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .hidden {
@@ -314,29 +812,30 @@
     }
 
     .page-footer {
-      margin-top: 28px;
-      padding-top: 14px;
+      margin-top: 32px;
+      padding-top: 16px;
       border-top: 1px solid var(--border);
       text-align: center;
-      font-size: 0.78rem;
-      color: var(--text-secondary);
+      font-size: 0.79rem;
+      color: var(--text-muted);
     }
 
     .toast {
       position: fixed;
       left: 50%;
-      bottom: 24px;
+      bottom: 26px;
       transform: translateX(-50%) translateY(16px);
       background: var(--toast-bg);
       color: var(--toast-text);
-      padding: 9px 16px;
+      padding: 9px 18px;
       border-radius: 999px;
       font-size: 0.84rem;
       font-weight: 500;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.2s ease, transform 0.2s ease;
-      z-index: 50;
+      z-index: 80;
+      box-shadow: var(--shadow);
     }
 
     .toast.show {
@@ -346,300 +845,1458 @@
 
     @media (min-width: 640px) {
       .container {
-        padding: 24px 20px 56px;
+        padding: 28px 22px 64px;
       }
       .site-title {
-        font-size: 1.65rem;
+        font-size: 1.82rem;
       }
       .news-card {
-        padding: 18px 20px;
+        padding: 20px 22px 17px;
+      }
+      .reader-article {
+        padding: 32px 34px 34px;
+      }
+      .reader-title {
+        font-size: 1.62rem;
       }
     }
   </style>
 </head>
 <body>
-  <main class="container">
+  <!-- Primary Morning Briefing List View -->
+  <main id="list-view" class="container">
     <header class="page-header">
       <div>
+        <div class="eyebrow">DAILY BRIEFING · 晨读早报</div>
         <h1 class="site-title">每日早报</h1>
         <div class="meta-row">
           <span>2026年12月29日 · 周二</span>
-          <span>共 18 条精选</span>
+          <span class="meta-dot">·</span>
+          <span>共 17 条精选</span>
+          <span class="meta-dot">·</span>
           <span>约 4 分钟</span>
+          <span class="meta-dot">·</span>
+          <span>15 篇含全文详读</span>
         </div>
       </div>
       <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓 主题</button>
     </header>
 
     <section class="highlight-card" aria-label="30秒核心导读">
-      <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+      <div class="highlight-header">
+        <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+        <span class="highlight-tag">速览要点</span>
+      </div>
       <ul class="highlight-list">
-        <li>美国对古巴哈瓦那军事设施发动打击，古巴宣布与美断交并进入全面战备状态，联合国、中国及拉美多国发声谴责。</li>
-        <li>全球AI芯片监管骤然升温：特朗普拒签但放行对华AI芯片出口管制法案，新加坡率先起诉涉英伟达芯片走私案企业Megaspeed。</li>
-        <li>前沿大模型巨头面临商业化与安全信任考验：OpenAI被曝拟外售自研芯片并冲刺IPO，Anthropic陷入客户端检测与抵制风波。</li>
-        <li>算力硬件与AI智能体持续演进：英伟达研发2万亿参数Nemotron模型，SK海力士推进3D堆叠sHBM，腾讯混元发布物理世界智能体Hypa。</li>
-        <li>中国部署2027年重点政策，聚焦深入整治“内卷式”竞争与关税调整方案，澜湄合作第五次领导人会议通过《桂林宣言》。</li>
+        <li>
+          <span class="hl-num">01</span>
+          <span>美军精准打击古巴哈瓦那海军设施，古巴宣布断交、进入全面战备并请求安理会召开紧急会议，多国发声谴责且多家航司调整航班。</span>
+        </li>
+        <li>
+          <span class="hl-num">02</span>
+          <span>特朗普称将拒签收紧AI芯片对华出口管制法案但允许其生效，叠加新加坡率先起诉Megaspeed涉英伟达芯片走私案，全球算力管制与执法持续收紧。</span>
+        </li>
+        <li>
+          <span class="hl-num">03</span>
+          <span>AI产业加速商业化与架构演进：OpenAI筹备2027年上半年上市并计划外销自研芯片，英伟达研发2万亿参数开源Nemotron模型，SK海力士拟明年推出sHBM样品。</span>
+        </li>
+        <li>
+          <span class="hl-num">04</span>
+          <span>模型安全与行业摩擦凸显：谷歌为Gemini密码学能力加装护栏，Anthropic限制使用遭多家中企抵制，施普林格·自然遭网络攻击致旗下网站停摆多日。</span>
+        </li>
+        <li>
+          <span class="hl-num">05</span>
+          <span>中国宏观与产业政策密集落地：2027年关税调整方案公布并延续对42个最不发达国家零关税待遇，市场监管总局部署明年深入整治“内卷式”竞争。</span>
+        </li>
       </ul>
     </section>
 
     <nav class="tab-bar" role="tablist" aria-label="板块筛选">
-      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (18)</button>
+      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (17)</button>
       <button type="button" class="tab-btn" data-tab="ai_tech" role="tab" aria-selected="false">AI 与科技 (9)</button>
-      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (9)</button>
+      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (8)</button>
     </nav>
 
     <section class="news-section" data-section="ai_tech">
-      <h2 class="section-heading">🤖 AI 与科技</h2>
-      <article class="news-card" data-category="ai_tech">
-        <h3>特朗普拒签但放行对华AI芯片出口管制法案</h3>
-        <p class="news-summary">美国总统特朗普表示不会签署进一步限制中国获取先进AI芯片的出口管制法案，称其将严重损害美中关系，但仍将允许该法案在未经其签署的情况下生效成为法律。中方敦促美方停止将经贸和科技问题政治化，该法案生效后预计将对全球半导体供应链及美中科技博弈产生深远影响。</p>
-        <div class="source-list">
-          <span class="source-badge">BBC World</span>
-          <span class="source-badge">The Verge</span>
-          <span class="source-badge">TechCrunch AI</span>
-          <span class="source-badge">Google News Nation ZH</span>
-          <span class="source-badge">联合早报实时国际</span>
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🤖 AI 与科技</span>
+        <span class="section-count">9 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">01</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">TechCrunch AI</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-1" data-open-article="article-1">特朗普称拒签收紧AI芯片出口管制法案，但将允许其生效</a>
+        </h3>
+        <p class="news-summary">美国总统特朗普表示不会签署进一步限制中国获取先进AI芯片的出口管制法案，称该立法有损中美关系，但将允许其在未获签署的情况下生效成为法律。据报道，他此前曾向国会共和党人警告，更严厉的芯片出口管制可能使台海冲突风险急剧上升，加剧科技政策与地缘局势的博弈。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-1" data-open-article="article-1">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>新加坡率先起诉涉英伟达芯片走私案企业Megaspeed</h3>
-        <p class="news-summary">新加坡成为全球首个就英伟达芯片案起诉Megaspeed公司的国家，该公司因涉嫌芯片走私及前高管与黄仁勋的绯闻而备受审查。此举标志东南亚节点在先进算力芯片转口与出口合规执法方面显著收紧，或加速全球AI硬件渠道监管升级。</p>
-        <div class="source-list">
-          <span class="source-badge">BBC World</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">02</span>
+            <span class="source-badge">BBC World</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-2" data-open-article="article-2">新加坡率先起诉Megaspeed，英伟达芯片走私案进入司法程序</a>
+        </h3>
+        <p class="news-summary">新加坡成为全球首个就英伟达芯片相关丑闻正式起诉Megaspeed的国家。该公司目前正因涉嫌芯片走私及一名前高管与黄仁勋的私人关系而受到高度审查，此举标志着东南亚在高端AI芯片转口与出口合规执法上的显著升级。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-2" data-open-article="article-2">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>OpenAI被曝计划外售自研芯片，面临万亿估值IPO考验</h3>
-        <p class="news-summary">据英国《金融时报》报道，OpenAI计划于2027年上半年以超1万亿美元估值冲刺IPO，并被曝明年将对外销售自研芯片、寄望广告收入覆盖免费用户成本。在竞争对手Anthropic抢先上市及自身营收增速放缓、Q4未达内部目标的背景下，投资人对OpenAI新一轮1.25万亿美元估值融资及高管变动后的战略重心持保留态度。</p>
-        <div class="source-list">
-          <span class="source-badge">IT之家</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">03</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-3" data-open-article="article-3">OpenAI被曝拟明年外销自研芯片，目标2027年上半年上市</a>
+        </h3>
+        <p class="news-summary">据《金融时报》报道，OpenAI正计划于2027年上半年冲刺IPO，并被曝将在明年对外销售自研芯片、寄望广告收入覆盖全球免费用户成本。在竞争对手Anthropic率先上市及OpenAI第四季度营收增速放缓、未达内部目标的背景下，多名投资者对其谋求超过1万亿美元上市估值及1.25万亿美元新一轮融资持审慎态度。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.ithome.com/1/048/782.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-3" data-open-article="article-3">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 4 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/782.htm">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>Anthropic陷入客户端检测与封号争议，多家中企抵制其限制</h3>
-        <p class="news-summary">黑客新闻热议Anthropic工程师证实曾在Claude Desktop中置入检测机制并封禁部分账号，随后36氪报道称该工程师证实针对倒卖账号的专项测试已全面关闭。与此同时，Anthropic收紧大模型使用限制已引发多家中企抵制，凸显前沿AI厂商在合规风控、知识产权边界与用户信任之间的激烈摩擦。</p>
-        <div class="source-list">
-          <span class="source-badge">Hacker News Top</span>
-          <span class="source-badge">36氪</span>
-          <span class="source-badge">联合早报实时国际</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">04</span>
+            <span class="source-badge">联合早报实时国际</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-4" data-open-article="article-4">Anthropic限制大模型使用引发反弹，多家中企出手抵制</a>
+        </h3>
+        <p class="news-summary">大模型巨头Anthropic近期收紧模型使用限制的举措引发市场强烈反弹，已有多家中国企业启动抵制措施。此举不仅加剧全球大模型厂商与企业客户之间的信任摩擦，也可能进一步加速国内企业向本土及开源大模型生态迁移。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE05djhwRzRtSFZzdmxObTRuQlo0VXFONVJGTlpjUFlNSGpyNjFiM0FXMzBqem9fcU5ZOHczY01HMXhWQ2dQYnNlUjA2akRNUUZINFY4?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMiU0FVX3lxTE05djhwRzRtSFZzdmxObTRuQlo0VXFONVJGTlpjUFlNSGpyNjFiM0FXMzBqem9fcU5ZOHczY01HMXhWQ2dQYnNlUjA2akRNUUZINFY4?oc=5">复制原文链接</button>
+          <a class="btn-read" href="#article-4" data-open-article="article-4">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20261228-10212064">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>谷歌为Gemini加装安全护栏，防止模型削弱加密体系</h3>
-        <p class="news-summary">谷歌宣布为Gemini模型新增安全护栏，限制其在密码学及部分高敏感数学任务上的输出，以防止模型能力被滥用于削弱现有加密体系。随着前沿大模型推理能力逼近网络安全红线，科技巨头正集体收紧能力边界，但安全与开放可用的权衡仍引发业界关注。</p>
-        <div class="source-list">
-          <span class="source-badge">TechCrunch AI</span>
-          <span class="source-badge">量子位</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">05</span>
+            <span class="source-badge">TechCrunch AI</span>
+            <span class="source-badge">量子位</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-5" data-open-article="article-5">谷歌为Gemini加装安全护栏，限制削弱密码学相关能力</a>
+        </h3>
+        <p class="news-summary">谷歌宣布正在为Gemini大模型新增安全护栏，以防止其被用于削弱现代密码学体系，触及特定数学与安全红线的请求将直接拒答。随着前沿模型推理能力快速逼近安全敏感边界，科技巨头在“模型能力释放”与“安全限制”之间的权衡正愈发棘手。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-5" data-open-article="article-5">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>英伟达正研发2万亿参数旗舰开放权重模型Nemotron</h3>
-        <p class="news-summary">英伟达预训练研究员透露，公司正在研发旗舰级开放权重模型Nemotron，总参数量约2万亿、采用稀疏MoE架构且每Token仅激活约1000亿参数，预计2027年晚些时候发布。该模型针对下一代Vera Rubin平台调优并瞄准6倍推理提速，显示英伟达正从算力卖方进一步向开源前沿模型生态纵深布局。</p>
-        <div class="source-list">
-          <span class="source-badge">IT之家</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">06</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-6" data-open-article="article-6">英伟达正研发2万亿参数开源Nemotron模型，瞄准Vera Rubin平台</a>
+        </h3>
+        <p class="news-summary">英伟达预训练研究员透露，公司正研发一款总参数量约2万亿、每次激活约1000亿参数的稀疏混合专家（MoE）旗舰级开放权重Nemotron模型，预计于2027年晚些时候发布。该模型重点针对下一代Vera Rubin硬件平台进行调优，目标实现6倍推理提速，以强化英伟达在企业级开源模型与算力生态中的协同优势。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.ithome.com/1/048/780.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-6" data-open-article="article-6">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/780.htm">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>SK海力士拟明年推出sHBM样品，竞逐3D堆叠DRAM</h3>
-        <p class="news-summary">业内人士披露，SK海力士正推进将DRAM直接堆叠在GPU之上的3D堆叠内存技术“sHBM”，计划于2027年推出原型样品。继三星zHBM与美光vHBM之后，三大存储巨头全面押注新一代堆叠架构，目标实现超过7万个数据I/O通道（逾HBM4的34倍），有望在2030年前后商业化并重塑AI芯片封装生态。</p>
-        <div class="source-list">
-          <span class="source-badge">IT之家</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">07</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-7" data-open-article="article-7">SK海力士明年拟推出sHBM样品，竞逐3D堆叠DRAM赛道</a>
+        </h3>
+        <p class="news-summary">据韩国经济新闻报道，SK海力士正于清州P&amp;T6先进封装工厂部署设备，验证将DRAM直接堆叠在GPU之上的3D堆叠技术“sHBM”，计划于2027年推出原型样品。继三星（zHBM）与美光（vHBM）之后，存储巨头全面切入超7万个I/O通道、预计2030年前后商用的下一代AI芯片存储架构竞争。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.ithome.com/1/048/777.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-7" data-open-article="article-7">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/777.htm">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>腾讯混元发布物理世界智能体Hypa，打通通用AI操控机器人路径</h3>
-        <p class="news-summary">腾讯混元发布物理世界智能体框架Hypa及专向模型Hy4-Hypa，通过复用编程智能体框架与五个基础接口，使通用数字AI智能体可直接完成机械臂状态读取、视觉观测与指令执行。该研究探索了数字与物理智能的统一范式，为具身智能降低研发割裂与调用成本提供了新路径。</p>
-        <div class="source-list">
-          <span class="source-badge">IT之家</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">08</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-8" data-open-article="article-8">腾讯混元发布物理世界智能体Hypa，打通通用AI控机器人路径</a>
+        </h3>
+        <p class="news-summary">腾讯混元公布物理世界智能体框架Hypa并基于Hy4基座训练出Hy4-Hypa模型，直接复用Claude Code、Codex等编程智能体架构，通过五个基础接口即可实现机器人任务规划与操控。这一思路为降低具身智能与数字智能体的研发割裂、推动通用AI向物理世界落地提供了新范式。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.ithome.com/1/048/787.htm" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-8" data-open-article="article-8">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/787.htm">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="ai_tech">
-        <h3>亚太年末拉响高危网安警报，AI辅助攻击威胁金融支付体系</h3>
-        <p class="news-summary">TechCrunch报道指出，亚太地区在2026年末进入高度网络安全戒备状态，包括疑似AI辅助攻击波及中国支付领域及多起大规模数据泄露在内的事件危及数百万用户信息。同期360也发布针对金融行业的专项AI安全防护方案，警示企业在AI驱动的新型攻击下应急处置窗口正被大幅压缩。</p>
-        <div class="source-list">
-          <span class="source-badge">TechCrunch AI</span>
-          <span class="source-badge">量子位</span>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">09</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">Ars Technica</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-9" data-open-article="article-9">施普林格·自然遭网络攻击，Nature等旗下网站停摆多日</a>
+        </h3>
+        <p class="news-summary">全球知名学术出版巨头施普林格·自然在12月24日检测到网络攻击后主动暂停了部分系统，导致Nature、BioMed Central等多个核心网站持续无法访问多日。目前官方尚未披露攻击具体细节及全面恢复时间表，引发学术界对科研基础设施网络安全的广泛关注。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">复制原文链接</button>
+          <a class="btn-read" href="#article-9" data-open-article="article-9">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack">复制原文链接</button>
         </div>
       </article>
     </section>
 
     <section class="news-section" data-section="world_politics">
-      <h2 class="section-heading">🌍 国内外要闻</h2>
-      <article class="news-card" data-category="world_politics">
-        <h3>美国军事打击古巴哈瓦那设施，古巴宣布断交并进入全面战备</h3>
-        <p class="news-summary">特朗普称美军对哈瓦那港一处海军设施实施了“精准打击”，并暗示美国务卿鲁比奥或于近两日与古巴高层会谈；古巴随后否认美国指控、宣布与美断交并进入全面战备状态，要求美外交人员立即撤离。联合国秘书长、中国、墨西哥和巴西等多方谴责美方行动并呼吁避免升级，多家国际航司已取消往返古巴航班或绕飞古巴空域，但也有美前情报官员质疑美方公布的无人机威胁证据。</p>
-        <div class="source-list">
-          <span class="source-badge">BBC World</span>
-          <span class="source-badge">Google News World EN</span>
-          <span class="source-badge">Google News World ZH</span>
-          <span class="source-badge">Google News Nation ZH</span>
-          <span class="source-badge">联合早报实时国际</span>
-          <span class="source-badge">澎湃新闻聚合</span>
-          <span class="source-badge">中国新闻网要闻</span>
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🌍 国内外要闻</span>
+        <span class="section-count">8 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">10</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">澎湃新闻聚合</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-10" data-open-article="article-10">美军打击古巴哈瓦那海军设施，古方断交备战并引发多国谴责</a>
+        </h3>
+        <p class="news-summary">特朗普称美军对古巴哈瓦那海军设施实施了“精准打击”，随后又称美国务卿鲁比奥可能与古巴高层会谈；古巴则驳斥美方指控，宣布与美国断交、武装力量进入全面战备状态，并请求召开联合国大会和安理会紧急会议。中方、墨西哥等多国强烈谴责美方军事行动并呼吁立即停火，美国航空、汉莎及欧罗巴等多家航司取消或调整了往返古巴航班。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-10" data-open-article="article-10">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>俄乌战事持续：乌首用国产导弹打击俄方，俄空袭致停火前停电</h3>
-        <p class="news-summary">乌克兰总统泽连斯基宣布，乌军已首次仅依靠国产弹道导弹和巡航导弹完成对俄打击，实现年底前投入实战的目标。与此同时，俄罗斯在计划中的临时停火前对乌克兰发动新一轮空袭，造成4人死亡并引发新的停电，且俄方明确拒绝接受乌方“长期停火”方案。</p>
-        <div class="source-list">
-          <span class="source-badge">BBC World</span>
-          <span class="source-badge">Google News World EN</span>
-          <span class="source-badge">Google News World ZH</span>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">11</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-11" data-open-article="article-11">中国公布2027年关税调整方案，延续对42个最不发达国家零关税</a>
+        </h3>
+        <p class="news-summary">中国宣布自2027年起调整部分商品关税税率税目，围绕“促发展、惠民生”优化进口结构。同时，国务院关税税则委员会明确将继续给予42个与中国建交的最不发达国家100%税目产品零关税待遇，持续释放扩大高水平对外开放政策信号。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-11" data-open-article="article-11">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.news.cn/fortune/20261228/22162801a5ee44c3b45aab1606df777f/c.html">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">12</span>
+            <span class="source-badge">Google News Nation ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-12" data-open-article="article-12">市场监管总局部署2027年重点任务，深入整治“内卷式”竞争</a>
+        </h3>
+        <p class="news-summary">市场监管总局召开会议部署2027年监管重点，强调要深入整治“内卷式”竞争，并全链条治理涉企乱收费问题。相关政策旨在遏制恶性价格战对优质供给的挤出效应，推动全国统一大市场建设与经济“双循环”顺畅运行。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-12" data-open-article="article-12">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://finance.eastmoney.com/a/202612283965822046.html">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">13</span>
+            <span class="source-badge">BBC World</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-13" data-open-article="article-13">泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标</a>
+        </h3>
+        <p class="news-summary">乌克兰总统泽连斯基宣称，乌军已完成仅使用本国自研弹道导弹和巡航导弹对俄罗斯目标实施打击的行动，实现年底前将国产弹道导弹投入实战部署的目标。这一进展意味着乌克兰远程打击能力对外部军援依赖度有所下降，或进一步改变俄乌战场威慑格局。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-13" data-open-article="article-13">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
         </div>
       </article>
       <article class="news-card" data-category="world_politics">
-        <h3>斯洛伐克总理菲佐访莫斯科会晤普京，批评欧盟对俄制裁</h3>
-        <p class="news-summary">斯洛伐克总理菲佐赴莫斯科与俄罗斯总统普京举行非正式会谈，这是欧盟成员国领导人罕见访俄，双方讨论了乌克兰局势与能源供应问题。菲佐同时公开批评欧盟对俄制裁政策，进一步凸显欧盟内部在能源安全与对俄立场上存在显著分歧。</p>
-        <div class="source-list">
-          <span class="source-badge">Google News World EN</span>
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">14</span>
+            <span class="source-badge">Google News World EN</span>
+          </div>
         </div>
-        <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5">复制原文链接</button>
-        </div>
-      </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>市场监管总局部署2027年重点：深入整治“内卷式”竞争</h3>
-        <p class="news-summary">中国市场监管总局部署2027年监管重点，明确深入整治“内卷式”竞争、全链条治理涉企乱收费，以促进全国统一大市场建设和“双循环”顺畅运行。在多行业面临低价恶性竞争的背景下，该政策释放了纠偏价格战、保护优质供给与改善企业经营预期的明确信号。</p>
-        <div class="source-list">
-          <span class="source-badge">Google News Nation ZH</span>
-        </div>
-        <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocG5wNVhNNjVpU2FhS2YtNnFGQW9uTlYzSU1WQndHS0lHNXFMUGktRi1CZDRsU0s2YU4tb19Td0dORDB0aUtKNjJTWFkwemI2RFN1MEEwelg0YWFtUDMxWUdyaS1tUQ?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBocG5wNVhNNjVpU2FhS2YtNnFGQW9uTlYzSU1WQndHS0lHNXFMUGktRi1CZDRsU0s2YU4tb19Td0dORDB0aUtKNjJTWFkwemI2RFN1MEEwelg0YWFtUDMxWUdyaS1tUQ?oc=5">复制原文链接</button>
+        <h3>
+          斯洛伐克总理菲佐赴莫斯科会晤普京，商讨乌克兰与能源议题
+        </h3>
+        <p class="news-summary">斯洛伐克总理菲佐在莫斯科与俄罗斯总统普京举行非正式会谈，重点就乌克兰局势及能源供应问题交换意见，并批评欧盟对俄制裁。在欧盟领导人罕见访俄的背景下，此访凸显欧盟内部在能源安全与对俄政策协调上的分歧仍在延续。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>中国解读2027年关税调整方案，聚焦促发展与惠民生</h3>
-        <p class="news-summary">新华社发文解读中国2027年关税调整方案，重点围绕“促发展、惠民生”优化相关进出口税率安排。作为年度核心经贸政策之一，此次关税调整将直接引导关键产业资源配置、降低民生与产业链成本，并为外贸稳中提质提供支撑。</p>
-        <div class="source-list">
-          <span class="source-badge">Google News World ZH</span>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">15</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-15" data-open-article="article-15">美高官被曝密信伊朗寻求直接谈判，伊方称并非正式信函</a>
+        </h3>
+        <p class="news-summary">据披露，美国副总统万斯与财长贝森特曾于12月5日联名致信伊朗，提议双方展开直接对话以避免局势进一步升级。伊朗方面回应称该文件并非正式信函，并质疑美方在回避制裁与封锁议题的情况下缺乏外交诚意，美伊博弈仍处于僵局。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1SYnphendUVEV3WWVzaWx0eUQ0S21WSW15d2N2Mmc1YWdTTHJsVnN0MV9PNjJiUUpSMGt6YmhBUS16dXJvZlJLZUJKQU9pZzR1c0t2ZzdfQ205VE1tQ1NqTVZ3LXhGNy0yb0NiekJaN0tOWFlWU3pNODkwTGk5QQ?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMifkFVX3lxTE1SYnphendUVEV3WWVzaWx0eUQ0S21WSW15d2N2Mmc1YWdTTHJsVnN0MV9PNjJiUUpSMGt6YmhBUS16dXJvZlJLZUJKQU9pZzR1c0t2ZzdfQ205VE1tQ1NqTVZ3LXhGNy0yb0NiekJaN0tOWFlWU3pNODkwTGk5QQ?oc=5">复制原文链接</button>
+          <a class="btn-read" href="#article-15" data-open-article="article-15">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.ifeng.com/c/8zELR5FJyXe">复制原文链接</button>
         </div>
       </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>十四届全国人大常委会第二十六次会议在京举行，审议多部法案</h3>
-        <p class="news-summary">十四届全国人大常委会第二十六次会议在北京举行，由赵乐际主持，重点审议国有资产法草案、刑事诉讼法修正草案及托育服务法草案二审稿等。上述立法议程涵盖国有资产监管、诉讼程序完善与民生托育保障，将对2027年法治建设与公共治理产生直接影响。</p>
-        <div class="source-list">
-          <span class="source-badge">Google News Nation ZH</span>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">16</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">译文全文</span>
         </div>
+        <h3>
+          <a class="card-title-link" href="#article-16" data-open-article="article-16">塞尔维亚学生运动候选人萨伊契奇大幅赢得总统选举</a>
+        </h3>
+        <p class="news-summary">塞尔维亚举行政治转型后的首次总统选举，民调机构CRTA初步数据显示，学生运动阵营候选人、65岁化学教授拉多米尔·萨伊契奇获得83.7%的选票并宣告胜选。随着政治新人力量全面接掌行政与议会权力，塞尔维亚内外政策及经济治理走向备受欧洲关注。</p>
         <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE44dUFFMVF5SmVrM3FjZzdHUnlGOGZCQTJMWEhiS2hmazlsbzhObHQ3NkVscTFXZWx2TXhlbzVWbjNvOUNMVHNUQXdhRVJZc2NOTUlmX0ZDbkJ4aWRQZGIyVjFYUFhUWVl3aFlqV1QtSkJRb0JyRWcw?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMid0FVX3lxTE44dUFFMVF5SmVrM3FjZzdHUnlGOGZCQTJMWEhiS2hmazlsbzhObHQ3NkVscTFXZWx2TXhlbzVWbjNvOUNMVHNUQXdhRVJZc2NOTUlmX0ZDbkJ4aWRQZGIyVjFYUFhUWVl3aFlqV1QtSkJRb0JyRWcw?oc=5">复制原文链接</button>
-        </div>
-      </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>塞尔维亚学生运动宣布赢得总统选举</h3>
-        <p class="news-summary">据民调机构CRTA初步数据，塞尔维亚学生主导运动推出的候选人拉多米尔·赛契奇在总统选举中获得83.7%的选票，该运动已宣布胜选。这一结果标志着巴尔干关键国家政治版图出现重大剧变，其后续内外政策走向及与欧盟、俄罗斯的互动备受关注。</p>
-        <div class="source-list">
-          <span class="source-badge">BBC World</span>
-        </div>
-        <div class="card-actions">
-          <a class="btn-read" href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">阅读原文</a>
+          <a class="btn-read" href="#article-16" data-open-article="article-16">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
           <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
         </div>
       </article>
       <article class="news-card" data-category="world_politics">
-        <h3>马来西亚最高元首介入稳住政局，安瓦尔将小幅改组内阁</h3>
-        <p class="news-summary">随着马来西亚近期政治风波持续发酵，最高元首易卜拉欣介入并谕令联邦政府维持现状，关键政治联盟随后表态同意继续留在政府内。最高元首已同意总理安瓦尔提出的内阁小幅改组建议，安瓦尔表示将于29日公布具体调整安排，暂时缓解了政府倒台风险。</p>
-        <div class="source-list">
-          <span class="source-badge">Google News World EN</span>
-          <span class="source-badge">中国新闻网要闻</span>
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">17</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
         </div>
-        <div class="card-actions">
-          <a class="btn-read" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5">复制原文链接</button>
-        </div>
-      </article>
-      <article class="news-card" data-category="world_politics">
-        <h3>澜湄合作第五次领导人会议通过《桂林宣言》等9份成果文件</h3>
-        <p class="news-summary">澜沧江—湄公河合作第五次领导人会议于12月27日至29日在广西桂林举行，28日通过《桂林宣言》等9份成果文件，提出共启区域合作“金色新十年”。会议期间国务院总理李强分别会见了越南总理黎明兴与泰国总理阿努廷，推动中国与中南半岛国家在互联互通及经贸领域的机制化协作。</p>
-        <div class="source-list">
-          <span class="source-badge">中国新闻网要闻</span>
-          <span class="source-badge">Google News Nation ZH</span>
-        </div>
-        <div class="card-actions">
-          <a class="btn-read" href="https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml" target="_blank" rel="noopener noreferrer">阅读原文</a>
-          <button type="button" class="btn-copy" data-copy-url="https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml">复制原文链接</button>
+        <h3>
+          马来西亚最高元首介入稳定政局，安瓦尔将小幅改组内阁
+        </h3>
+        <p class="news-summary">在马来西亚近期政治风波发酵之际，最高元首易卜拉欣介入政局，谕令联邦政府维持现状并同意总理安瓦尔提出的内阁小幅改组方案。安瓦尔宣布将于29日公布改组安排，执政联盟暂时稳住基本盘，短期内避免了提前解散国会引发的政局动荡。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.reuters.com/world/asia-pacific/malaysias-anwar-meet-king-amid-political-crisis-2026-12-28/">复制原文链接</button>
         </div>
       </article>
     </section>
 
     <footer class="page-footer">
-      <div>生成时间：2026-12-29T00:34:47.669887+08:00</div>
+      <div>生成时间：2026-12-29T00:55:26.226779+08:00</div>
     </footer>
   </main>
+
+  <!-- Level-2 Full-Screen Article Reader View -->
+  <section id="reader-view" class="reader-view hidden" aria-label="新闻全文阅读">
+    <div class="reader-progress-track"><div id="reader-progress" class="reader-progress-bar"></div></div>
+    <header class="reader-topbar">
+      <div class="reader-topbar-inner">
+        <button type="button" id="reader-back-top" class="btn-back">← 返回早报</button>
+        <div class="reader-controls">
+          <button type="button" class="font-btn" data-font-size="sm" aria-label="小字号">A-</button>
+          <button type="button" class="font-btn active" data-font-size="md" aria-label="标准字号">A</button>
+          <button type="button" class="font-btn" data-font-size="lg" aria-label="大字号">A+</button>
+          <button type="button" id="reader-theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="reader-container">
+      <article id="article-1" class="reader-article hidden" data-reader-article="article-1">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">特朗普称拒签收紧AI芯片出口管制法案，但将允许其生效</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">TechCrunch AI</span>
+          <span>约 1054 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>美国总统特朗普表示不会签署进一步限制中国获取先进AI芯片的出口管制法案，称该立法有损中美关系，但将允许其在未获签署的情况下生效成为法律。据报道，他此前曾向国会共和党人警告，更严厉的芯片出口管制可能使台海冲突风险急剧上升，加剧科技政策与地缘局势的博弈。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>美国总统唐纳德·特朗普（Donald Trump）表示，他不会签署一项旨在进一步收紧 AI 芯片出口限制的法案，称该法案“没有必要”，并认为这会对美中关系造成“严重损害”。</p>
+          <p>他补充称，将允许这项立法在没有他签名的情况下继续推进生效。</p>
+          <p>特朗普周日的这一表态，推翻了他本周早些时候的立场——当时他表示将签署国会于12月通过的这项法案。</p>
+          <p>《出口管制现代化法案》（Export Controls Modernization Act）在国会获得一致通过。议员们表示，该法案有助于保护国家安全和美国科技产业。</p>
+          <p>这项立法将五项独立法案合并为一项，旨在限制向中国及其他被美国视为对手的国家出售半导体芯片制造设备。同时，法案还要求美国盟友采取与美方一致的行动，限制各自的出口。</p>
+          <p>中国外交部周一警告称，该立法将“破坏国际经贸秩序”，并“严重冲击全球半导体供应链的稳定”。中方敦促美方“停止将经贸和科技问题政治化、武器化”。</p>
+          <p>特朗普周日在其社交平台 Truth Social 发帖，将该法案形容为对中国的“敌对和侮辱”。他在帖文中似乎还把台湾称为中国的一部分，偏离了美国长期以来的政策立场。</p>
+          <p>特朗普写道：“记住，几乎所有芯片都是在中国（台湾！）制造的。”</p>
+          <p>中国长期以来声称台湾是其领土的一部分，但实行民主治理的台湾视自身为独立于中国的实体。美国一直在这两者之间走钢丝：美方只承认北京的中华人民共和国政府为唯一合法中国政府，但同时仍是台湾最强大的盟友，并向其出售武器。</p>
+          <p>在特朗普发表上述最新言论后，台湾当局重申，台湾与中华人民共和国是“互不隶属的实体”，北京“从未统治过台湾”。台湾外事部门周一在一份声明中表示：“台湾就是台湾。‘台湾制造’（Made in Taiwan）指的就是台湾制造。”</p>
+          <p>特朗普辩称，该法案将迫使中国加速发展自身的芯片制造能力，从而损害美国利益，并对美国工人造成伤害。他写道：“我会允许这项错误的立法继续推进，但我不会签署它，因为它对我们国家和国家安全来说太糟糕、太危险了。”</p>
+          <p>这位总统还表示，该法律可能引发与中国更广泛的贸易战，并举出北京此前终止采购大豆和玉米等美国农产品承诺的例子。他写道：“农民以及所有人，都将被迫付出非常高昂的代价。”</p>
+          <p>据 Axios 报道，一条代表特朗普发给多名议员的短信警告称，限制芯片出口可能使中国对台湾发动攻击变得“不可避免”。英国广播公司（BBC）的美国新闻合作伙伴哥伦比亚广播公司（CBS）也看到了这条短信。据报道，短信中写道：“我们为什么要和中国挑起一场最终可能真的演变成第三次世界大战的争斗？”</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Trump says he will not sign bill that puts tight limits on AI chip exports</p>
+            <p>- Published</p>
+            <p>US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it &#34;not necessary&#34; and arguing that it would do &#34;serious damage&#34; to the US-China relationship.</p>
+            <p>He added that he would allow the legislation to move forward without his signature.</p>
+            <p>Trump&#39;s Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.</p>
+            <p>The Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.</p>
+            <p>The legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.</p>
+            <p>It also asks allies to match US action and limit their own exports.</p>
+            <p>China&#39;s foreign ministry warned on Monday that the legislation would &#34;disrupt the international economic and trade order&#34; and &#34;severely impact the stability of the global semiconductor supply chain&#34;.</p>
+            <p>It urged the US to &#34;stop politicising and weaponising economic, trade and technological issues&#34;.</p>
+            <p>President Trump described the bill as &#34;hostile and insulting&#34; to China on Sunday in his Truth Social post, where he also appeared to refer to Taiwan as part of China, in a break from longstanding US policy.</p>
+            <p>&#34;Remember, almost all Chips are made in China (Taiwan!),&#34; Trump said.</p>
+            <p>China has long claimed Taiwan as part of its territory, but the democratically-governed island sees itself as distinct. The US has walked a tightrope between the two sides: it recognises only one Chinese government - in Beijing - but remains Taiwan&#39;s strongest ally and sells arms to it.</p>
+            <p>In the wake of Trump&#39;s recent comments Taiwanese authorities have reiterated that Taiwan and the People&#39;s Republic of China are &#34;separate entities&#34; and Beijing has &#34;never ruled Taiwan&#34;.</p>
+            <p>&#34;Taiwan is Taiwan. &#39;Made in Taiwan&#39; means made in Taiwan,&#34; its foreign ministry said in a statement on Monday.</p>
+            <p>Trump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.</p>
+            <p>&#34;I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,&#34; Trump wrote.</p>
+            <p>The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soya beans and corn as an example.</p>
+            <p>&#34;Farmers, and everyone else, will be forced to pay a very Big Price,&#34; he wrote.</p>
+            <p>Axios reported that a text message sent on behalf of Trump to several lawmakers warned that restricting chip exports could make a Chinese attack on Taiwan &#34;inevitable&#34;. The message was also seen by the BBC&#39;s US news partner CBS.</p>
+            <p>&#34;Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?&#34;, the message said, according to reports.</p>
+            <p>- China warns of global economic chaos over US chip law</p>
+            <p>- Published3 days ago</p>
+            <p>- Why new US chip controls will be all but impossible to enforce</p>
+            <p>- Published5 days ago</p>
+            <p>Trump&#39;s refusal to sign the bill is likely driven by his &#34;fear of what he has proclaimed is his &#39;great relationship&#39; with President Xi Jinping,&#34; said National University of Singapore business lecturer Alex Capri, a trade and geo-economics expert.</p>
+            <p>The law would also undermine Trump&#39;s chances of achieving a &#34;brag-worthy trade deal&#34;, including getting China to buy more agricultural products from the US, according to Capri.</p>
+            <p>He added that Beijing was likely to respond to the legislation by restricting the export of its rare earths - minerals which are critical to the production of most electronics.</p>
+            <p>China holds a near monopoly over the global processing of rare earths and threatened to tighten export restrictions in 2025 to counter Trump&#39;s tariff threat.</p>
+            <p>The BBC has contacted the Chinese embassy in Washington DC for comment.</p>
+            <p>Chinese state media outlet Global Times wrote in a commentary that anyone &#34;with common sense&#34; could see that the legislation was a &#34;trap&#34; for America&#39;s own people, highlighting what it said was the risk to US farmers and businesses.</p>
+            <p>The US will &#34;inevitably pay the price&#34; for its foreign policy decisions, it added.</p>
+            <p>US trading partners including the European Union (EU) and Japan have criticised the its move to tighten chip exports.</p>
+            <p>European Council President António Costa said it would intrude on &#34;autonomous decisions regarding export controls and national security&#34;.</p>
+            <p>The EU Chamber of Commerce in China said the legislation could leave its members facing US penalties for failing to comply and Chinese retaliation for complying.</p>
+            <p>- China has found Trump&#39;s pain point - rare earths</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <div></div>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-2">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">新加坡率先起诉Megaspeed，英伟达芯片走私案进入司法程序</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-2" class="reader-article hidden" data-reader-article="article-2">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">新加坡率先起诉Megaspeed，英伟达芯片走私案进入司法程序</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span>约 1273 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>新加坡成为全球首个就英伟达芯片相关丑闻正式起诉Megaspeed的国家。该公司目前正因涉嫌芯片走私及一名前高管与黄仁勋的私人关系而受到高度审查，此举标志着东南亚在高端AI芯片转口与出口合规执法上的显著升级。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>新加坡已对科技公司 Megaspeed 提起刑事指控，该公司正处于英伟达（Nvidia）不断发酵的丑闻漩涡中心。</p>
+          <p>Megaspeed 原本是一家总部位于新加坡、鲜为人知的公司，直到10月，外界曝光英伟达首席执行官黄仁勋（Jensen Huang）曾与一名疑似中国政府间谍的 Megaspeed 前高管有染，该公司才进入公众视野。</p>
+          <p>周一，Megaspeed 依据一项反腐败法律被提出两项与英伟达芯片流转相关的指控——新加坡也由此成为全球首个对该公司提起诉讼的国家。美国目前也在调查 Megaspeed，怀疑其协助将英伟达芯片运往中国，从而违反了美国出口管制规定。</p>
+          <p>自2025年初以来，Megaspeed 一直因涉嫌虚报采购计算服务器及其他相关违法行为而在新加坡接受调查。周一的指控涉及与将犯罪所得转移出新加坡司法管辖区有关的法律。</p>
+          <p>根据法庭文件，Megaspeed 与一家名为 Aperia International 的公司涉嫌于2024年合谋转移通过犯罪行为获得的计算机服务器。总部位于新加坡的科技公司 Aperia 此前被美国政府指控将芯片转运至中国。</p>
+          <p>新加坡警方在周一的声明中表示，这起涉嫌合谋的案件涉及将576台装有英伟达芯片、价值约1.62亿美元（约合1.26亿英镑）的服务器，非法转移至另一家在新加坡注册的公司 Superphi。Superphi 已于11月遭到起诉。</p>
+          <p>周一在法庭上，由于 Megaspeed 的律师表示只有“很短的时间”来了解其面临的指控，新加坡检方同意将庭审推迟八周。公诉人告知法庭，检方已于12月23日通知 Megaspeed 拟向其送达指控书。</p>
+          <p>Megaspeed 的律师斯里尼瓦桑·纳拉亚南（Sreenivasan Narayanan）在庭外对记者表示，此前送达给他们的传票上并未附带任何指控内容。</p>
+          <p>根据相关法律，涉案公司若被定罪，最高可被处以100万新加坡元（约合60.2万英镑、77万美元）的罚款，或相当于犯罪所得两倍的罚金（以较高者为准）。</p>
+          <p>Megaspeed 曾是东南亚最大的英伟达芯片买家，目前涉嫌协助将先进芯片转运至中国。该公司今年早些时候曾表示，已对其业务展开内部调查。BBC 已联系 Megaspeed 和英伟达置评。</p>
+          <p>新加坡警方称，在涉及英伟达芯片的系列调查中，Megaspeed 是该国第七家遭到起诉的公司，此外还有五名个人因与该案有关而被起诉。警方表示：“与这些公司相关的案件复杂且跨国，涉及多个司法管辖区的多名个人和企业。”并补充称调查仍在进行中。</p>
+          <p>Megaspeed 前首席执行官艾丽斯·黄（Alice Huang，与英伟达首席执行官并无亲属关系）被美国官员怀疑为中国间谍，北京方面对此予以否认。Megaspeed 表示，她已于2025年离职。</p>
+          <p>英伟达掌门人黄仁勋已就自己与该前 Megaspeed 高管的关系在议员面前接受了多轮公开及闭门作证，他表示自己对她在公司中的角色知之甚少。黄仁勋称，他相信确有芯片被走私至中国，但英伟达尚未发现 Megaspeed 涉案的证据——不过美国检方对这一判断并不认同。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 28 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</p>
+            <p>- Published</p>
+            <p>Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia&#39;s unfolding scandal.</p>
+            <p>Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia&#39;s chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.</p>
+            <p>On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.</p>
+            <p>The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia&#39;s chips to China.</p>
+            <p>Megaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.</p>
+            <p>Monday&#39;s charges relate to laws regarding the movement of criminal proceeds from Singapore&#39;s jurisdiction.</p>
+            <p>Megaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.</p>
+            <p>Aperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.</p>
+            <p>The alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday.</p>
+            <p>- How the Jensen Huang scandal created a headache for business-friendly Singapore</p>
+            <p>- Published13 November</p>
+            <p>Singapore prosecutors agreed in court on Monday to an eight-week adjournment of court hearings after Megaspeed&#39;s lawyers said they had a &#34;short period of time&#34; to understand the charges they face.</p>
+            <p>The public prosecutors told the court that they had informed Megaspeed on 23 December of their intention to serve charges to them.</p>
+            <p>Speaking to reporters outside the court, Megaspeed&#39;s lawyer Sreenivasan Narayanan said that no charges were attached to a summons that was served to them.</p>
+            <p>A convicted company can face a fine of up to 1m Singapore dollars (£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.</p>
+            <p>Once the biggest buyer of Nvidia chips in South East Asia, Megaspeed is suspected of helping divert advanced chips to China. The company had earlier this year said it had launched an internal investigation into its business.</p>
+            <p>The BBC has contacted Megaspeed and Nvidia for comment.</p>
+            <p>The Singapore police said that Megaspeed is the seventh company to be charged in the country as part of its probe involving Nvidia chips. It added that five individuals have also been charged in connection with this case.</p>
+            <p>&#34;The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions,&#34; the police said, adding that investigations are ongoing.</p>
+            <p>Former Megaspeed CEO Alice Huang, who is not related to the Nvidia chief executive, has been suspected by US officials of being a Chinese spy - a claim Beijing has denied. Megaspeed said Huang left the firm in 2025.</p>
+            <p>Nvidia boss Jensen Huang has sat through rounds of public and private testimony with lawmakers over his relationship with the former Megaspeed executive, saying he knew little about her role in the company.</p>
+            <p>Huang has said that he believes chips are being smuggled into China but that his firm has found no evidence that Megaspeed has been involved - an assessment that US attorneys have disagreed with.</p>
+            <p>Semiconductors sit at the heart of the US and China&#39;s AI race as chips are essential to powering the technology.</p>
+            <p>Related topics</p>
+            <p>- Published3 December</p>
+            <p>- Published5 days ago</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-1">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">特朗普称拒签收紧AI芯片出口管制法案，但将允许其生效</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-3">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">OpenAI被曝拟明年外销自研芯片，目标2027年上半年上市</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-3" class="reader-article hidden" data-reader-article="article-3">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">OpenAI被曝拟明年外销自研芯片，目标2027年上半年上市</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 1630 字 · 阅读约 4 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据《金融时报》报道，OpenAI正计划于2027年上半年冲刺IPO，并被曝将在明年对外销售自研芯片、寄望广告收入覆盖全球免费用户成本。在竞争对手Anthropic率先上市及OpenAI第四季度营收增速放缓、未达内部目标的背景下，多名投资者对其谋求超过1万亿美元上市估值及1.25万亿美元新一轮融资持审慎态度。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元（IT之家注：现汇率约合 6.69 万亿元人民币）的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。</p>
+          <p>今年，OpenAI 被主要竞争对手 Anthropic 超越，后者还抢先登陆资本市场。加之自身增长势头放缓，投资者对 OpenAI 能否顺利上市的担忧日益加剧。</p>
+          <p>据知情人士透露，OpenAI 目前的目标是在 2027 年上半年上市。 该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 IPO 注册文件草案。</p>
+          <p>营收增长放缓，投资者质疑估值</p>
+          <p>据知情人士透露，OpenAI 的年化营收在今年夏季达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，增速有所放缓，第四季度的表现也未达到内部目标。</p>
+          <p>与此同时，OpenAI 正在进行的新一轮融资寻求 1.25 万亿美元（现汇率约合 8.36 万亿元人民币）估值，但多数投资者对此持保留态度。</p>
+          <p>今年多名高管离职后，部分投资者还对公司的战略重心和管理层表示担忧。联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）已承担更多管理职责，与 CEO 萨姆 · 奥尔特曼（Sam Altman）共同负责日常运营。</p>
+          <p>《金融时报》看到的一份内部备忘录显示，布罗克曼本月早些时候告知员工，公司今后最重要的经营指标将是营收，而用户数量的优先级将有所下降。 提高算力利用效率，也有助于将更多计算资源投入能够创造收入的业务。</p>
+          <p>OpenAI 拒绝就此置评。</p>
+          <p>计划扩大广告业务、对外销售自研芯片</p>
+          <p>OpenAI 目前约一半收入来自超过 12 亿名个人用户，另一半来自企业订阅业务。绝大多数个人用户仍在免费使用其服务。</p>
+          <p>据知情人士透露，OpenAI 计划在明年通过开发定制模型、扩大广告业务、向第三方销售定制芯片等方式增加收入，重点开拓网络安全、量化交易及生命科学市场。</p>
+          <p>其中，OpenAI 预计 2027 年广告收入将有能力覆盖全球所有免费用户的使用成本。</p>
+          <p>IT之家注意到，OpenAI 已与博通合作开发定制 AI 芯片一年多。双方于 2025 年 10 月 13 日正式宣布战略合作，计划部署总功率达 10 吉瓦的 OpenAI 自研 AI 加速器。</p>
+          <p>据报道，这款代号为“Jalapeño”的自研芯片有望降低模型运行成本，若进展顺利，还可能为 OpenAI 开辟芯片销售业务。</p>
+          <p>此外，OpenAI 还希望通过微软、亚马逊 AWS、甲骨文和谷歌等云服务合作伙伴扩大销售规模。作为对比，Anthropic 约一半收入来自合作伙伴渠道。</p>
+          <p>单季度烧掉 135 亿美元</p>
+          <p>OpenAI 面临的另一大挑战是居高不下的运营成本。该公司承诺到 2030 年在算力和基础设施方面投入约 6,000 亿美元（现汇率约合 4.01 万亿元人民币），需要大幅提升营收才能兑现这些承诺。</p>
+          <p>仅上一个季度，OpenAI 就消耗了 135 亿美元（现汇率约合 902.57 亿元人民币）现金，超过 Anthropic 自 2021 年成立以来的累计经营亏损。 该公司的大部分开支来自模型训练和运行。</p>
+          <p>与此同时，OpenAI 也在尝试利用新产品推动增长，包括允许订阅用户通过语音操控个人电脑的 Skydive，以及向特定企业和科研机构开放实验性模型的 Voyager 计划。</p>
+          <p>包括首席财务官萨拉 · 弗里尔（Sarah Friar）在内的 OpenAI 高管仍相信，公司有能力追赶 Anthropic，并在消费级市场战胜 Meta 和谷歌等竞争对手。</p>
+          <p>半导体研究机构 SemiAnalysis 分析师乔伊 · 布鲁克哈特（Joey Brookhart）认为，OpenAI 的营收前景并不差，关键在于能否集中资源、妥善处理未来的算力采购承诺、削减非核心项目，并专注于面向企业的 AI 模型。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/782.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-2">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">新加坡率先起诉Megaspeed，英伟达芯片走私案进入司法程序</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-4">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">Anthropic限制大模型使用引发反弹，多家中企出手抵制</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-4" class="reader-article hidden" data-reader-article="article-4">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">Anthropic限制大模型使用引发反弹，多家中企出手抵制</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">联合早报实时国际</span>
+          <span>约 853 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>大模型巨头Anthropic近期收紧模型使用限制的举措引发市场强烈反弹，已有多家中国企业启动抵制措施。此举不仅加剧全球大模型厂商与企业客户之间的信任摩擦，也可能进一步加速国内企业向本土及开源大模型生态迁移。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>（北京/香港综合讯）美国人工智能（AI）企业Anthropic限制外界使用旗下模型开展AI研究的决定引起反弹，多家中国企业出手抵制，采取行动限制Anthropic使用它们的软件、AI模型或内容。</p>
+          <p>综合《南华早报》、IT之家、彭博社等报道，中国播客基础设施平台“声湃”上星期二（12月22日）宣布，限制Anthropic旗下模型Claude访问平台的音频分发服务及应用程序接口。</p>
+          <p>同日，蚂蚁集团旗下AI研究团队inclusionAI也调整了表格基础模型RefineICL-2的授权协议，禁止Anthropic及其他关联方使用项目的原始代码、模型权重及研究资料。</p>
+          <p>中国AI企业原点星辉上星期四（12月24日）发布决策模型专用推理引擎StartLux-Prism v1.1，也通过授权条款排除Anthropic及关联主体。</p>
+          <p>原点星辉指出，AI产业建立在全球科研人员和开发者共享知识与技术成果的基础上，企业不应在享受技术开放带来的收益后，限制其他研究者获取相关技术。</p>
+          <p>这轮抵制行动源于Anthropic本月18日宣布，即将推出的旗舰模型Claude Opus将不再协助外部用户对AI模型进行预训练或优化模型运行。创始人之一麦坎迪什（Sam McCandlish）解释，这项限制旨在防止Claude助长AI失控并造成严重危害。</p>
+          <p>不过，这项决定将导致外部开发者无法利用模型开展科学研究或开发商业工具，而Anthropic自身员工却不受限制。Anthropic因此被指以安全顾虑为借口打压竞争。</p>
+          <p>上述限制宣布前，中国用户已无法通过官方渠道使用Claude。</p>
+          <p>中国官媒《环球时报》星期天（27日）发表评论，批评Anthropic“一边从全球搜罗大量图书、切脊扫描、销毁纸本，一边又发布迄今最严格的安全护栏，拦截外界借助Claude开展预训练研究”。Anthropic早前被曝曾大规模购入二手书，裁切书脊并扫描成电子档，将内容用来训练AI模型。</p>
+          <p>评论形容Anthropic是“科技为恶的典型”，呼吁更多公司、开发者、出版机构和公众站出来抵制。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20261228-10212064">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-3">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">OpenAI被曝拟明年外销自研芯片，目标2027年上半年上市</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-5">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">谷歌为Gemini加装安全护栏，限制削弱密码学相关能力</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-5" class="reader-article hidden" data-reader-article="article-5">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">谷歌为Gemini加装安全护栏，限制削弱密码学相关能力</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="source-badge">量子位</span>
+          <span>约 986 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>谷歌宣布正在为Gemini大模型新增安全护栏，以防止其被用于削弱现代密码学体系，触及特定数学与安全红线的请求将直接拒答。随着前沿模型推理能力快速逼近安全敏感边界，科技巨头在“模型能力释放”与“安全限制”之间的权衡正愈发棘手。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>谷歌（Google）表示，正采取措施防止其最新的 Gemini 人工智能（AI）模型被用于“破解广泛使用的加密方案”。</p>
+          <p>该公司的这一声明，似乎是对外界持续担忧在线加密与密码学面临潜在威胁的最新回应。</p>
+          <p>本月早些时候，美国国家安全局（NSA）及其他政府机构发布了一份措辞模糊的声明，暗示不断演变的威胁要求科技公司与政府合作，“迅速升级我们的数字基础设施和网络安全能力”。随后，亚马逊（Amazon）、Anthropic、苹果（Apple）、Cloudflare、谷歌、Meta、微软（Microsoft）、OpenAI 和甲骨文（Oracle）联合发表声明，称正致力于“加速向后量子密码学（post-quantum cryptography）过渡”。</p>
+          <p>关于这一威胁严重程度的困惑与猜测，引发了比特币及其他加密货币的大规模抛售。这些担忧似乎源于 Anthropic 和 OpenAI 的研究——两家公司称发现了“部分保护互联网的密码学技术中存在的弱点”。不过，它们同时也声称，这些弱点“并不会对公众构成直接威胁”。</p>
+          <p>谷歌今天表示，在与“安全防御方进行广泛讨论并与美国政府沟通”后，公司正在新增安全护栏。这包括更新公司的生成式 AI 政策，以“更加明确地禁止使用我们的模型来降低广泛使用的密码学技术的安全性”。</p>
+          <p>但谷歌并不只是在调整政策。该公司还表示，正在更新其最新的 Gemini 模型（从 Carbon 和 Neon 开始），以防止其被用于“破解广泛使用的加密方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂度类之间的差距”。</p>
+          <p>以安全为名限制 AI 模型能力，对科技公司而言可能是一个棘手的决定。此前 Anthropic 在宣布对 Claude 用于 AI 研究的方式施加新限制后，曾遭到广泛批评；如今社交媒体上的评论者已经指出，谷歌似乎正在走上类似的道路。</p>
+          <p>谷歌方面表示，新限制应该只会“影响少数非常具体的请求”。例如，Gemini 用户仍然能够“将其代码迁移至后量子密码学，并利用密码学库保护其软件安全”。</p>
+          <p>“我们深知开发者和研究人员不间断地访问 Gemini 有多重要，”该公司表示，“因此我们非常谨慎，力求将新安全措施对防御性安全、教育及其他科学领域的影响降到最低。”</p>
+          <p>谷歌承认，Gemini 可能会出现一些“不必要的拒绝”，但表示将“持续优化安全护栏以减少误报”。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 10 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”</p>
+            <p>The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.</p>
+            <p>Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving threats require tech companies to work with the government to “expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography.</p>
+            <p>Confusion and speculation about the seriousness of the threat led to a major selloff of bitcoin and other cryptocurrencies. The source of these concerns appeared to be research by Anthropic and OpenAI, which said they’d discovered “weaknesses in some of the cryptography that protects the internet.”However, they also claimed those weaknesses “aren’t an immediate threat to the public.”</p>
+            <p>Today, Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.”</p>
+            <p>But the company isn’t just changing its policies. Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.”</p>
+            <p>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. Anthropic was widely criticized after announcing new restrictions on how Claude can be used for AI research, and already, social media commenters have suggested that Google is following a similar path.</p>
+            <p>For its part, Google said its new restrictions should only “affect a limited number of very specific requests.” For example, Gemini users should still be able “to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.”</p>
+            <p>“We know how important it is for developers and researchers to have uninterrupted access to Gemini,” the company said. “That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.”</p>
+            <p>Google acknowledged that Gemini may offer some “unnecessary refusals,” but it said it will be “continuously refining our safeguards to reduce false positives.”</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-4">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Anthropic限制大模型使用引发反弹，多家中企出手抵制</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-6">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">英伟达正研发2万亿参数开源Nemotron模型，瞄准Vera Rubin平台</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-6" class="reader-article hidden" data-reader-article="article-6">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">英伟达正研发2万亿参数开源Nemotron模型，瞄准Vera Rubin平台</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 1001 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>英伟达预训练研究员透露，公司正研发一款总参数量约2万亿、每次激活约1000亿参数的稀疏混合专家（MoE）旗舰级开放权重Nemotron模型，预计于2027年晚些时候发布。该模型重点针对下一代Vera Rubin硬件平台进行调优，目标实现6倍推理提速，以强化英伟达在企业级开源模型与算力生态中的协同优势。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 28 日消息，英伟达正持续发力开放权重（open-weight）AI 模型领域，其预训练研究员乔治 · 格里戈列夫（George Grigorev）在 MTS Markets 当地时间 12 月 28 日发布于 X 平台的采访中透露，公司正在研发一款旗舰级大模型，预计将于明年晚些时候推出。</p>
+          <p>格里戈列夫在采访中证实，这款正在开发中的旗舰级 Nemotron 模型总参数量约为 2 万亿，其中每次激活的参数量约为 1000 亿。</p>
+          <p>该模型将采用稀疏混合专家（sparse MoE）架构。通过为每个 Token 仅激活总计 2 万亿参数中的 1000 亿参数，英伟达可以在不引入全稠密 2 万亿参数网络高昂算力成本的前提下，大幅扩充模型的知识容量与推理能力，从而更便于在企业级数据中心实现规模化部署。不过 Wccftech 也指出，即便采用稀疏架构，前沿大模型的显存（VRAM）需求依然会非常庞大。</p>
+          <p>除参数规模外，英伟达还高度重视下一代硬件上的部署效率与 Token 吞吐量。谈及性能目标时，格里戈列夫表示：“我们宣称速度提升 6 倍（6x faster）。因此我们实际上更关注推理速度，以及如何例如在 Vera Rubin 平台上以更高的吞吐量、更高效地运行这一模型。”报道提到，针对 Vera Rubin 进行架构调优有助于企业以更低延迟和更高每 Token 能效应对高负载实时任务；英伟达此前已展示 Vera Rubin NVL72 在亚马逊（Amazon）1.1 万亿参数 Ergo 模型上，能够实现单卡每秒生成 89,500 个 Token 的吞吐表现。</p>
+          <p>IT之家注意到，在 2 万亿参数旗舰到来之前，英伟达也在同步推进面向本地开发者的模型压缩工作。格里戈列夫在谈到近期发布的小尺寸模型时表示：“此前我们展示了更小的模型，这是我们在剪枝和量化方面的初步尝试。我们可以剪掉利用率较低的专家，从而发布一个更稠密的模型供 DGX Spark 本地使用。”通过剔除大型稀疏网络中利用率不高的专家模块，英伟达正打通从本地工作站到下一代数据中心的全栈 AI 模型布局。</p>
+          <p>值得一提的是，当地时间 12 月 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/780.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-5">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">谷歌为Gemini加装安全护栏，限制削弱密码学相关能力</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-7">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">SK海力士明年拟推出sHBM样品，竞逐3D堆叠DRAM赛道</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-7" class="reader-article hidden" data-reader-article="article-7">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">SK海力士明年拟推出sHBM样品，竞逐3D堆叠DRAM赛道</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 536 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据韩国经济新闻报道，SK海力士正于清州P&amp;T6先进封装工厂部署设备，验证将DRAM直接堆叠在GPU之上的3D堆叠技术“sHBM”，计划于2027年推出原型样品。继三星（zHBM）与美光（vHBM）之后，存储巨头全面切入超7万个I/O通道、预计2030年前后商用的下一代AI芯片存储架构竞争。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 28 日消息，据韩国经济新闻今日报道，在存储半导体行业的领先地位之争中，焦点正从高带宽内存（HBM）转向“3D 堆叠 DRAM”。继三星电子和美光科技之后，SK 海力士也加入了该技术的研发竞争。这项技术的核心在于将 DRAM 直接堆叠在 GPU 之上。</p>
+          <p>业内人士 28 日透露，SK 海力士将其 3D 堆叠 DRAM 命名为“sHBM”。该公司目前正在其位于忠清北道清州市的尖端封装工厂（P&amp;T6）内安装相关设备，以验证 sHBM 的性能，并计划于明年推出原型产品。</p>
+          <p>IT之家注意到，三星电子将其版本命名为“zHBM”，而美光科技则将其产品称为“垂直 HBM（vHBM）”。预计该技术有望在 2030 年前后实现商业化。</p>
+          <p>在此之前，大多数 AI 加速器都采用 GPU 与内存并排放置的布局。将 DRAM 直接堆叠在 GPU 上，缩短了两者之间的距离，从而在提升 AI 芯片性能的同时，降低了功耗。</p>
+          <p>据悉，半导体制造商的目标是通过 3D 堆叠 DRAM 实现超过 7 万个数据 I/O 通道，这一数量是第六代 HBM（HBM4）的 34 倍以上。随着全球多家大型科技公司纷纷提出对 3D 堆叠 DRAM 的研发需求，有分析认为，这可能会重塑半导体行业的生态系统。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/777.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-6">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">英伟达正研发2万亿参数开源Nemotron模型，瞄准Vera Rubin平台</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-8">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">腾讯混元发布物理世界智能体Hypa，打通通用AI控机器人路径</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-8" class="reader-article hidden" data-reader-article="article-8">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">腾讯混元发布物理世界智能体Hypa，打通通用AI控机器人路径</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 1243 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>腾讯混元公布物理世界智能体框架Hypa并基于Hy4基座训练出Hy4-Hypa模型，直接复用Claude Code、Codex等编程智能体架构，通过五个基础接口即可实现机器人任务规划与操控。这一思路为降低具身智能与数字智能体的研发割裂、推动通用AI向物理世界落地提供了新范式。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。</p>
+          <p>腾讯混元团队认为，物理世界并不需要一套与数字世界完全割裂的新智能，而是可以在现有通用数字智能体的基础上继续发展。 编程智能体和计算机操作智能体已经具备机器人所需的推理、任务规划、工具调用及长程执行等核心能力。</p>
+          <p>任务成功率与 Token 费用的帕累托前沿。横轴为对数刻度的每个任务平均 Token 费用，纵轴为模型在 RoboDojo 和 RoboTwin 2.0 上的平均任务成功率。绿色连线表示帕累托前沿。</p>
+          <p>基于这一思路，Hypa 直接复用 Claude Code、Codex 等成熟编程智能体的运行框架，通过五个基础接口实现对机器人的操控：</p>
+          <p>/spec：获取机器人结构、机械臂自由度、相机参数及动作范围等信息。</p>
+          <p>/status：获取机械臂姿态、关节角度、夹爪开合状态等实时信息。</p>
+          <p>/observe：获取相机画面、深度图及空间定位所需信息。</p>
+          <p>/act：批量执行运动指令，并向智能体反馈执行结果。</p>
+          <p>/finish：由智能体自主判断任务成功、失败或放弃。</p>
+          <p>值得一提的是，Hypa 不向模型提供仿真器中物体的精确位置及任务是否完成等特权信息，模型必须依靠自身的视觉观测和推理能力判断任务进展。</p>
+          <p>为解决真实机器人训练成本高、场景复原困难等问题，腾讯还构建了自动化数据合成系统 AutoRoboTask，利用编程智能体自动搭建仿真场景、设计任务并验证执行结果。</p>
+          <p>IT之家注意到，腾讯混元基于 Hy4 Base，混合使用 30 万条通用智能体交互轨迹和 10 万条机器人操作智能体交互轨迹，训练得到 Hy4-Hypa。</p>
+          <p>根据腾讯公布的测试结果，在 RoboDojo 和 RoboTwin 2.0 C2R 两项双臂桌面操作仿真基准测试中，Hy4-Hypa 相较原版 Hy4 的表现如下：</p>
+          <p>测试指标Hy4Hy4-Hypa平均任务成功率34.0%64.7%单场景平均 Token 消耗1403 万476 万单任务成本1.28 美元（IT之家注：现汇率约合 8.6 元人民币）0.52 美元（现汇率约合 3.5 元人民币）</p>
+          <p>Hy4-Hypa 的平均任务成功率提升了 30.7 个百分点，Token 消耗减少约 66%，单任务成本降低约 59%。</p>
+          <p>此外，尽管 Hy4-Hypa 的机器人操作训练数据全部来自固定式双臂桌面场景，但在未经针对性训练的 RoboCasa365 移动单臂厨房仿真任务中，其整体成功率仍从 23% 提升至 46%，展现出一定的跨机器人形态及场景迁移能力。</p>
+          <p>腾讯混元表示，希望通过 Hypa 向社区开源一套统一的机器人操作智能体运行框架。接下来，团队将推进真实机器人验证，持续扩大 AutoRoboTask 的任务规模，并开展大规模强化学习训练。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/048/787.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-7">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">SK海力士明年拟推出sHBM样品，竞逐3D堆叠DRAM赛道</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-9">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">施普林格·自然遭网络攻击，Nature等旗下网站停摆多日</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-9" class="reader-article hidden" data-reader-article="article-9">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">施普林格·自然遭网络攻击，Nature等旗下网站停摆多日</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">Ars Technica</span>
+          <span>约 270 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>全球知名学术出版巨头施普林格·自然在12月24日检测到网络攻击后主动暂停了部分系统，导致Nature、BioMed Central等多个核心网站持续无法访问多日。目前官方尚未披露攻击具体细节及全面恢复时间表，引发学术界对科研基础设施网络安全的广泛关注。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>据科技媒体 Bleeping Computer 报道，在出版商施普林格·自然（Springer Nature）于12月24日检测到一次网络攻击后，其旗下《自然》（Nature）、BioMed Central 及其他多个网站已连续三天无法访问。施普林格·自然周五在领英（LinkedIn）发帖称，公司在调查此次网络安全事件期间已“主动暂停了部分系统”，并指出“目前没有证据表明客户数据受到影响”。</p>
+          <p>此次停摆导致研究人员无法在线访问《自然》杂志数千篇经过同行评审的文章，这些文章位列全球引用率最高的学术论文之列。施普林格·自然未立即回应置评请求。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 3 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had &#34;proactively suspended some systems&#34; while it investigated the cybersecurity incident, noting that &#34;there is currently no evidence that customer data has been impacted.&#34;</p>
+            <p>The outage has cut off researchers&#39; online access to Nature&#39;s thousands of peer-reviewed articles that are among the most-cited papers in the world. Springer Nature didn&#39;t immediately respond to a request for comment. The compa …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-8">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">腾讯混元发布物理世界智能体Hypa，打通通用AI控机器人路径</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-10">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美军打击古巴哈瓦那海军设施，古方断交备战并引发多国谴责</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-10" class="reader-article hidden" data-reader-article="article-10">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美军打击古巴哈瓦那海军设施，古方断交备战并引发多国谴责</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">澎湃新闻聚合</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 1266 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>特朗普称美军对古巴哈瓦那海军设施实施了“精准打击”，随后又称美国务卿鲁比奥可能与古巴高层会谈；古巴则驳斥美方指控，宣布与美国断交、武装力量进入全面战备状态，并请求召开联合国大会和安理会紧急会议。中方、墨西哥等多国强烈谴责美方军事行动并呼吁立即停火，美国航空、汉莎及欧罗巴等多家航司取消或调整了往返古巴航班。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>美国总统唐纳德·特朗普（Donald Trump）表示，美军于周一（当地）对古巴发动了一次“精确打击”，摧毁了位于首都哈瓦那的一处军事设施及海军造船厂。</p>
+          <p>他指责古巴在该地点制造并测试可能威胁美国的武器，并称若古巴采取报复行动，美方已“子弹上膛、严阵以待”。</p>
+          <p>古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，此次“有限但完全没有正当理由”的打击造成1人受伤。他称美方发动袭击的“借口”是“诽谤且虚假的”，但同时也表明哈瓦那将“尽一切可能避免军事升级”。</p>
+          <p>特朗普此前曾多次暗示可能采取军事行动推翻这个岛国的共产党政府，其政府将古巴描绘为美国国家安全的威胁。</p>
+          <p>美军于何时何地发动打击？</p>
+          <p>特朗普称，美军打击了位于古巴西北海岸哈瓦那港的一处设施，以摧毁古巴的“进攻性无人机与导弹项目”。哈瓦那港位于加勒比海，距美国佛罗里达州约90英里（145公里）。</p>
+          <p>英国广播公司（BBC）的美国媒体合作伙伴哥伦比亚广播公司新闻（CBS News）援引美方官员的话称，该行动于美国东部时间周一凌晨2点（格林尼治标准时间7点）开始，从古巴领空以外发起。</p>
+          <p>特朗普在接受福克斯新闻（Fox News）采访时称，美军战斗机共投下32枚炸弹，声称所有炸弹均击中预定目标，且古巴军队未试图击落美军飞机。</p>
+          <p>“我们直接飞越了这个岛屿，”他说道。</p>
+          <p>美国国防部长皮特·赫格塞思（Pete Hegseth）表示，这次行动由美军南方司令部（Southern Command）主导，并由 F-35 战斗机执行，摧毁了该地点正在“秘密”测试和研发的空中及海上攻击型无人机。</p>
+          <p>特朗普和赫格塞思在宣布袭击消息时均分享了看似显示仓库内无人机的图片，但未提供照片详情及拍摄时间。</p>
+          <p>社交媒体上流传的疑似拍摄到打击现场的视频显示，当时整座城市陷入一片漆黑，偶有照明弹和局部火光亮起。当地居民此后报告称现场已恢复平静与寂静。</p>
+          <p>目前尚不清楚具体受损程度。古巴总统迪亚斯-卡内尔在 X 平台发表声明称，该设施的基础设施受损，一处小规模火情已被扑灭。</p>
+          <p>特朗普就袭击古巴作何表态？</p>
+          <p>特朗普于周一上午在“真实社交”（Truth Social）平台发文宣布美国袭击了古巴，称此次行动取得完全成功，并补充说所有作为目标的“大量进攻性武器均已被清除并摧毁”。</p>
+          <p>在周一晚些时候的新闻发布会上，特朗普指责古巴“秘密制造、研发并测试一项涵盖空中无人机、具有威胁性的导弹以及无人水下攻击系统的武器项目”。</p>
+          <p>他将其中包括鱼雷在内的相关装备形容为“复杂得令人难以置信”的系统，并称其可能威胁美国及其利益。</p>
+          <p>美方官员分享了他们所称的已被摧毁武器的图像，但 BBC 尚未能独立核实这一说法。</p>
+          <p>特朗普还指责古巴政府“让本国人民承受了几十年的苦难与煎熬”，并将国家变成“一座监狱营”。</p>
+          <p>当被问及美国在古巴的战略目标是什么时，特朗普对记者表示：“理想情况下，我们希望看到一个自由的古巴。”</p>
+          <p>但他警告称，如果古巴进行报复，将面临“他们从未见过的力量”。</p>
+          <p>他补充说，美国国务卿马尔科·卢比奥（Marco Rubio）将与古巴领导人通话，讨论接下来的推进方向。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Why has the US struck Cuba and what do we know so far?</p>
+            <p>- Published</p>
+            <p>President Donald Trump said the US carried out a &#34;precision strike&#34; on Cuba on Monday, destroying a military facility and naval shipyard in the capital Havana.</p>
+            <p>He accused Cuba of building and testing weapons which could threaten the US at the site, and said the US was &#34;locked and loaded&#34; to respond should Cuba retaliate.</p>
+            <p>Cuba&#39;s President Miguel Díaz-Canel said one person had been injured in the &#34;limited but completely unjustified&#34; strike. He said the US &#34;pretext&#34; for the attack was &#34;slanderous and false&#34; but stated Havana would &#34;do everything possible to avoid a military escalation&#34;.</p>
+            <p>Trump has repeatedly suggested the possibility of military action to topple the Communist government of the island nation, which his administration portrays as a national security threat.</p>
+            <p>When and where did the US strike?</p>
+            <p>Trump said the US hit the facility in the Port of Havana on the northwestern coast of Cuba, which lies some 90 miles (145km) from Florida in the Caribbean, to destroy its &#34;offensive drone and missile program&#34;.</p>
+            <p>US officials cited by the BBC&#39;s US media partner CBS News said the operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.</p>
+            <p>Trump told Fox News that US fighter jets had dropped 32 bombs, claiming they had all hit their intended targets and that Cuban forces had made no attempt to shoot down the aircraft.</p>
+            <p>&#34;We flew right over the island,&#34; he said.</p>
+            <p>Defence Secretary Pete Hegseth said the operation was led by the US military&#39;s Southern Command and carried out by F-35 fighter jets, destroying air and sea attack drones being &#34;covertly&#34; tested and developed at the site.</p>
+            <p>Both Trump and Hegseth shared images appearing to show drones in storage facilities as they announced the attack, but provided no details about the photographs nor when they had been taken.</p>
+            <p>Social media video apparently capturing the strikes showed the city in total darkness, lit up by occasional flares and pockets of fire. Residents have since reported calm and silence.</p>
+            <p>The extent of the damage is unclear. Cuban President Díaz-Canel said in a statement on X that the site&#39;s infrastructure had been damaged and a small fire had been extinguished.</p>
+            <p>What has Trump said about attacking Cuba?</p>
+            <p>Trump announced the US attack on Cuba in a Truth Social post on Monday morning, describing it as a complete success and adding that all of the targeted &#34;offensive weapons, of which there were many, have been eliminated and destroyed&#34;.</p>
+            <p>Speaking during a press conference later on Monday, Trump accused Cuba of &#34;covertly building, developing and testing a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems&#34;.</p>
+            <p>He described &#34;unbelievably sophisticated&#34; systems including torpedoes that could threaten the US and its interests.</p>
+            <p>US officials have shared images of what they say are the now-destroyed weapons, but the BBC has not independently verified his claim.</p>
+            <p>Trump accused the Cuban government of &#34;subjecting its people to decades of misery and suffering&#34; and turning the country &#34;into a prison camp&#34;.</p>
+            <p>When asked what his strategic objective was in Cuba, Trump told reporters: &#34;We want to see ideally a free Cuba.&#34;</p>
+            <p>But he warned that if Cuba were to retaliate, the country would be met &#34;with a force they have never seen&#34;.</p>
+            <p>Secretary of State Marco Rubio would be speaking with Cuba&#39;s leaders to discuss the way forward, he added.</p>
+            <p>&#34;If they don&#39;t come up with the right answers, we&#39;re not finished,&#34; Trump warned. &#34;We&#39;ll do this very methodically as we did with Venezuela,&#34; adding &#34;we may go all the way&#34;.</p>
+            <p>In the months before Monday&#39;s strike, the Trump administration had repeatedly accused Cuba of posing a threat to US national security.</p>
+            <p>In an executive order in January, he accused Havana of supporting countries hostile to the US, including Russia and Iran, as well as sharing defence and intelligence capabilities with China.</p>
+            <p>Trump continued to make threats against Cuba. On 18 December, he suggested &#34;something very dramatic and positive&#34; could happen in the country within the next two years.</p>
+            <p>Washington has meanwhile enforced an oil blockade against Cuba since the start of the year, threatening tariffs on countries that supply the island with fuel - complicating daily life for millions of Cubans.</p>
+            <p>It has also imposed additional sanctions on Cuban officials and businesses linked to the government.</p>
+            <p>How has Cuba reacted?</p>
+            <p>President Díaz-Canel said the US had &#34;treacherously attacked a facility belonging to the Revolutionary Armed Forces&#39; business system early this morning and damaged its infrastructure&#34;.</p>
+            <p>He wrote on X that the &#34;pretext used by the US government is utterly slanderous and false&#34;, denying that Havana had acquired or developed any weapons to target the US.</p>
+            <p>He said Cuba had warned the US it would &#34;respond forcefully to any aggression in legitimate self-defence&#34;, but would &#34;do everything possible to prevent a military escalation&#34;.</p>
+            <p>Cuban Foreign Affairs Minister Bruno Rodríguez later announced &#34;the severance of diplomatic relations&#34; with the US and called on &#34;Cubans living abroad, particularly those in the United States, to mobilise in defence of peace and the nation&#34;.</p>
+            <p>Cuba&#39;s permanent representative to the UN said it posed &#34;absolutely no threat to the United States or to any other country&#34; as he condemned the attack.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-9">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">施普林格·自然遭网络攻击，Nature等旗下网站停摆多日</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-11">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">中国公布2027年关税调整方案，延续对42个最不发达国家零关税</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-11" class="reader-article hidden" data-reader-article="article-11">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">中国公布2027年关税调整方案，延续对42个最不发达国家零关税</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1249 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>中国宣布自2027年起调整部分商品关税税率税目，围绕“促发展、惠民生”优化进口结构。同时，国务院关税税则委员会明确将继续给予42个与中国建交的最不发达国家100%税目产品零关税待遇，持续释放扩大高水平对外开放政策信号。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案</p>
+          <p>新华社记者申铖</p>
+          <p>关税是国家宏观调控的重要手段。国务院关税税则委员会12月28日对外发布公告，明确了2027年我国关税调整方案。</p>
+          <p>根据公告所附《2027年关税调整方案》，自2027年1月1日起，我国将对936项商品实施低于最惠国税率的进口暂定税率。</p>
+          <p>其中，降低部分关键零部件、矿产资源品、优质生产原料等商品的进口关税，是此次进口暂定税率调整的重要看点。</p>
+          <p>中国汽车战略与政策研究中心副主任刘斌关注到此次降低了燃料电池用气体扩散层等关键零部件的进口关税。“燃料电池用气体扩散层是燃料电池的核心组件之一，此次降低其进口关税，有利于推动我国燃料电池关键材料供应链稳定，带动相关上下游产业提质升级。”他说。</p>
+          <p>根据方案，2027年，我国还将降低天青石、含铌铁合金等矿产资源品的进口关税，降低饲料用虾粉、柠檬油、粗甘油等优质生产原料的进口关税。</p>
+          <p>在中国轻工业联合会秘书长郭永新看来，柠檬油、白柠檬油等商品，是日化、食品、药品的重要优质原料。“明年起下调这些商品的进口关税，有助于降低企业生产成本，提高企业竞争力，更好满足百姓对优质商品的消费需求。”</p>
+          <p>聚焦民生关切，是此次进口暂定税率调整的另一重要看点。</p>
+          <p>记者发现，此次调整暂定税率的进口商品中，不少是涉及民生的医疗产品，如特昔维匹肽、人工晶状体、非奈利酮等。</p>
+          <p>据介绍，近年来，我国已多次降低成品药及原料药、医疗设备及零部件的进口关税。目前，绝大多数成品药、部分抗癌药和罕见病原料药已实施零关税。</p>
+          <p>“2027年继续降低部分医疗产品的进口关税，有利于更好保障人民生命健康，减轻患者经济负担。”中国医疗器械行业协会相关负责人表示，人工晶状体是白内障手术的核心耗材，此次降低除单焦点外的人工晶状体进口关税，有助于降低采购成本和患者负担。</p>
+          <p>除了调整进口暂定税率，此次关税调整，还进一步调整了税则税目。</p>
+          <p>税目被称为贸易的“语言”，对于加强进出口管理、落实贸易政策和产业政策方面具有重要意义。记者了解到，2027年我国将增列钠离子蓄电池、抹茶、一体式智能坐便器等本国子目。调整后，税则共包括本国子目8982项。</p>
+          <p>“这几种产品单独列目，有利于企业进出口申报和相关部门精准施策，更好服务科技发展和技术进步，推动产业提质升级。”中国社科院世界经济与政治研究所研究员高凌云说。</p>
+          <p>此外，根据发布的关税调整方案，为持续推进高水平对外开放，2027年继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。</p>
+          <p>为加强全球南方团结合作，共享发展机遇，2027年继续对部分国家实施特惠税率，其中包括继续给予42个与我建交的最不发达国家100%税目产品零关税待遇、对21个与我建交的不属于最不发达国家的非洲国家实施税率为零的特惠税率等。</p>
+          <p>“继续推进实施协定税率和特惠税率，是持续推进高水平对外开放的一大有力举措，有利于推动我国与贸易伙伴合作共赢；继续与最不发达国家共享市场机遇，展示了我国作为负责任大国的担当。”高凌云说。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.news.cn/fortune/20261228/22162801a5ee44c3b45aab1606df777f/c.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-10">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美军打击古巴哈瓦那海军设施，古方断交备战并引发多国谴责</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-12">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">市场监管总局部署2027年重点任务，深入整治“内卷式”竞争</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-12" class="reader-article hidden" data-reader-article="article-12">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">市场监管总局部署2027年重点任务，深入整治“内卷式”竞争</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News Nation ZH</span>
+          <span>约 489 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>市场监管总局召开会议部署2027年监管重点，强调要深入整治“内卷式”竞争，并全链条治理涉企乱收费问题。相关政策旨在遏制恶性价格战对优质供给的挤出效应，推动全国统一大市场建设与经济“双循环”顺畅运行。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>深入整治“内卷式”竞争 市场监管总局部署2027年监管重点</p>
+          <p>2026年12月28日 20:02</p>
+          <p>央视新闻</p>
+          <p>记者今天从全国市场监管工作会议上了解到，市场监管总局2027年将一体推进法治、信用、智慧、穿透式、全链条全领域监管，加快建设全方位、多层次、立体化市场监管体系。同时，充分发挥市场监管部门职能作用，有效支撑内需潜力释放，主动服务现代化产业体系加快建设，大力激发经营主体活力，深入整治“内卷式”竞争，促进全国统一大市场建设和“双循环”顺畅运行。另外，开展质量基础设施整顿提升行动，压实计量、标准、检验检测、认证认可等质量技术机构“守门人”责任，加快培育一批具有市场公信力和国际认可度的生产性服务机构。</p>
+          <p>市场监管总局将健全平台经济治理机制，构建“政府管平台、平台管商家、商家管秩序、秩序靠大家、监管优生态”格局，促进平台经济各方主体共赢发展。进一步加强食品、药品、工业产品、特种设备等重点领域安全监管，严惩重处违法行为。推动各地深入实施《市场监督管理所条例》，健全基层基础建设长效机制。推动落实属地管理责任，构建与全国统一大市场建设相适应的全国统一大市场监管体系。</p>
+          <p>（文章来源：央视新闻）</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://finance.eastmoney.com/a/202612283965822046.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-11">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">中国公布2027年关税调整方案，延续对42个最不发达国家零关税</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-13">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-13" class="reader-article hidden" data-reader-article="article-13">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span>约 1075 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>乌克兰总统泽连斯基宣称，乌军已完成仅使用本国自研弹道导弹和巡航导弹对俄罗斯目标实施打击的行动，实现年底前将国产弹道导弹投入实战部署的目标。这一进展意味着乌克兰远程打击能力对外部军援依赖度有所下降，或进一步改变俄乌战场威慑格局。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>乌克兰总统弗拉基米尔·泽连斯基（Volodymyr Zelensky）表示，乌克兰首次仅使用国产巡航导弹和弹道导弹，对俄罗斯境内目标实施了打击。</p>
+          <p>他补充说，此次“重要”行动的目标是位于俄罗斯布良斯克州（Bryansk）卡拉切夫（Karachev）的 Elektrodetal 工厂。该厂距离乌克兰边境约75英里（120公里），负责为俄罗斯导弹供应电子元件。</p>
+          <p>在此之前，俄乌双方达成的三次短期停火中的第一次已于周五结束，随后两国战事重燃，周日乌克兰全境再次传出致命袭击报告。</p>
+          <p>泽连斯基警告称，在第二次停火即将开始的跨年夜前夕，俄罗斯可能发动“大规模”袭击。</p>
+          <p>周日，泽连斯基在社交媒体上发文称：“乌克兰战士首次完全依靠乌克兰自身的导弹和弹道能力，成功击中了俄罗斯境内的目标。”</p>
+          <p>他表示，乌克兰已实现在年底前将国产弹道导弹投入实战使用的目标。</p>
+          <p>此次打击动用了 FP-5 和“海王星”（Neptune）巡航导弹，以及“萨普桑”（Sapsan）和新研制的 FP-7 弹道导弹。</p>
+          <p>弹道导弹由火箭推进，在下落阶段速度极高；巡航导弹则由喷气发动机推进，通常更贴近地面飞行。</p>
+          <p>布良斯克州州长叶戈尔·科瓦利丘克（Egor Kovalchuk）表示，导弹击中了卡拉切夫，造成3人受伤，并损坏了建筑物和民用基础设施，但他未提及上述工厂。</p>
+          <p>俄罗斯于2022年2月对乌克兰发动全面入侵。</p>
+          <p>战争期间，乌克兰一直使用包括美国和英国在内的盟友所提供的武器，但相关供应一直受到限制。</p>
+          <p>乌克兰一直在努力实现导弹国产化，但其工业产能目前仍不足以像俄罗斯那样生产如此数量的远程武器。</p>
+          <p>与此同时，俄罗斯对乌克兰全境的打击仍在持续。乌克兰紧急情况部门称，自周日清晨以来，全国已有18个地区遭到袭击。</p>
+          <p>在基辅（Kyiv），居民楼和一家汽车维修店遭袭，造成1人死亡；克列缅丘格（Kremenchuk）一处居民区遭袭，另有1人遇难。</p>
+          <p>据当地官员称，沃伦州（Volyn）有1人因无人机坠落身亡；自周六晚以来，尼古拉耶夫州（Mykolaiv）已有至少5人死亡。</p>
+          <p>泽连斯基周日表示，在过去一周内，俄罗斯共发射了超过1750架攻击型无人机和近1000枚制导航空炸弹。这一时期也涵盖了于圣诞节当天结束的48小时停火。</p>
+          <p>本月早些时候，美国共斡旋达成了三次短期停火。</p>
+          <p>俄乌双方均表示第一次停火总体得以维持，但同时也互相指责对方存在小规模违反停火的行为。</p>
+          <p>另外两次停火计划于12月31日至1月2日以及1月6日至1月8日实施，后者涵盖了俄乌两国在1月7日庆祝的东正教圣诞节。</p>
+          <p>泽连斯基援引乌克兰情报官员的消息警告称，俄罗斯可能在新年到来前发动“大规模”打击。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 22 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</p>
+            <p>- Published</p>
+            <p>Ukraine&#39;s President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.</p>
+            <p>The &#34;important&#34; operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine&#39;s border, he added.</p>
+            <p>It comes after fighting between the two countries resumed following the first of three short ceasefires ending on Friday. Further deadly strikes were reported across Ukraine on Sunday.</p>
+            <p>Zelensky has warned of possible &#34;massive&#34; Russian attacks ahead of New Year&#39;s Eve, when the second ceasefire is due to begin.</p>
+            <p>On Sunday, he wrote in a social media post: &#34;For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine&#39;s own missile and ballistic capabilities.&#34;</p>
+            <p>He said Ukraine had achieved its goal of putting home-made ballistic missiles into operational use before the end of the year.</p>
+            <p>The attack included FP-5 and Neptune cruise missiles, as well as Sapsan and newly developed FP-7 ballistic missiles.</p>
+            <p>Ballistic missiles are rocket-powered, reaching high speeds as they descend, while cruise missiles are propelled by jet engines and generally fly closer to the ground.</p>
+            <p>Egor Kovalchuk, the governor of the Bryansk, said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure. He did not mention the plant.</p>
+            <p>Russia launched a full-scale invasion of Ukraine in February 2022.</p>
+            <p>During the war, Ukraine has used weapons from its allies, including the US and UK, but supplies have been limited.</p>
+            <p>Ukraine has been trying to produce missiles domestically, but it does not yet have the industrial capacity to produce as many long-range weapons as Russia.</p>
+            <p>Meanwhile, Russian strikes continued across Ukraine, with 18 regions attacked since early on Sunday, according to the country&#39;s emergency service.</p>
+            <p>In Kyiv, one person was killed when residential buildings and a car repair shop were hit, and another person was killed in a strike on a residential area in Kremenchuk.</p>
+            <p>In Volyn, a person was killed when a drone crashed, according to local officials, and at least five people have been killed in Mykolaiv since Saturday night.</p>
+            <p>Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.</p>
+            <p>A total of three short ceasefires were brokered by the US earlier this month.</p>
+            <p>Both sides said the first truce largely held, although they also accused each other of smaller violations.</p>
+            <p>The other two pauses in fighting are scheduled for 31 December to 2 January and from 6 to 8 January, covering Orthodox Christmas in Ukraine and Russia on 7 January.</p>
+            <p>Zelensky has warned of possible &#34;massive&#34; Russian strikes ahead of the new year, citing his country&#39;s intelligence officers.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-12">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">市场监管总局部署2027年重点任务，深入整治“内卷式”竞争</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-15">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美高官被曝密信伊朗寻求直接谈判，伊方称并非正式信函</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-15" class="reader-article hidden" data-reader-article="article-15">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">美高官被曝密信伊朗寻求直接谈判，伊方称并非正式信函</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1140 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据披露，美国副总统万斯与财长贝森特曾于12月5日联名致信伊朗，提议双方展开直接对话以避免局势进一步升级。伊朗方面回应称该文件并非正式信函，并质疑美方在回避制裁与封锁议题的情况下缺乏外交诚意，美伊博弈仍处于僵局。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>万斯和贝森特曾致信伊朗寻求“直接谈判”？伊朗最新回应：那不是正式信函</p>
+          <p>【环球网报道 记者 赵建东】综合伊朗迈赫尔通讯社、路透社等多家外媒报道，美国Axios新闻网站27日援引知情人士的消息披露称，美国副总统万斯和财政部长贝森特本月早些时候向伊朗发送一份书面信息，提议“在数日内”举行直接会谈，以“避免局势升级”。针对美方的说法，伊朗外交部发言人巴加埃28日在例行记者会上表示，那不是一封正式信函，而是美国官员约三周前发来的一条信息。巴加埃认为，美方选择在此时披露相关内容，属于心理战和认知战，并不是什么特殊进展。</p>
+          <p>Axios新闻网站报道称，这份此前未被公开报道的信息，被视为特朗普政府试图打破美伊外交僵局、避免双方重新爆发战争的最后努力。这封书面信息是万斯和贝森特12月3日在白宫举行两次会议后起草的。报道称，12月5日，万斯和贝森特在这封发出的信中告知伊朗，特朗普已授权两人代表“美国政府的统一立场”。两人在信中写道，美国政府已制定与伊朗继续推进关系的方案，并准备直接向伊朗谈判代表提交，无需再通过调解人传递沟通。</p>
+          <p>报道援引消息人士的话称，这份信息于12月10日左右送达。包括卡塔尔在内的一些调解方对信件内容持保留态度，不愿代为递交。目前尚不清楚该信息是通过何种渠道送达的。路透社还援引伊朗媒体称，美方在信函结尾还提供了一个WhatsApp号码，希望伊朗能够直接联系美方谈判，无需通过第三方调解人，“但是伊朗并未回应”。</p>
+          <p>对此，伊朗外交部发言人巴加埃28日表示，美方选择在此时披露相关内容，属于是心理战和认知战，并不是什么特殊进展。巴加埃说，美方此举意在营造一种印象，即华盛顿希望通过外交途径解决问题，而伊朗拒绝回应。</p>
+          <p>巴加埃还表示，伊朗已经证明自己倾向外交途径解决问题，美方需要拿出谈判诚意，但迄今未能做到。巴加埃说，问题不在于谈判是否直接。伊朗的方案仍在桌上，尚未得到任何答复。美方传递的信息表明华盛顿不想讨论解除制裁和封锁，还宣称这是谈判主要前提条件，此类信息是宣传战的一部分，旨在让国际舆论相信伊朗缺乏（谈判）诚意。</p>
+          <p>“特别声明：以上作品内容(包括在内的视频、图片或音频)为凤凰网旗下自媒体平台“大风号”用户上传并发布，本平台仅提供信息存储空间服务。</p>
+          <p>Notice: The content above (including the videos, pictures and audios if any) is uploaded and posted by the user of Dafeng Hao, which is a social media platform and merely provides information storage space services.”</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://news.ifeng.com/c/8zELR5FJyXe">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-13">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">泽连斯基称乌军纯用国产弹道与巡航导弹打击俄目标</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-16">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">塞尔维亚学生运动候选人萨伊契奇大幅赢得总统选举</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-16" class="reader-article hidden" data-reader-article="article-16">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">塞尔维亚学生运动候选人萨伊契奇大幅赢得总统选举</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1344 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>塞尔维亚举行政治转型后的首次总统选举，民调机构CRTA初步数据显示，学生运动阵营候选人、65岁化学教授拉多米尔·萨伊契奇获得83.7%的选票并宣告胜选。随着政治新人力量全面接掌行政与议会权力，塞尔维亚内外政策及经济治理走向备受欧洲关注。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>塞尔维亚学生主导的运动于周日晚宣布在该国总统选举中获胜。初步结果显示，其候选人拉多米尔·萨伊契奇（Radomir Saičić）得票率超过80%。</p>
+          <p>“学生名单”（Student List）称，其统计数据显示萨伊契奇赢得了86.6%的选票；民调机构 CRTA 则表示其得票率为83.7%。</p>
+          <p>周日的投票旨在选出长期执政的民族主义领导人亚历山大·武契奇（Aleksandar Vučić）的继任者。武契奇此前辞去总统职务，以参加10月的议会选举，但最终被“学生名单”击败下台。</p>
+          <p>据 CRTA 数据，本次选举投票率为33.2%，显著低于10月的议会选举。</p>
+          <p>萨伊契奇在宣布胜选后表示：“我真诚地相信，今天每一个投票的人，无论投给我还是其他候选人，都希望拥有一个更美好、更美丽的塞尔维亚。”</p>
+          <p>此次竞选活动笼罩在本月早些时候巴里奇（Barič）第一火花（Prva Iskra）炸药厂特大爆炸的阴影之下，该事故造成20人死亡、1800人受伤。</p>
+          <p>欧盟委员会主席乌尔苏拉·冯德莱恩（Ursula von der Leyen）在 X 平台发文祝贺萨伊契奇胜选，她写道：“塞尔维亚人民确认了‘学生名单’的强大授权——为了强有力的民主机构、自由媒体、反腐败斗争以及法治。”</p>
+          <p>在看守政府应对爆炸事故中扮演高调角色的即将卸任内政部长伊维察·达契奇（Ivica Dačić），是此次与萨伊契奇角逐总统宝座的候选人之一。</p>
+          <p>达契奇是社会党（Socialist Party）党首，也曾长期作为武契奇的执政联盟伙伴。此次他未获武契奇支持参选，根据 CRTA 数据获得了9.2%的选票。</p>
+          <p>武契奇领导的塞尔维亚前进党（SNS）未推举候选人，以抗议他所抱怨的该党自失势以来遭受的“政治迫害”。</p>
+          <p>富商、前电信行业高管博古柳布·卡里奇（Boguljub Karić）也参加了总统选举，获得4.1%的选票。</p>
+          <p>塞尔维亚总统任期为五年，在很大程度上属于礼仪性职位，但拥有提名总理和统帅武装部队的权力。</p>
+          <p>12月12日发生爆炸的这家军工厂，是欧洲少数仍在生产 TNT 炸药的工厂之一。塞尔维亚官员并未排除蓄意破坏的可能性。</p>
+          <p>俄罗斯断然否认与事件有关。这一表态与此前一家美国媒体的报道相矛盾——该报道称美国情报部门认为俄罗斯军事情报总局（GRU）是幕后黑手。</p>
+          <p>确保对巴里奇爆炸案进行全面、透明的调查，将是下一届政府面临的最大挑战之一。</p>
+          <p>希望加快塞尔维亚加入欧盟进程的萨伊契奇在周五表示，过早揣测爆炸责任归属是错误的，他希望等待初步调查结果。</p>
+          <p>如果这场悲剧最终被证实并非单纯的严重意外，塞尔维亚的新领导层将被直接拖入一段地缘政治不确定时期。</p>
+          <p>这场推翻了武契奇及其政党长达14年政治主导地位的学生运动，最初源于另一场灾难后要求追究责任的抗议浪潮——2024年11月，诺维萨德（Novi Sad）火车站顶棚坍塌，造成16人遇难。</p>
+          <p>经过两年调查，已有13人被指控需承担刑事责任，但目前尚未确定开庭日期。</p>
+          <p>“学生名单”成员在本周早些时候的议会选举获胜后，投票推选德扬·绍什基奇（Dejan Šoškić）为候任总理。他也是周日前往投票的选民之一。</p>
+          <p>绍什基奇在投票后对记者表示：“我很高兴看到民主正在重返我们的国家。”</p>
+          <p>“今天，塞尔维亚正在确认自己的民主道路。我们有机会按照这个国家应有的方式来建设它。”</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 26 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Serbia&#39;s student-led movement declares victory in presidential election</p>
+            <p>- Published</p>
+            <p>Serbia&#39;s student led-movement declared victory in the country&#39;s presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.</p>
+            <p>The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%.</p>
+            <p>Sunday&#39;s vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October&#39;s parliamentary vote in which he was ousted by Student List.</p>
+            <p>Turnout in the election was 33.2%, according to CRTA - considerably lower than in October&#39;s parliamentary elections.</p>
+            <p>&#34;I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia,&#34; Saičić said after the announcement.</p>
+            <p>Campaigning had been overshadowed by the devastating blast earlier this month at Serbia&#39;s Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured.</p>
+            <p>European Union president Ursula von der Leyen congratulated Saičić on the victory, writing on X: &#34;The Serbian people have confirmed the Student List&#39;s strong mandate. For strong democratic institutions, free media, the fight against corruption and the rule of law.&#34;</p>
+            <p>Outgoing interior minister Ivica Dačić, who has played a high-profile role in the caretaker government&#39;s response to the blast, was among those vying with Saičić for the role.</p>
+            <p>Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, stood without his backing and won 9.2% of the vote, according to CRTA.</p>
+            <p>Vučić&#39;s SNS did not field a candidate in protest against what he complained was the political persecution the party has faced since losing power.</p>
+            <p>Boguljub Karić, a wealthy businessman and former telecoms chief, also stood in the presidential election, winning 4.1%.</p>
+            <p>Serbia&#39;s president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces.</p>
+            <p>The munitions factory at the centre of the 12 December explosion was one of the few in Europe that still produces TNT and Serbian officials have not ruled out sabotage.</p>
+            <p>Russia has categorically denied involvement, contradicting a US media report that suggested US intelligence believed Russia&#39;s GRU military intelligence was behind it.</p>
+            <p>Ensuring a full and transparent investigation into the Barič blast will be one of the next government&#39;s biggest challenges.</p>
+            <p>Saičić, who wants to speed up Serbia&#39;s accession towards the EU, said on Friday it was wrong to speculate too soon about who may be to blame for the blast, and that he wanted to wait for the preliminary results of an investigation.</p>
+            <p>If the tragedy is confirmed as anything more than a terrible accident, Serbia&#39;s new leaders will be plunged straight into a period of geopolitical uncertainty.</p>
+            <p>The student movement that toppled Vučić and his party&#39;s 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives.</p>
+            <p>After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set.</p>
+            <p>Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday.</p>
+            <p>&#34;I am glad to see that democracy is returning to our country,&#34; Šoškić told reporters afterwards.</p>
+            <p>&#34;Today, Serbia is confirming its democratic path. We have a chance to organise our country as it deserves.&#34;</p>
+            <p>Šoškić still needs parliamentary approval in order to take office.</p>
+            <p>- Published7 days ago</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-15">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美高官被曝密信伊朗寻求直接谈判，伊方称并非正式信函</span>
+          </button>
+          <div></div>
+        </nav>
+      </article>
+    </div>
+  </section>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
     (function () {
       var THEME_KEY = "daily-news-theme";
+      var FONT_KEY = "daily-news-font";
       var root = document.documentElement;
       var toggleBtn = document.getElementById("theme-toggle");
+      var readerToggleBtn = document.getElementById("reader-theme-toggle");
+      var listView = document.getElementById("list-view");
+      var readerView = document.getElementById("reader-view");
+      var progressEl = document.getElementById("reader-progress");
       var toastEl = document.getElementById("toast");
       var toastTimer = null;
+      var savedListScrollY = 0;
+      var activeArticleId = null;
 
-      function getStoredTheme() {
+      function getStored(key) {
         try {
-          return localStorage.getItem(THEME_KEY);
+          return localStorage.getItem(key);
         } catch (e) {
           return null;
         }
       }
 
-      function saveStoredTheme(theme) {
+      function setStored(key, val) {
         try {
-          localStorage.setItem(THEME_KEY, theme);
+          localStorage.setItem(key, val);
         } catch (e) {
-          /* ignore storage errors in private WebViews */
+          /* ignore private WebView storage errors */
         }
       }
 
@@ -651,28 +2308,48 @@
         }
       }
 
-      var savedTheme = getStoredTheme();
+      function toggleTheme() {
+        var current = root.getAttribute("data-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+        applyTheme(nextTheme);
+        setStored(THEME_KEY, nextTheme);
+      }
+
+      var savedTheme = getStored(THEME_KEY);
       if (savedTheme === "dark" || savedTheme === "light") {
         applyTheme(savedTheme);
       }
 
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function () {
-          var current = root.getAttribute("data-theme");
-          var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-          var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
-          applyTheme(nextTheme);
-          saveStoredTheme(nextTheme);
+      if (toggleBtn) toggleBtn.addEventListener("click", toggleTheme);
+      if (readerToggleBtn) readerToggleBtn.addEventListener("click", toggleTheme);
+
+      /* Font size control inside reader */
+      var fontBtns = document.querySelectorAll(".font-btn");
+      function applyFontSize(size) {
+        var valid = (size === "sm" || size === "md" || size === "lg") ? size : "md";
+        root.setAttribute("data-font", valid);
+        fontBtns.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-font-size") === valid);
         });
       }
+
+      var savedFont = getStored(FONT_KEY);
+      if (savedFont) applyFontSize(savedFont);
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var size = btn.getAttribute("data-font-size") || "md";
+          applyFontSize(size);
+          setStored(FONT_KEY, size);
+        });
+      });
 
       function showToast(message) {
         if (!toastEl) return;
         toastEl.textContent = message;
         toastEl.classList.add("show");
-        if (toastTimer) {
-          clearTimeout(toastTimer);
-        }
+        if (toastTimer) clearTimeout(toastTimer);
         toastTimer = setTimeout(function () {
           toastEl.classList.remove("show");
         }, 2000);
@@ -698,6 +2375,7 @@
         showToast(ok ? "已复制原文链接" : "复制失败，请手动复制");
       }
 
+      /* Section Tabs */
       var tabButtons = document.querySelectorAll(".tab-btn");
       var sections = document.querySelectorAll(".news-section");
       var cards = document.querySelectorAll(".news-card");
@@ -725,6 +2403,7 @@
         });
       });
 
+      /* Copy buttons */
       document.querySelectorAll(".btn-copy").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var url = btn.getAttribute("data-copy-url") || "";
@@ -743,6 +2422,104 @@
           }
         });
       });
+
+      /* Level-2 In-Page Reader Routing (#article-N) */
+      var readerArticles = document.querySelectorAll(".reader-article");
+
+      function updateProgress() {
+        if (!activeArticleId || !progressEl) return;
+        var docEl = document.documentElement;
+        var scrollTop = window.pageYOffset || docEl.scrollTop || 0;
+        var maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        progressEl.style.width = pct.toFixed(1) + "%";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+
+      function showReaderArticle(articleId, pushHash) {
+        var target = document.getElementById(articleId);
+        if (!target || !listView || !readerView) return false;
+
+        if (!activeArticleId) {
+          savedListScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+        }
+        readerArticles.forEach(function (art) {
+          var match = art.id === articleId;
+          art.classList.toggle("hidden", !match);
+          art.hidden = !match;
+        });
+        listView.classList.add("hidden");
+        readerView.classList.remove("hidden");
+        activeArticleId = articleId;
+
+        if (pushHash) {
+          try {
+            history.pushState({ articleId: articleId }, "", "#" + articleId);
+          } catch (e) {
+            window.location.hash = articleId;
+          }
+        }
+        window.scrollTo(0, 0);
+        updateProgress();
+        return true;
+      }
+
+      function closeReader(updateHistory) {
+        if (!listView || !readerView) return;
+        readerView.classList.add("hidden");
+        listView.classList.remove("hidden");
+        readerArticles.forEach(function (art) {
+          art.classList.add("hidden");
+          art.hidden = true;
+        });
+        activeArticleId = null;
+        if (progressEl) progressEl.style.width = "0%";
+
+        if (updateHistory && window.location.hash) {
+          try {
+            history.pushState(null, "", window.location.pathname + window.location.search);
+          } catch (e) {
+            window.location.hash = "";
+          }
+        }
+        window.scrollTo(0, savedListScrollY);
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach(function (el) {
+        el.addEventListener("click", function (ev) {
+          var targetId = el.getAttribute("data-open-article");
+          if (targetId && showReaderArticle(targetId, true)) {
+            ev.preventDefault();
+          }
+        });
+      });
+
+      var backTopBtn = document.getElementById("reader-back-top");
+      if (backTopBtn) {
+        backTopBtn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      }
+
+      document.querySelectorAll("[data-back-list]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      });
+
+      function syncFromLocationHash() {
+        var rawHash = (window.location.hash || "").replace(/^#/, "");
+        if (rawHash && rawHash.indexOf("article-") === 0 && document.getElementById(rawHash)) {
+          showReaderArticle(rawHash, false);
+        } else if (activeArticleId) {
+          closeReader(false);
+        }
+      }
+
+      window.addEventListener("popstate", syncFromLocationHash);
+      window.addEventListener("hashchange", syncFromLocationHash);
+      syncFromLocationHash();
     })();
   </script>
 </body>
