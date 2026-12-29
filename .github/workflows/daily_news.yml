@@ -1,3 +1,4 @@
+# Cloud daily briefing workflow (Asia/Shanghai 09:00 push)
 name: 每日微信新闻早报
 
 on:
