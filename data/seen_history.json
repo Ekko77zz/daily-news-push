@@ -1,7 +1,154 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:54:29.034970+00:00",
+  "updated_at": "2026-12-29T01:55:06.209301+00:00",
   "items": [
+    {
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic 确认 Claude 客户端内置扫描模组，引发全网抵制",
+      "norm_title": "anthropic 确认 claude 客户端内置扫描模组 引发全网抵制",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://sspai.com/post/121835",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "norm_title": "派早报 anthropic 被发现在 claude 客户端中内置设备扫描模组等",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "特朗普拒绝签署更严 AI 芯片出口管制法案，但允许其自动生效",
+      "norm_title": "特朗普拒绝签署更严 ai 芯片出口管制法案 但允许其自动生效",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/838.htm",
+      "title": "美国国防部将长鑫存储从“涉军企业”名单移除",
+      "norm_title": "美国国防部将长鑫存储从 涉军企业 名单移除",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://qbitai.com/2026/12/519877.html",
+      "title": "OpenAI 连发 8 篇论文宣称完整证明千禧年难题 BSD 猜想",
+      "norm_title": "openai 连发 8 篇论文宣称完整证明千禧年难题 bsd 猜想",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/841.htm",
+      "title": "英国金融监管机构警示消费者勿将银行密码交给 AI 智能体",
+      "norm_title": "英国金融监管机构警示消费者勿将银行密码交给 ai 智能体",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "疑似 AI 辅助网络攻击波及亚太支付领域，国内披露企业盗款案",
+      "norm_title": "疑似 ai 辅助网络攻击波及亚太支付领域 国内披露企业盗款案",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/844.htm",
+      "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 入选，自家 MAI 缺席",
+      "norm_title": "微软更新 copilot cowork 模型清单 5 款 claude 入选 自家 mai 缺席",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/048/850.htm",
+      "title": "国家计算机病毒协同分析平台上线智能体安全技能包",
+      "norm_title": "国家计算机病毒协同分析平台上线智能体安全技能包",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DNmozZjhnNHdVbkhTVEh6clBOR2UydEROOU1MaEpwZkpSa3Bwa2ZBMWxBVE9TS0pBaG95QWdhMF9WSWFOQjQ4LTd3aWZXbHdSVVJuaVJNZlhUakZRR1poR294UUJ0MmZtOUFB?oc=5",
+      "title": "比亚迪拟斥资 7.8 亿港元增持地平线股权，深化智驾合作",
+      "norm_title": "比亚迪拟斥资 7 8 亿港元增持地平线股权 深化智驾合作",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "title": "美国空袭古巴致局势急剧升级，古巴宣布断交并进入战备",
+      "norm_title": "美国空袭古巴致局势急剧升级 古巴宣布断交并进入战备",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5",
+      "title": "普京承认俄导弹因技术故障误入芬兰领空并承诺调查",
+      "norm_title": "普京承认俄导弹因技术故障误入芬兰领空并承诺调查",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Pa0t0UU5JSEpZOW44YkNLdklJcEN1bnVob0JBX3RRbnpzM25xa21GN0gtRzRLNEMtZF9LbkdYYmN4eWtYX1RFMms0OE1ibkM2NFMwMWVGQzZaQzdnV2ZMOGM3UmZ5Z2ZiSHJZ?oc=5",
+      "title": "普京：俄导弹因技术故障误入芬兰将彻查此事--国际 - 人民网",
+      "norm_title": "普京 俄导弹因技术故障误入芬兰将彻查此事 国际",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JUUpMb3FrazF0ampjRV9TM1hzMklPME94bkJOR3RhWTFORzAtZUl3WXR3b0I4SU5mdnk0XzVCUV9sZXZmQmFsUFJNajR4cmN3QWdvZldIclF0VnhnS3BZVGV1bmFSdDRiX3JsLTI2M1NHdWluVVpjbDJ3?oc=5",
+      "title": "俄乌高强度互袭持续，乌方称首用国产弹道导弹打击俄境内",
+      "norm_title": "俄乌高强度互袭持续 乌方称首用国产弹道导弹打击俄境内",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1loWGVCR1FBYmdrS0VvTjB1SGFybC1pTG5hSDNfY1NuX2pOSTk0ZGxiR2hyb0JrTEw2RVFNUW5CSGFoNVVaVmNzSWotdGFqX0JzaDF3dm9wOFRGQlprU0tMUU81ZHdrQUZqM1pRX3dPbDVkQ2kycHVTX3hpbTlzT3pTN2QzbHMzYjlIR1Y2MjBBNWtSZWc?oc=5",
+      "title": "伊朗拒绝美国直接谈判提议，美军称摧毁一艘伊朗无人艇",
+      "norm_title": "伊朗拒绝美国直接谈判提议 美军称摧毁一艘伊朗无人艇",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUERlMm5YeWVESjdkaDk2aEZiUkx0aEpIbElYclpMM3lacUNXTXFoYWF5TzRKeHlfVXMxMl9EenNpR241S1hrZlpzcU1ybmpCbUt6czNUQjl3QmJyMHkyWDByZWU1NElKR2hiOVc4Mk8zdlVqcUlqbTZqbU5Hal9nLXI2M2JHZlZGMlNCWGJVUjdGbXNpVmVmU3NR?oc=5",
+      "title": "美军称摧毁一艘伊朗无人艇 - 新华网客户端",
+      "norm_title": "美军称摧毁一艘伊朗无人艇",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MQ0syelBSVm43WEVwZVh4dDU2QkxiczJ5YlByajFBSXFwOW0wNGhVcEE5Y1RnLUhiUHJ0VXF0T1pYU3hOeGM4V1hsOWxKZG9uOTh2d1J1MVpqRFY0SU4xRW5ZX2UzSm9FTVVMRGVRV0h0S1U5eko2TC1Fd0lqQTA?oc=5",
+      "title": "中国公布 2027 年关税调整方案：936 项降税与 3 项复税并行",
+      "norm_title": "中国公布 2027 年关税调整方案 936 项降税与 3 项复税并行",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://chinanews.com.cn/cj/2026/12-29/10756386.shtml",
+      "title": "央行开展 1030 亿元隔夜逆回购，人民币中间价上调至 6.7002",
+      "norm_title": "央行开展 1030 亿元隔夜逆回购 人民币中间价上调至 6 7002",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82Ny1uOUZsODRDTnFqS25TYURtVEozX3FlWTFVcFVPd0ZhcW82MTlRU1FaeGVvXzlIZFB2M1RWYXpheEFPX0Y2YjR2MlNUQ1dIdllMWTBWSlFOU25aZUExWWNKZTAtLWxmalBFZVhZdw?oc=5",
+      "title": "李强主持中柬泰三方会晤并出席澜湄合作领导人会议",
+      "norm_title": "李强主持中柬泰三方会晤并出席澜湄合作领导人会议",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHXzd6SzdiVXBpbVRDbkZJVjhwTG5UdmNQdGwwVGxfQjJadXE1R0FUXzd6WUVmb2ZwUG1WVEFndWRuM0xqai1UcUdGVTJsTUZ2SzZrWWdsN0FOVVhLYUxvN0Z5WUFyaGxkcUhUOEhuOA?oc=5",
+      "title": "李强出席澜沧江—湄公河合作第五次领导人会议 - 人民网",
+      "norm_title": "李强出席澜沧江 湄公河合作第五次领导人会议",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c68jj8vmkvpko?at_campaign=rss&at_medium=RSS",
+      "title": "孟加拉国前总理哈西娜返国受阻，印孟关系面临新考验",
+      "norm_title": "孟加拉国前总理哈西娜返国受阻 印孟关系面临新考验",
+      "seen_at": "2026-12-29T01:55:06.209301Z",
+      "category": "world_politics"
+    },
     {
       "url": "https://bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
       "title": "特朗普称拒签收紧AI芯片出口管制法案，但将允许其生效",
