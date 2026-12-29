@@ -2,8 +2,13 @@ name: 每日微信新闻早报
 
 on:
   schedule:
-    # 每日北京时间 08:40 (UTC 00:40) 提前构建部署，09:00:00 准时推送微信
+    # 双重错峰+兜底定时（防 GitHub Actions 高峰期偶发丢单；若当日早报已发布则自动幂等跳过）：
+    # 1) 08:37 (UTC 00:37，奇质数分钟避开整10分全局队列高峰) 提前构建部署，09:00:00 准时推送
+    - cron: "37 0 * * *"
+    # 2) 08:40 (UTC 00:40) 标准备份槽位
     - cron: "40 0 * * *"
+    # 3) 08:51 (UTC 00:51) 最终兜底槽位
+    - cron: "51 0 * * *"
   workflow_dispatch:
     inputs:
       skip_wait:
@@ -40,28 +45,62 @@ jobs:
       PAGES_BASE_URL: ${{ secrets.PAGES_BASE_URL }}
 
     steps:
+      - name: Check idempotency for duplicate scheduled slots
+        id: check_published
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          if [ -n "$PAGES_BASE_URL" ]; then
+            BASE="${PAGES_BASE_URL%/}"
+          else
+            REPO_NAME="${GITHUB_REPOSITORY#*/}"
+            OWNER_LOWER=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')
+            REPO_LOWER=$(echo "$REPO_NAME" | tr '[:upper:]' '[:lower:]')
+            if [ "$REPO_LOWER" = "${OWNER_LOWER}.github.io" ]; then
+              BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io"
+            else
+              BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO_NAME}"
+            fi
+          fi
+          TARGET_URL="${BASE}/reports/${TODAY}.html"
+          HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 15 "$TARGET_URL" || echo "000")
+          echo "Checked ${TARGET_URL} -> HTTP ${HTTP_CODE}"
+          if [ "$HTTP_CODE" = "200" ]; then
+            echo "Today's report (${TODAY}) is already live; skipping backup cron slot."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout repository
+        if: steps.check_published.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python 3.13
+        if: steps.check_published.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: "pip"
 
       - name: Install dependencies
+        if: steps.check_published.outputs.skip != 'true'
         run: python -m pip install -r requirements.txt
 
       - name: Build daily news report (dry-run)
-        if: ${{ inputs.dry_run == true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run == true
         run: python -m src.main --dry-run
 
       - name: Build daily news report (live)
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
         run: python -m src.main --build-only
 
       - name: Assemble GitHub Pages site directory
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
         shell: bash
         run: |
           rm -rf _site
@@ -111,7 +150,7 @@ jobs:
           PY
 
       - name: Deploy to GitHub Pages (gh-pages)
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -120,7 +159,7 @@ jobs:
           keep_files: true
 
       - name: Commit and push seen_history.json
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -135,7 +174,7 @@ jobs:
           fi
 
       - name: Poll report readiness and send WeChat notification
-        if: ${{ inputs.dry_run != true }}
+        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
         shell: bash
         run: |
           EXTRA_ARGS=""
