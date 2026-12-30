@@ -96,6 +96,9 @@ def test_acceptance_github_workflow_schedule_deploy_history_and_cli_flags() -> N
     assert "--notify-only" in run_commands
     assert "--alert-only" in run_commands
 
+    # Guard against bare `inputs.*` context which throws "Unrecognized named-value: 'inputs'" on `schedule` events!
+    assert not re.search(r"(?<!event\.)\binputs\.[A-Za-z_]", raw_text)
+
 
 def test_acceptance_readme_covers_wechat_template_gemini_and_secrets() -> None:
     readme = (PROJECT_ROOT / "README.md").read_text(encoding="utf-8")
