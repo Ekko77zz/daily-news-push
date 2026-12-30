@@ -3,7 +3,7 @@ name: 每日微信新闻早报
 
 on:
   schedule:
-    # 双重错峰+兜底定时（防 GitHub Actions 高峰期偶发丢单；若当日早报已发布则自动幂等跳过）：
+    # 三重错峰+兜底定时（防 GitHub Actions 高峰期偶发丢单；若当日早报已发布则自动幂等跳过）：
     # 1) 08:37 (UTC 00:37，奇质数分钟避开整10分全局队列高峰) 提前构建部署，09:00:00 准时推送
     - cron: "37 0 * * *"
     # 2) 08:40 (UTC 00:40) 标准备份槽位
@@ -46,14 +46,31 @@ jobs:
       PAGES_BASE_URL: ${{ secrets.PAGES_BASE_URL }}
 
     steps:
-      - name: Check idempotency for duplicate scheduled slots
-        id: check_published
+      - name: Prepare run mode and check schedule idempotency
+        id: prep
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          RAW_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          RAW_SKIP_WAIT: ${{ github.event.inputs.skip_wait }}
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$RAW_DRY_RUN" = "true" ]; then
+            echo "dry_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "dry_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$RAW_SKIP_WAIT" != "false" ]; then
+            echo "skip_wait=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip_wait=false" >> "$GITHUB_OUTPUT"
+          fi
+
+          if [ "$EVENT_NAME" != "schedule" ]; then
             echo "skip=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+
           TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
           if [ -n "$PAGES_BASE_URL" ]; then
             BASE="${PAGES_BASE_URL%/}"
@@ -78,30 +95,30 @@ jobs:
           fi
 
       - name: Checkout repository
-        if: steps.check_published.outputs.skip != 'true'
+        if: steps.prep.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python 3.13
-        if: steps.check_published.outputs.skip != 'true'
+        if: steps.prep.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: "pip"
 
       - name: Install dependencies
-        if: steps.check_published.outputs.skip != 'true'
+        if: steps.prep.outputs.skip != 'true'
         run: python -m pip install -r requirements.txt
 
       - name: Build daily news report (dry-run)
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run == true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run == 'true'
         run: python -m src.main --dry-run
 
       - name: Build daily news report (live)
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run != 'true'
         run: python -m src.main --build-only
 
       - name: Assemble GitHub Pages site directory
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run != 'true'
         shell: bash
         run: |
           rm -rf _site
@@ -131,10 +148,10 @@ jobs:
                 font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
                 text-align: center;
                 color: #1e293b;
-                background: #f8fafc;
+                background: #f6f5f0;
               }}
               a {{
-                color: #2563eb;
+                color: #1d4ed8;
                 text-decoration: none;
                 font-weight: 600;
               }}
@@ -151,7 +168,7 @@ jobs:
           PY
 
       - name: Deploy to GitHub Pages (gh-pages)
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run != 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -160,7 +177,7 @@ jobs:
           keep_files: true
 
       - name: Commit and push seen_history.json
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run != 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -175,15 +192,15 @@ jobs:
           fi
 
       - name: Poll report readiness and send WeChat notification
-        if: steps.check_published.outputs.skip != 'true' && inputs.dry_run != true
+        if: steps.prep.outputs.skip != 'true' && steps.prep.outputs.dry_run != 'true'
         shell: bash
         run: |
           EXTRA_ARGS=""
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_wait }}" = "true" ]; then
+          if [ "${{ steps.prep.outputs.skip_wait }}" = "true" ]; then
             EXTRA_ARGS="--no-wait"
           fi
           python -m src.main --notify-only $EXTRA_ARGS
 
       - name: Send failure alert via WeChat
-        if: ${{ failure() && inputs.dry_run != true }}
+        if: ${{ failure() && steps.prep.outputs.dry_run != 'true' }}
         run: python -m src.main --alert-only --error-msg "GitHub Actions构建或推送失败"
