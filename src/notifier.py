@@ -29,6 +29,33 @@ class WeChatAPIError(RuntimeError):
         super().__init__(f"WeChat API error {errcode}: {errmsg}")
 
 
+def configure_http_logging() -> None:
+    """Disable raw HTTP client logs, which can include credential-bearing URLs."""
+    for name in ("httpx", "httpcore"):
+        logging.getLogger(name).setLevel(logging.CRITICAL + 1)
+
+
+async def _request(
+    client: httpx.AsyncClient, method: str, endpoint: str, context: str, **kwargs: Any
+) -> httpx.Response:
+    configure_http_logging()
+    try:
+        response = await client.request(method, endpoint, **kwargs)
+    except (httpx.HTTPError, httpx.InvalidURL) as exc:
+        # Exception messages and request objects can contain the full secret URL.
+        raise WeChatAPIError(-1, f"WeChat {context} request failed ({type(exc).__name__})") from None
+    logger.info("WeChat %s returned HTTP %d", context, response.status_code)
+    return response
+
+
+def _read_errcode(body: dict[str, Any], default: int) -> int:
+    code = body.get("errcode", default)
+    # Never include provider-controlled values in diagnostics.
+    if type(code) is not int:
+        raise WeChatAPIError(-1, "Invalid WeChat API error code")
+    return code
+
+
 def truncate_wechat_field(text: str, max_chars: int = 18) -> str:
     """Normalize whitespace and truncate text to strictly <= max_chars Unicode characters."""
     if max_chars <= 0:
@@ -68,11 +95,11 @@ def build_template_payload(
 def _parse_json_response(response: httpx.Response, context: str) -> dict[str, Any]:
     try:
         data = response.json()
-    except ValueError as exc:
+    except ValueError:
         raise WeChatAPIError(
             -1,
             f"Invalid JSON from WeChat {context} (HTTP {response.status_code})",
-        ) from exc
+        ) from None
     if not isinstance(data, dict):
         raise WeChatAPIError(
             -1,
@@ -94,8 +121,8 @@ async def fetch_access_token(
 ) -> str:
     """Fetch an access_token from the official WeChat client_credential endpoint."""
     endpoint = f"{api_base.rstrip('/')}/cgi-bin/token"
-    response = await client.get(
-        endpoint,
+    response = await _request(
+        client, "GET", endpoint, "token endpoint",
         params={
             "grant_type": "client_credential",
             "appid": app_id,
@@ -104,9 +131,9 @@ async def fetch_access_token(
     )
     body = _parse_json_response(response, "token endpoint")
 
-    errcode = body.get("errcode")
-    if errcode not in (None, 0):
-        raise WeChatAPIError(int(errcode), str(body.get("errmsg", "unknown error")))
+    errcode = _read_errcode(body, 0)
+    if errcode != 0:
+        raise WeChatAPIError(errcode, "Token request rejected")
 
     token = body.get("access_token")
     if not isinstance(token, str) or not token.strip():
@@ -122,8 +149,8 @@ async def _post_template_message(
     encoded_body: bytes,
 ) -> dict[str, Any]:
     endpoint = f"{api_base.rstrip('/')}/cgi-bin/message/template/send"
-    response = await client.post(
-        endpoint,
+    response = await _request(
+        client, "POST", endpoint, "template send endpoint",
         params={"access_token": access_token},
         content=encoded_body,
         headers={"Content-Type": "application/json; charset=utf-8"},
@@ -153,12 +180,11 @@ async def send_template_message(
         encoded_body=encoded_body,
     )
 
-    errcode = body.get("errcode", -1)
+    errcode = _read_errcode(body, -1)
     if errcode in _TOKEN_RETRY_ERRCODES:
         logger.warning(
-            "WeChat template send returned errcode=%s (%s); refreshing access_token and retrying once",
+            "WeChat template send returned errcode=%d; refreshing access token and retrying once",
             errcode,
-            body.get("errmsg", ""),
         )
         fresh_token = await fetch_access_token(client, app_id, app_secret, api_base=api_base)
         body = await _post_template_message(
@@ -167,10 +193,10 @@ async def send_template_message(
             access_token=fresh_token,
             encoded_body=encoded_body,
         )
-        errcode = body.get("errcode", -1)
+        errcode = _read_errcode(body, -1)
 
     if errcode != 0:
-        raise WeChatAPIError(int(errcode), str(body.get("errmsg", "unknown error")))
+        raise WeChatAPIError(errcode, "Template send rejected")
 
     return body
 
