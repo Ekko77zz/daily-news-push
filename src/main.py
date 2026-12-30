@@ -34,14 +34,15 @@ from src.dedup import (
     save_history,
 )
 from src.fetcher import FetchError, fetch_all_sources
-from src.notifier import send_alert, send_daily_report
+from src.notifier import configure_http_logging, send_alert, send_daily_report
 from src.renderer import render_report_html, write_report_files
 
 logger = logging.getLogger(__name__)
 
 
 def configure_logging() -> None:
-    """Configure root logging if no handlers are attached yet."""
+    """Configure application logs without raw HTTP request URLs."""
+    configure_http_logging()
     if not logging.getLogger().handlers:
         logging.basicConfig(
             level=logging.INFO,
@@ -456,7 +457,7 @@ async def _notify_pipeline(
         secrets,
         app_config.wechat,
     )
-    logger.info("WeChat daily report sent successfully: %s", result)
+    logger.info("WeChat daily report sent successfully")
     return result
 
 
