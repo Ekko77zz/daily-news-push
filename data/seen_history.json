@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T04:41:10.696621+00:00",
+  "updated_at": "2026-12-31T01:31:58.644170+00:00",
   "items": [
+    {
+      "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "FBI介入调查谷歌Gemini AI代码失窃事件",
+      "norm_title": "fbi介入调查谷歌gemini ai代码失窃事件",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "title": "英伟达押注的新兴AI算力云商面临2027年洗牌考验",
+      "norm_title": "英伟达押注的新兴ai算力云商面临2027年洗牌考验",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo?at_campaign=rss&at_medium=RSS",
+      "title": "Meta AI负责人因泄露录音中贬损人类言论致歉",
+      "norm_title": "meta ai负责人因泄露录音中贬损人类言论致歉",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "title": "Snap达成最高5亿美元儿童安全诉讼和解，将设青少年时长上限",
+      "norm_title": "snap达成最高5亿美元儿童安全诉讼和解 将设青少年时长上限",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/094.htm",
+      "title": "博通携手Frore为3000W AI XPU定制3D液冷冷板",
+      "norm_title": "博通携手frore为3000w ai xpu定制3d液冷冷板",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/news/1063637/death-bets-prediction-market-law",
+      "title": "特朗普签署法案禁止战争与死亡题材预测市场押注",
+      "norm_title": "特朗普签署法案禁止战争与死亡题材预测市场押注",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/089.htm",
+      "title": "Mozilla称欧盟《数字市场法》为火狐带来超800万新用户",
+      "norm_title": "mozilla称欧盟 数字市场法 为火狐带来超800万新用户",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://qbitai.com/2026/12/520085.html",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4",
+      "norm_title": "阿里发布新一代语音模型qwen audio 4",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://qbitai.com/2026/12/520099.html",
+      "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+      "norm_title": "小米发布通用机器人基座模型xiaomi robotics 2",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS",
+      "title": "俄乌开启第二轮48小时新年停火并完成大规模换俘",
+      "norm_title": "俄乌开启第二轮48小时新年停火并完成大规模换俘",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://chinanews.com.cn/gj/2026/12-31/10757636.shtml",
+      "title": "普京与特朗普通话，讨论明年1月阿布扎比俄乌谈判及古巴局势",
+      "norm_title": "普京与特朗普通话 讨论明年1月阿布扎比俄乌谈判及古巴局势",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c5y448l1mv9ko?at_campaign=rss&at_medium=RSS",
+      "title": "美空袭古巴引发安理会多国谴责，油气航道安全承压",
+      "norm_title": "美空袭古巴引发安理会多国谴责 油气航道安全承压",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+      "title": "胡塞武装称袭击沙特多处设施，美国对海湾多国发布预警",
+      "norm_title": "胡塞武装称袭击沙特多处设施 美国对海湾多国发布预警",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDVlR2JtTFdqSERpMlVLbkUwVjI2bDIyWEk0aWxlWGt6Mzd3T1h5QWFfLVVnQTdTaEtsUVV3N1A0bWpMV3ZYMW9KdjlCdl9Lam9HSzlrUndrSFM5YjFIX18xTTY1clI5QkNHSThZMXR2RzlHWUF6ZmhQQ2VjcHpOaTRRWEFPV1lRNmt1UWw3MkxkSzBHNHJ1eWVtbkdZZy1OWVB4dVZVWjN6SFc5ZjBlVEExQUE?oc=5",
+      "title": "古特雷斯告别纽约总部，联合国迈入看守掌舵期",
+      "norm_title": "古特雷斯告别纽约总部 联合国迈入看守掌舵期",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRVpFNDd1anplRXpxUHNJQ2l2NjFFdkVGeGlVZUZ0RnhSMDNJdk0yUHNBbFZaN0s1MW41Qk0zb1FGeVU3Wko5YlBRVXZvUWdaWTE5a2kyU0JNdXg0X19UbkZDZWtKRHVVX1lRNDdrYmVWT0g2d2VpdE4zeU11Qk0?oc=5",
+      "title": "联合国秘书长古特雷斯告别纽约联合国总部 - 新华网",
+      "norm_title": "联合国秘书长古特雷斯告别纽约联合国总部",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5",
+      "title": "金正恩誓言部署更多远程导弹，强调2027年重视发展对华关系",
+      "norm_title": "金正恩誓言部署更多远程导弹 强调2027年重视发展对华关系",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YSHVpMGltemg0eURIdDI3SXlBa21ueW5YVDNTREwtQmNReUFxa0M4VFFGdm5PeXg1U0s2Mkd3RXlzN3NlUXp2a3U1VmFnZ0x3ODBra0NYcWN4MUFQQmx4Tm9Udmw1NEhiZFZDLQ?oc=5",
+      "title": "法媒称法国研究在乌领空拦截俄导弹，克宫警告局势升级",
+      "norm_title": "法媒称法国研究在乌领空拦截俄导弹 克宫警告局势升级",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IZGVYdEZ6MFp2YVdOZ2Fhd0c5TnpKT0hOZ0ZvOTlDRGFPc3E2VVJWRkFXbjJreER0MG9lNWl5SEdKUXhJWmQ0RTVidnA0TmhXRHRJUFljUGpFOURjY29tbFZLa2MwQUFuZmVGbzhIRWw?oc=5",
+      "title": "美国遭遇35年来最严重麻疹疫情，确诊逼近1万例",
+      "norm_title": "美国遭遇35年来最严重麻疹疫情 确诊逼近1万例",
+      "seen_at": "2026-12-31T01:31:58.644170Z",
+      "category": "world_politics"
+    },
     {
       "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS",
       "title": "谷歌确认圣诞遭黑客入侵，两款最强 Gemini 模型代码被盗",
