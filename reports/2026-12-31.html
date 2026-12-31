@@ -1,0 +1,2419 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>每日早报 · 2026-12-31</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+      --reader-font-size: 1.05rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0c1017;
+        --bg-glass: rgba(12, 16, 23, 0.86);
+        --surface: #141a24;
+        --surface-soft: #18202c;
+        --surface-muted: #1e2736;
+        --text: #eef2f6;
+        --text-body: #d5dde7;
+        --text-secondary: #94a0b2;
+        --text-muted: #697588;
+        --border: #232d3f;
+        --border-strong: #303d54;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.15);
+        --accent-strong: #93c5fd;
+        --accent-border: rgba(96, 165, 250, 0.32);
+        --world-accent: #34d399;
+        --world-soft: rgba(16, 185, 129, 0.14);
+        --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+        --highlight-border: #293a5a;
+        --badge-bg: #1e2736;
+        --badge-text: #c6d0df;
+        --btn-bg: #1a2230;
+        --btn-hover: #253043;
+        --toast-bg: rgba(241, 245, 249, 0.95);
+        --toast-text: #0f172a;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0c1017;
+      --bg-glass: rgba(12, 16, 23, 0.86);
+      --surface: #141a24;
+      --surface-soft: #18202c;
+      --surface-muted: #1e2736;
+      --text: #eef2f6;
+      --text-body: #d5dde7;
+      --text-secondary: #94a0b2;
+      --text-muted: #697588;
+      --border: #232d3f;
+      --border-strong: #303d54;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.15);
+      --accent-strong: #93c5fd;
+      --accent-border: rgba(96, 165, 250, 0.32);
+      --world-accent: #34d399;
+      --world-soft: rgba(16, 185, 129, 0.14);
+      --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+      --highlight-border: #293a5a;
+      --badge-bg: #1e2736;
+      --badge-text: #c6d0df;
+      --btn-bg: #1a2230;
+      --btn-hover: #253043;
+      --toast-bg: rgba(241, 245, 249, 0.95);
+      --toast-text: #0f172a;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+    }
+
+    :root[data-font="sm"] { --reader-font-size: 0.98rem; }
+    :root[data-font="md"] { --reader-font-size: 1.06rem; }
+    :root[data-font="lg"] { --reader-font-size: 1.16rem; }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 18px 15px 56px;
+    }
+
+    /* Masthead */
+    .page-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 2px 18px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .meta-row {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-dot {
+      color: var(--text-muted);
+    }
+
+    .theme-toggle {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--surface-muted);
+    }
+
+    /* 30s Highlights Bento Card */
+    .highlight-card {
+      position: relative;
+      background: var(--highlight-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .highlight-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+    }
+
+    .highlight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .highlight-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.01em;
+    }
+
+    .highlight-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .highlight-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    .hl-num {
+      flex-shrink: 0;
+      margin-top: 3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Sticky Frosted Tab Bar */
+    .tab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+      padding: 10px 4px;
+      margin: 0 -4px 18px;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Sections & Editorial News Cards */
+    .news-section {
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      margin: 10px 2px 14px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+
+    .section-heading-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-pill {
+      width: 4px;
+      height: 16px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    .news-section[data-section="world_politics"] .section-pill {
+      background: var(--world-accent);
+    }
+
+    .section-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px 17px 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .news-card.has-full:hover {
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .source-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 2px;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .full-badge {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+
+    .news-card h3 {
+      margin: 0 0 9px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.48;
+      letter-spacing: -0.005em;
+      color: var(--text);
+    }
+
+    .card-title-link {
+      color: inherit;
+      text-decoration: none;
+      display: block;
+    }
+
+    .card-title-link:hover {
+      color: var(--accent);
+    }
+
+    .news-summary {
+      margin: 0;
+      font-size: 0.945rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .card-actions.compact {
+      justify-content: flex-end;
+    }
+
+    .btn-read,
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.83rem;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-read {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--accent-border);
+    }
+
+    .btn-read:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-read-meta {
+      font-weight: 500;
+      opacity: 0.82;
+      font-size: 0.77rem;
+    }
+
+    .btn-copy {
+      background: var(--btn-bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .btn-copy:hover {
+      background: var(--btn-hover);
+      color: var(--text);
+    }
+
+    /* Level-2 In-Page Full-Screen Reader View */
+    .reader-view {
+      min-height: 100vh;
+      background: var(--bg);
+    }
+
+    .reader-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 60;
+    }
+
+    .reader-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+      transition: width 0.08s linear;
+    }
+
+    .reader-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reader-topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.84rem;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-back:hover {
+      background: var(--surface-muted);
+    }
+
+    .reader-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .font-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .font-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border-color: var(--accent-border);
+    }
+
+    .reader-container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    .reader-article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .reader-cat-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .reader-cat-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .reader-cat-pill.world {
+      background: var(--world-soft);
+      color: var(--world-accent);
+    }
+
+    .reader-trans-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+    }
+
+    .reader-title {
+      margin: 0 0 14px;
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .reader-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .reader-lead {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 15px;
+      margin-bottom: 22px;
+    }
+
+    .reader-lead-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .reader-lead p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .reader-body p {
+      margin: 0 0 1.15em;
+      font-size: var(--reader-font-size);
+      line-height: 1.9;
+      color: var(--text-body);
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }
+
+    .reader-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .orig-drawer {
+      margin-top: 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .orig-drawer summary {
+      padding: 11px 15px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .orig-drawer-body {
+      padding: 4px 15px 15px;
+      border-top: 1px solid var(--border);
+    }
+
+    .orig-drawer-body p {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, sans-serif;
+    }
+
+    .reader-footer-actions {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reader-nav-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .reader-nav-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+
+    .reader-nav-btn.next {
+      text-align: right;
+    }
+
+    .reader-nav-btn:hover {
+      border-color: var(--accent-border);
+    }
+
+    .reader-nav-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .reader-nav-title {
+      font-size: 0.86rem;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .page-footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--toast-bg);
+      color: var(--toast-text);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
+      box-shadow: var(--shadow);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 28px 22px 64px;
+      }
+      .site-title {
+        font-size: 1.82rem;
+      }
+      .news-card {
+        padding: 20px 22px 17px;
+      }
+      .reader-article {
+        padding: 32px 34px 34px;
+      }
+      .reader-title {
+        font-size: 1.62rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Primary Morning Briefing List View -->
+  <main id="list-view" class="container">
+    <header class="page-header">
+      <div>
+        <div class="eyebrow">DAILY BRIEFING · 晨读早报</div>
+        <h1 class="site-title">每日早报</h1>
+        <div class="meta-row">
+          <span>2026年12月31日 · 周四</span>
+          <span class="meta-dot">·</span>
+          <span>共 17 条精选</span>
+          <span class="meta-dot">·</span>
+          <span>约 4 分钟</span>
+          <span class="meta-dot">·</span>
+          <span>15 篇含全文详读</span>
+        </div>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓 主题</button>
+    </header>
+
+    <section class="highlight-card" aria-label="30秒核心导读">
+      <div class="highlight-header">
+        <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+        <span class="highlight-tag">速览要点</span>
+      </div>
+      <ul class="highlight-list">
+        <li>
+          <span class="hl-num">01</span>
+          <span>俄乌在致命互袭与大规模换俘后开启48小时新年临时停火，普京与特朗普亦通话商讨明年1月阿布扎比谈判计划。</span>
+        </li>
+        <li>
+          <span class="hl-num">02</span>
+          <span>美国空袭古巴港口后在安理会遭多国批评，美古就是否谈判各执一词，局势外溢至能源航道安全并刺激朝鲜表态部署更多远程导弹。</span>
+        </li>
+        <li>
+          <span class="hl-num">03</span>
+          <span>胡塞武装宣称袭击沙特多处港口、机场与能源设施并致利雅得人员伤亡，美国驻沙特、科威特、巴林使馆紧急发布安全预警。</span>
+        </li>
+        <li>
+          <span class="hl-num">04</span>
+          <span>AI安全与科技监管同步收紧：FBI介入调查谷歌Gemini代码失窃案，Snap以最高5亿美元和解美国儿童安全诉讼，Meta AI负责人因泄露录音致歉。</span>
+        </li>
+        <li>
+          <span class="hl-num">05</span>
+          <span>算力硬件与宏观政策双向推进：博通携手Frore为3000W AI芯片定制3D冷板，中国下达首批约890亿元超长期特别国债支持2027年“两新”政策。</span>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="板块筛选">
+      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (17)</button>
+      <button type="button" class="tab-btn" data-tab="ai_tech" role="tab" aria-selected="false">AI 与科技 (9)</button>
+      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (8)</button>
+    </nav>
+
+    <section class="news-section" data-section="ai_tech">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🤖 AI 与科技</span>
+        <span class="section-count">9 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">01</span>
+            <span class="source-badge">The Verge</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-1" data-open-article="article-1">FBI介入调查谷歌Gemini AI代码失窃事件</a>
+        </h3>
+        <p class="news-summary">据英国《金融时报》援引知情人士消息，美国联邦调查局（FBI）已介入调查一起针对谷歌的网络攻击事件，黑客在此次攻击中窃取了谷歌近期发布的两款Gemini AI模型代码。谷歌正与FBI配合处理，但涉及Gemini 4的具体泄露范围尚未披露，凸显前沿大模型核心资产面临日益严峻的网络安全威胁。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-1" data-open-article="article-1">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">02</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">TechCrunch AI</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-2" data-open-article="article-2">英伟达押注的新兴AI算力云商面临2027年洗牌考验</a>
+        </h3>
+        <p class="news-summary">自2023年以来，英伟达已将巨额利润投向超过100家AI初创企业，其中涵盖CoreWeave、Crusoe、Lambda和Nebius等采购英伟达芯片并对外出租算力的新兴云商（neoclouds）。随着行业融资与供需环境趋于变化，这批高度依赖芯片巨头扶持的算力租赁企业可能在2027年面临剧烈动荡与考验。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-2" data-open-article="article-2">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">03</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">The Verge</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-3" data-open-article="article-3">Meta AI负责人因泄露录音中贬损人类言论致歉</a>
+        </h3>
+        <p class="news-summary">Meta 29岁的AI负责人Alexandr Wang在一场面向创业者的闭门活动录音被《纽约时报》曝光后公开致歉，他在录音中使用了不当词汇、称人类“愚蠢”，并预测AI将超越人类能力、迎来人类无需工作的后AI社会。他回应称相关言论被断章取义，但事件仍引发外界对科技巨头AI高管价值观与治理理念的关注。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-3" data-open-article="article-3">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">04</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-4" data-open-article="article-4">Snap达成最高5亿美元儿童安全诉讼和解，将设青少年时长上限</a>
+        </h3>
+        <p class="news-summary">Snap与美国38个州及领地总检察长和华盛顿特区达成和解协议，最高将支付5亿美元（按当前参与方计实付约3.5亿美元，分8年支付），协议计划于2027年2月1日生效。作为整改措施，Snap将针对13至17岁青少年用户推出默认每日90分钟使用上限、夜间及上课时段限制，并强化年龄验证、家长监管与推荐算法控制。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-4" data-open-article="article-4">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">05</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-5" data-open-article="article-5">博通携手Frore为3000W AI XPU定制3D液冷冷板</a>
+        </h3>
+        <p class="news-summary">散热技术公司Frore Systems宣布与博通合作，为基于博通3.5D XDSiP先进封装平台的3000W超高功率AI XPU提供定制LiquidJet超短回路3D冷板。该方案针对计算芯片热点（400W/cm²）与HBM内存（100W/cm²）精准优化，热阻低至0.0079℃/W，宣称可将单位功耗的词元产出提升25%，助力超大规模AI算力部署。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-5" data-open-article="article-5">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/094.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">06</span>
+            <span class="source-badge">The Verge</span>
+          </div>
+        </div>
+        <h3>
+          特朗普签署法案禁止战争与死亡题材预测市场押注
+        </h3>
+        <p class="news-summary">白宫宣布美国总统特朗普已签署新法案，扩大了对在美国商品期货交易委员会（CFTC）注册的预测市场平台（如Kalshi和Polymarket）可上线合约的禁令范围，明令禁止涉及战争和死亡的押注交易。此前CFTC虽拥有拦截违背公共利益投注的权限，但支持者认为立法将进一步堵住监管漏洞。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/news/1063637/death-bets-prediction-market-law">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">07</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-7" data-open-article="article-7">Mozilla称欧盟《数字市场法》为火狐带来超800万新用户</a>
+        </h3>
+        <p class="news-summary">Mozilla CEO接受《财富》采访时表示，欧盟《数字市场法》（DMA）促使苹果在欧洲增设浏览器选择界面，已为火狐浏览器带来超过800万名新用户。数据显示火狐在欧洲市场份额为5%，高于缺乏同类法规的美国（3%），反映出反垄断监管正切实打破科技巨头对默认入口的锁定。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-7" data-open-article="article-7">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/089.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">08</span>
+            <span class="source-badge">量子位</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-8" data-open-article="article-8">阿里发布新一代语音模型Qwen-Audio-4</a>
+        </h3>
+        <p class="news-summary">12月30日，阿里巴巴正式发布全新一代语音模型Qwen-Audio-4系列，其语音合成能力宣称登顶全球第一。此举进一步完善了阿里在多模态交互与语音大模型领域的产品矩阵。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-8" data-open-article="article-8">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 4 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2026/12/520085.html">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">09</span>
+            <span class="source-badge">量子位</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-9" data-open-article="article-9">小米发布通用机器人基座模型Xiaomi-Robotics-2</a>
+        </h3>
+        <p class="news-summary">12月30日，小米发布国内首个主打“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2，推动具身智能向实际应用场景迈进。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-9" data-open-article="article-9">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 5 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2026/12/520099.html">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="news-section" data-section="world_politics">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🌍 国内外要闻</span>
+        <span class="section-count">8 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">10</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-10" data-open-article="article-10">俄乌开启第二轮48小时新年停火并完成大规模换俘</a>
+        </h3>
+        <p class="news-summary">俄乌之间第二轮为期48小时的新年临时停火已生效，拟持续至2027年1月1日晚，此前双方完成了第三阶段大规模被俘人员交换（俄国防部称各自移交350人）。然而停火生效前双方仍互发致命打击，俄库尔斯克州州长称乌军无人机袭击造成18死40伤，俄军导弹袭击则导致乌克兰能源系统受损及克里维里赫矿井停电受困。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-10" data-open-article="article-10">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">11</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-11" data-open-article="article-11">普京与特朗普通话，讨论明年1月阿布扎比俄乌谈判及古巴局势</a>
+        </h3>
+        <p class="news-summary">俄罗斯总统助理乌沙科夫12月30日表示，俄总统普京当天与美国总统特朗普通话，双方重点讨论了乌克兰问题与古巴局势，并谈及计划于2027年1月在阿联酋首都阿布扎比举行新一轮乌克兰问题谈判。特朗普随后称强烈感到普京希望结束战争。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-11" data-open-article="article-11">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.chinanews.com.cn/gj/2026/12-31/10757636.shtml">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">12</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">The Verge</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-12" data-open-article="article-12">美空袭古巴引发安理会多国谴责，油气航道安全承压</a>
+        </h3>
+        <p class="news-summary">美国以打击所谓“攻击型无人机”设施为由空袭哈瓦那港口仓库后，古巴总统迪亚斯-卡内尔强硬表态绝不屈服，古方官员并否认美方关于“美古正频繁沟通”的说法；联合国安理会多国谴责美方动武，民调亦显示六成美国民众反对升级对古军事行动。此外，由于美国大部分液化天然气（LNG）出口经墨西哥湾并途经古巴附近海域，冲突已引发能源与航运成本上升担忧。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-12" data-open-article="article-12">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">13</span>
+            <span class="source-badge">Google News World EN</span>
+          </div>
+        </div>
+        <h3>
+          胡塞武装称袭击沙特多处设施，美国对海湾多国发布预警
+        </h3>
+        <p class="news-summary">也门胡塞武装宣称对沙特港口、机场及发电站等四处目标发动袭击，沙特官方称拦截导弹产生的碎片在利雅得导致两名女性死亡，也门和沙特境内亦传出空袭报告。随着地区安全风险急剧攀升，美国驻沙特、科威特和巴林使馆纷纷警告伊朗及胡塞武装威胁升级，美方敦促在当地旅行者制定应急计划。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">14</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-14" data-open-article="article-14">古特雷斯告别纽约总部，联合国迈入看守掌舵期</a>
+        </h3>
+        <p class="news-summary">联合国秘书长古特雷斯正式告别纽约联合国总部。美联社指出，在大国严重分裂的背景下，联合国将在看守负责人掌舵的情况下进入充满未知与挑战的2027年，多边协调机制面临严峻考验。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-14" data-open-article="article-14">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://apnews.com/article/un-secretarygeneral-caretaker-us-russia-powers-council-beb1a6df4eab2ab4e82f7cd784f725e7">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">15</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-15" data-open-article="article-15">金正恩誓言部署更多远程导弹，强调2027年重视发展对华关系</a>
+        </h3>
+        <p class="news-summary">在美国对古巴发动军事打击后，朝鲜最高领导人金正恩誓言部署更多远程导弹，并称扩大核与军事力量是自卫之举。据朝中社报道，他在12月29日发表施政演说时还表示，2027年要更加重视发展同中国的关系，使其成为更加健康、不断发展的国家间关系。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-15" data-open-article="article-15">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">16</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-16" data-open-article="article-16">法媒称法国研究在乌领空拦截俄导弹，克宫警告局势升级</a>
+        </h3>
+        <p class="news-summary">据法国媒体报道，法国正考虑在乌克兰领空拦截俄罗斯导弹，但法国国防部长同时表示目前没有向乌克兰派遣法军的计划且短期内不会改变。克里姆林宫回应称，法国在乌克兰上空击落俄导弹的提议属于“升级”之举，欧洲在俄乌冲突中的介入边界再引争议。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-16" data-open-article="article-16">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://world.people.com.cn/n1/2026/1231/c1002-40861050.html">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">17</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-17" data-open-article="article-17">美国遭遇35年来最严重麻疹疫情，确诊逼近1万例</a>
+        </h3>
+        <p class="news-summary">受疫苗接种率下降影响，美国今年正面临35年来最严重的麻疹疫情，全国确诊病例已逼近1万例，死亡人数升至23人，部分专家估算实际感染人数或超1万。公共卫生部门警示麻疹暴露后感染率超90%，持续蔓延的疫情正考验美国基层防疫与疫苗信任体系。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-17" data-open-article="article-17">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.china.com/socialgd/10000169/20261231/50104853.html">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <div>生成时间：2026-12-31T09:32:46.968858+08:00</div>
+    </footer>
+  </main>
+
+  <!-- Level-2 Full-Screen Article Reader View -->
+  <section id="reader-view" class="reader-view hidden" aria-label="新闻全文阅读">
+    <div class="reader-progress-track"><div id="reader-progress" class="reader-progress-bar"></div></div>
+    <header class="reader-topbar">
+      <div class="reader-topbar-inner">
+        <button type="button" id="reader-back-top" class="btn-back">← 返回早报</button>
+        <div class="reader-controls">
+          <button type="button" class="font-btn" data-font-size="sm" aria-label="小字号">A-</button>
+          <button type="button" class="font-btn active" data-font-size="md" aria-label="标准字号">A</button>
+          <button type="button" class="font-btn" data-font-size="lg" aria-label="大字号">A+</button>
+          <button type="button" id="reader-theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="reader-container">
+      <article id="article-1" class="reader-article hidden" data-reader-article="article-1">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">FBI介入调查谷歌Gemini AI代码失窃事件</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">The Verge</span>
+          <span>约 284 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据英国《金融时报》援引知情人士消息，美国联邦调查局（FBI）已介入调查一起针对谷歌的网络攻击事件，黑客在此次攻击中窃取了谷歌近期发布的两款Gemini AI模型代码。谷歌正与FBI配合处理，但涉及Gemini 4的具体泄露范围尚未披露，凸显前沿大模型核心资产面临日益严峻的网络安全威胁。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>据报道，美国联邦调查局（FBI）正在调查针对谷歌（Google）的一起网络攻击事件，黑客借此窃取了两款近期发布的 Gemini AI 模型的代码。《金融时报》（Financial Times）援引“知情人士”的消息称，谷歌正与该机构合作处理这一事件，不过 Gemini 4 Hydrogen 和 Carbon 模型具体被盗的内容及范围目前尚未得到证实。</p>
+          <p>在缺乏被盗详情的情况下，X 和 Reddit 上已开始流传各种猜测，认为此次黑客攻击的严重程度可能涉及 Gemini 模型权重（model weights）被盗。权重是决定 AI 模型如何生成输出的数值参数，这会……</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 3 段）</summary>
+          <div class="orig-drawer-body">
+            <p>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &#34;a person familiar with the matter,&#34; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.</p>
+            <p>In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <div></div>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-2">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">英伟达押注的新兴AI算力云商面临2027年洗牌考验</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-2" class="reader-article hidden" data-reader-article="article-2">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">英伟达押注的新兴AI算力云商面临2027年洗牌考验</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">TechCrunch AI</span>
+          <span>约 324 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>自2023年以来，英伟达已将巨额利润投向超过100家AI初创企业，其中涵盖CoreWeave、Crusoe、Lambda和Nebius等采购英伟达芯片并对外出租算力的新兴云商（neoclouds）。随着行业融资与供需环境趋于变化，这批高度依赖芯片巨头扶持的算力租赁企业可能在2027年面临剧烈动荡与考验。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>新兴 AI 算力云服务商（Neoclouds）——即采购英伟达（Nvidia）芯片并将算力出租给 AI 模型开发和运行企业的公司——正面临动荡的 2027 年。</p>
+          <p>这一行业的建立很大程度上得益于英伟达的大力支持。根据 Pitchbook 的数据，这家芯片制造商已投资了 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta 和 IREN 等多家新兴算力云服务商。</p>
+          <p>这些公司向英伟达采购芯片，而英伟达则为它们提供支撑。以该行业的代表性企业 CoreWeave 为例：作为投资方的英伟达在 CoreWeave 首次公开募股（IPO）时还是其第四大客户，甚至在该公司的 IPO 面临失败风险时出手相救。……</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 3 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.</p>
+            <p>The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave&#39;s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing. …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-1">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">FBI介入调查谷歌Gemini AI代码失窃事件</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-3">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">Meta AI负责人因泄露录音中贬损人类言论致歉</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-3" class="reader-article hidden" data-reader-article="article-3">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">Meta AI负责人因泄露录音中贬损人类言论致歉</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">The Verge</span>
+          <span>约 848 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>Meta 29岁的AI负责人Alexandr Wang在一场面向创业者的闭门活动录音被《纽约时报》曝光后公开致歉，他在录音中使用了不当词汇、称人类“愚蠢”，并预测AI将超越人类能力、迎来人类无需工作的后AI社会。他回应称相关言论被断章取义，但事件仍引发外界对科技巨头AI高管价值观与治理理念的关注。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>Meta首席人工智能官（Chief AI Officer）亚历山大·汪（Alexandr Wang）已公开致歉。此前一段泄露的录音显示，他在一场私人活动上称人类“愚蠢”，并使用了针对人类智力的冒犯性侮辱词汇。</p>
+          <p>这些言论发表于去年夏天一场面向硅谷初创企业创始人的闭门聚会上。该录音由《纽约时报》（The New York Times）获取，并于周二予以报道。汪在会上还表示，人工智能（AI）在商业领域的表现可能会超越人类，并改变财富分配的方式。</p>
+          <p>汪在社交平台X上为自己的措辞道歉，称其“非常愚蠢”且“错误”。在Meta发给BBC的一份声明中，汪解释称，当时他被要求“探讨关于AI未来的挑衅性假设情景”，而曝光的片段“明显被断章取义”。</p>
+          <p>他表示：“作为Meta的首席AI官，我认真对待与AI相关的风险，并认为讨论和辩论这些风险非常重要，但我坚信这些风险是可以缓解的——这正是我们实验室每天都在做的工作。”</p>
+          <p>主办该私人活动的投资公司Greenoaks创始人尼尔·梅塔（Neil Mehta）也在X上发表声明称，有一个“重要背景”需要说明，即汪的言论是“一次刻意探讨极具挑衅性、假设性结果的练习的一部分”。</p>
+          <p>在这段长达45分钟的会议录音中，汪说道：“我们都会意识到，显然AI将比我们更擅长赚钱。”他紧接着称：“我们真是群弱智。人类太愚蠢了。AI在创办和经营企业方面肯定会比人类更出色。”</p>
+          <p>他进一步提出，少数几家AI公司最终可能控制全球经济，并将它们形容为一台“虹吸管”，会“慢慢掏空整个人类社会和经济”。汪还质疑在AI驱动的世界里资本主义是否依然适用，称：“在座的每个人迟早都会明白，资本主义是一个虚假的目标。”</p>
+          <p>现年29岁的汪于2025年被任命为Meta首位首席AI官。此前，这家社交媒体巨头以143亿美元（约合110亿英镑）的价格收购了他创立的数据公司Scale AI 49%的股份。汪目前领导着Meta超级智能实验室（Meta Superintelligence Labs），该部门负责开发公司的下一代AI系统。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 20 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Meta AI boss apologises for using slur and calling humans &#39;stupid&#39; in leaked audio</p>
+            <p>- Published</p>
+            <p>Meta&#39;s chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans &#34;stupid&#34; and using an offensive slur about human intelligence at a private event.</p>
+            <p>The comments were made at a retreat for Silicon Valley start-up founders last summer. The audio was obtained by The New York Times, which reported the story on Tuesday, external.</p>
+            <p>Wang also suggested AI could outperform humans in business, changing how wealth is distributed.</p>
+            <p>The AI boss apologised for his language, calling it &#34;totally dumb&#34; and &#34;wrong&#34; on X, external. In a statement sent to the BBC by Meta, Wang said he had been asked to &#34;explore provocative scenarios&#34; about AI&#39;s future and excerpts were &#34;clearly taken out of context&#34;.</p>
+            <p>Warning: This story contains language some may find offensive</p>
+            <p>&#34;As Meta&#39;s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we&#39;re doing every day in our lab,&#34; he said.</p>
+            <p>In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was &#34;important context&#34; that Wang&#39;s comments were &#34;part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes&#34;.</p>
+            <p>In the recording of the 45-minute meeting, Wang remarked: &#34;We will all recognise that obviously the AI is going to be better at making money than us.&#34;</p>
+            <p>&#34;We&#39;re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.&#34;</p>
+            <p>He went on to suggest that a small number of AI companies could end up controlling the global economy, describing them as a &#34;siphon&#34; that would &#34;slowly hollow out the entirety of human society and economy&#34;.</p>
+            <p>Wang also questioned whether capitalism would remain relevant in an AI-driven world, saying: &#34;It will become apparent to everyone in this room at some point that capitalism is a false aim&#34;.</p>
+            <p>The 29-year-old was appointed Meta&#39;s first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn).</p>
+            <p>Wang now leads Meta Superintelligence Labs, the division tasked with developing the company&#39;s next generation of AI systems.</p>
+            <p>Sign up for our Tech Decoded newsletter to follow the world&#39;s top tech stories and trends. Outside the UK? Sign up here.</p>
+            <p>Related topics</p>
+            <p>- Published23 December</p>
+            <p>- Published24 November</p>
+            <p>- Published20 December</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-2">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">英伟达押注的新兴AI算力云商面临2027年洗牌考验</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-4">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">Snap达成最高5亿美元儿童安全诉讼和解，将设青少年时长上限</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-4" class="reader-article hidden" data-reader-article="article-4">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">Snap达成最高5亿美元儿童安全诉讼和解，将设青少年时长上限</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">IT之家</span>
+          <span>约 269 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>Snap与美国38个州及领地总检察长和华盛顿特区达成和解协议，最高将支付5亿美元（按当前参与方计实付约3.5亿美元，分8年支付），协议计划于2027年2月1日生效。作为整改措施，Snap将针对13至17岁青少年用户推出默认每日90分钟使用上限、夜间及上课时段限制，并强化年龄验证、家长监管与推荐算法控制。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>作为与美国多州达成儿童安全诉讼和解协议的一部分，Snapchat 已同意对青少年用户实施每日 90 分钟的使用时长上限、夜间使用限制，并对其算法推荐信息流引入新的管控措施。</p>
+          <p>Snapchat 在周三发布的公告中表示，将向参与这起全国性诉讼的 39 个州及领地支付 3.5 亿美元，并指出如果更多州加入该协议，和解金额可能达到 5 亿美元。</p>
+          <p>该诉讼指控 Snapchat 以及 Meta 旗下的 Facebook 和 Instagram、谷歌旗下的 YouTube 和 TikTok 等社交媒体平台，通过产品设计让平台对儿童产生“成瘾性”。……</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 3 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement.</p>
+            <p>The lawsuit accuses Snapchat and other social media platforms, including Meta&#39;s Facebook and Instagram, Google&#39;s YouTube, and TikTok, of making their platforms &#34;addictive&#34; to kids by design. Meta ag …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-3">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Meta AI负责人因泄露录音中贬损人类言论致歉</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-5">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">博通携手Frore为3000W AI XPU定制3D液冷冷板</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-5" class="reader-article hidden" data-reader-article="article-5">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">博通携手Frore为3000W AI XPU定制3D液冷冷板</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 600 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>散热技术公司Frore Systems宣布与博通合作，为基于博通3.5D XDSiP先进封装平台的3000W超高功率AI XPU提供定制LiquidJet超短回路3D冷板。该方案针对计算芯片热点（400W/cm²）与HBM内存（100W/cm²）精准优化，热阻低至0.0079℃/W，宣称可将单位功耗的词元产出提升25%，助力超大规模AI算力部署。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作，为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板。</p>
+          <p>博通与 Frore 合作设计了一款面向 3000W 超高功率芯片的 LiquidJet 冷板。其结构针对 AI XPU 的精确功耗图进行了定制：计算芯片热点的热通量达 400W/cm²、HBM 热通量达 100W/cm²，基于最高温度的热阻仅 0.0079℃/W。</p>
+          <p>Frore 正与博通紧密合作，为下一代 AI 平台定制先进的高性能芯片级散热架构，以实现超大规模 AI 环境中的可扩展部署。</p>
+          <p>3.5D XDSiP 是博通于 2024 年末宣布的行业首个 3.5D F2F 先进封装平台，整合 2.5D 异构集成和面对面垂直混合键合，单一封装可容纳 12 个 HBM 内存堆栈，总硅芯片面积超 60cm²。首款 3.5D XDSiP 芯片富士通 FUJITSU-MONAKA 已于今年初出货。</p>
+          <p>LiquidJet 将半导体制造工艺应用于金属晶圆，克服了传统 DLC 冷板使用的二维微通道制造工艺在热源匹配能力上的局限。Frore 宣称 LiquidJet 可将单位功耗下的词元产出提升 25%，同时仍支持经济量产。该产品获得 CES 2027 创新奖。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/094.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-4">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Snap达成最高5亿美元儿童安全诉讼和解，将设青少年时长上限</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-7">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">Mozilla称欧盟《数字市场法》为火狐带来超800万新用户</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-7" class="reader-article hidden" data-reader-article="article-7">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">Mozilla称欧盟《数字市场法》为火狐带来超800万新用户</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 675 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>Mozilla CEO接受《财富》采访时表示，欧盟《数字市场法》（DMA）促使苹果在欧洲增设浏览器选择界面，已为火狐浏览器带来超过800万名新用户。数据显示火狐在欧洲市场份额为5%，高于缺乏同类法规的美国（3%），反映出反垄断监管正切实打破科技巨头对默认入口的锁定。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 12 月 31 日消息，当地时间 29 日，Mozilla CEO 安东尼 · 恩佐-德梅奥接受《财富》杂志采访时透露，欧盟《数字市场法》为旗下火狐浏览器带来了超过 800 万名新用户。</p>
+          <p>过去几年，苹果与欧盟委员会围绕《数字市场法》的合规问题多次交锋。双方不仅展开了多轮磋商，苹果还因禁止应用开发者引导用户通过 App Store 以外的渠道获取优惠，吃到一张 5 亿欧元（IT之家注：现汇率约合 35.57 亿元人民币）的罚单，目前仍在上诉。作为合规举措之一，苹果专门为欧洲用户增设了浏览器选择界面。</p>
+          <p>不同国家的用户看到的浏览器名单有所不同。苹果根据各款浏览器上一年在相应操作系统上的下载量，从符合条件的产品中选出排名靠前的最多 11 款，火狐浏览器在欧盟各国均榜上有名。</p>
+          <p>恩佐-德梅奥向《财富》透露，曝光度的提升给火狐浏览器带来了实实在在的好处。在他看来，用户连自己的数据如何处置都说了不算，还得被动接受自己从未选过的设置，这种状况很糟糕。</p>
+          <p>欧盟这项法律所做的，无非是提醒用户有得选，让他们自己决定用什么。一旦有机会摆脱科技巨头的控制，用户的选择很快就会发生变化。</p>
+          <p>欧美两地的市场数据也印证了这一点。火狐浏览器在欧洲的市场份额为 5%，在没有类似法规的美国则是 3%。</p>
+          <p>从欧盟新规中受益的浏览器开发商也不只有 Mozilla。一年多前，Opera 就曾披露，截至去年 10 月的 12 个月内，旗下浏览器在欧洲的 iPhone 端日活跃用户数大涨 88%，此前在新规实施的第一年就增长了 57%。其中，法国的活跃用户数更是达到新规生效前的 5 倍。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/089.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-5">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">博通携手Frore为3000W AI XPU定制3D液冷冷板</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-8">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">阿里发布新一代语音模型Qwen-Audio-4</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-8" class="reader-article hidden" data-reader-article="article-8">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">阿里发布新一代语音模型Qwen-Audio-4</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">量子位</span>
+          <span>约 1852 字 · 阅读约 4 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>12月30日，阿里巴巴正式发布全新一代语音模型Qwen-Audio-4系列，其语音合成能力宣称登顶全球第一。此举进一步完善了阿里在多模态交互与语音大模型领域的产品矩阵。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</p>
+          <p>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</p>
+          <p>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。基于全新的模型架构和训练优化，Qwen-Audio-4系列模型实现了语音理解、生成及实时任务执行能力的全面升级：Live新模型可实现更丝滑的实时交互，并能在连续对话中执行复杂任务；TTS新模型斩获Artificial Analysis 语音模型榜的语音合成、声音复刻的全球第一；ASR新模型可识别语言扩展至153种，能实时分离多说话人角色。</p>
+          <p>图说：Qwen-Audio-4-TTS登顶 Artificial Analysis 全球语音合成榜第一</p>
+          <p>Qwen-Audio-4-Live 是新一代原生全双工实时语音模型，可实现人与AI更自然的“边听边说、边聊边办”。模型能够结合对话上下文、语气和停顿，自主判断何时倾听、接话或主动介入，在显著降低交互时延的同时，进一步提升复杂问题理解、逻辑推理及多轮交互能力，可为智能座舱、办公Agent等场景带来更接近真人的对话体验。在涵盖自然接话与停顿处理等三大真实场景的 FDB 全双工评测中，Qwen-Audio-4-Live超越 GPT-Live-1.2、SeedDuplex，在六项指标中夺得五项第一。同时，依托前后台协同架构，新模型能够在保持实时交流的同时执行复杂任务，支持用户随时通过语音补充、修改或取消任务，真正实现“言出码随”，让语音编程（Voice Coding）更自然、更可控、更实用。</p>
+          <p>Qwen-Audio-4-TTS 是语音合成和音色复刻新模型，可生成138 种语言、24种方言，并新增 7种中英文口音。在影视级多角色语音演绎评测 DRAMA-Eval 中，Qwen-Audio-4-TTS 在中文评测中的字错误率（CER）为2.16%，英文的词错误率（WER）为3.69%，均为参评模型最低。新模型创新设计了韵律美化和相似度增强两种复刻生成模式，实现了声音特征和说话风格的独立控制，可满足用户对声音自然度、还原度的不同需求。同时，新模型可控制语音生成时长，甚至能实现情绪、重音的精准控制。根据一段原音，新模型不但能生成出相似度很高的声音，还可“创作”从兴奋转到伤心的情绪，停顿、重音的节奏都“浑然天成”，适用于影视配音、短视频制作、有声书、具身智能等领域。</p>
+          <p>Qwen-Audio-4-ASR 是专注于语音识别及实时分角色转写的新模型，可识别语种扩展至153种，在多人会谈场景中，模型还可原生实现分角色的实时精准转译。在16个重点语种的语音识别准确率上，Qwen-Audio-4-ASR的平均错误率（ER）较上代模型大降42.2%，识别更精准。此外，新模型创新引入视觉上下文，让模型在会“听”的同时也会“看”，从而更好地将语音准确翻译成文字：比如在专业会议中，模型可结合共享屏幕中的PPT、文档等视觉界面，辅助识别出凭语音难以判断的专业术语、英文缩写和产品型号等内容。同时，新模型具备出色的润色能力，可直接将语音转译成更有条理的书面语句，“出口即成章”，该能力已在千问办公、钉钉等企业级应用规模上线。</p>
+          <p>值得一提的是，Qwen-Audio-4部分后训练在阿里自研的平头哥真武AI芯片上完成。基于真武 810芯片，Qwen-Audio团队完成了语言模型与声学模型的联合训练任务，单卡每小时可处理465万token和60小时语音，训练过程稳定，初步实现了向国产算力平台的迁移。</p>
+          <p>Qwen-Audio-4-Live、Qwen-Audio-4-TTS、Qwen-Audio-4-ASR等三款模型均通过千问AI平台对外提供API服务，定价低于业界前沿模型，如Qwen-Audio-4-Live每分钟低至0.18元。用户也可以通过CosyVoice直接体验新模型。</p>
+          <p>本文由阿里提供，量子位获授权转载，观点归原作者所有。</p>
+          <p>- 周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系2026-12-29</p>
+          <p>- 国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布2026-12-28</p>
+          <p>- 蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜2026-12-26</p>
+          <p>- 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速2026-12-25</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2026/12/520085.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-7">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Mozilla称欧盟《数字市场法》为火狐带来超800万新用户</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-9">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">小米发布通用机器人基座模型Xiaomi-Robotics-2</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-9" class="reader-article hidden" data-reader-article="article-9">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">小米发布通用机器人基座模型Xiaomi-Robotics-2</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">量子位</span>
+          <span>约 2225 字 · 阅读约 5 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>12月30日，小米发布国内首个主打“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2，推动具身智能向实际应用场景迈进。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</p>
+          <p>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型</p>
+          <p>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。</p>
+          <p>官方信息显示，该模型在开放场景开箱即用、复杂新任务低成本适配、真实场景长时间自主作业三方面实现重要突破。</p>
+          <p>Xiaomi-Robotics-2可在训练中未见过的环境中，仅凭自然语言指令即可完成 200+ 开放任务，覆盖柔性物体操作、铰链机构开合、工具使用、精细操作；在小米汽车超级工厂，两台机器人连续 20 小时折叠3294 个料箱；在家庭环境中，机器人自主完成超过 25 分钟的衣物送洗与收纳。</p>
+          <p>在国际权威评测基准RoboCasa365上，Xiaomi-Robotics-2 以 69.2% 的平均任务成功率位列 Non-agentic 组第一，较上一代 Xiaomi-Robotics-1大幅提升。</p>
+          <p>200+ 开放任务 0 样本泛化、工厂连续作业 20 小时</p>
+          <p>在真实环境中，单一任务成功率容易证明，难的是“没见过的场景、物品、任务”也能直接上手。Xiaomi-Robotics-2 的大规模开放任务实测，将机器人带到训练中从未见过的环境，通过自然语言下达开放操作指令；整个过程使用同一个模型、同一套权重，未针对任何场景或任务额外训练，最终完成了200+个开放任务。</p>
+          <p>面对复杂新任务，XR2 在纸盒关闭、衣服翻面、手机装盒、电饭锅盛米、垃圾清理、工具箱装箱六项任务上分别用全量数据和 20% 数据微调，平均每项任务示范时长分别为不足 10 小时和 2 小时；当数据量降到 20%，其平均成功率仍超同等数据量最优基线 2 倍，用五分之一数据达到 Xiaomi-Robotics-1 与 π0.5 的全量数据表现。对需要经常调整工序、更换操作对象的场景，这意味着更少的真机采集与人员投入，以及更快的任务部署。</p>
+          <p>长时连续作业方面，在小米汽车超级工厂中料箱折叠工序，Xiaomi-Robotics-2 驱动两台机器人连续 20 小时不间断作业，累计折叠 3294 个料箱。在家庭环境中，结合大语言模型的任务规划能力，机器人完成从沙发收取衣物、放入洗衣机、取出、逐件折叠或悬挂，最后收进衣柜的25分钟全流程工作。</p>
+          <p>数据、模型、基础设施三重重构</p>
+          <p>支撑上述能力的是三层底层重构，而非单点优化。</p>
+          <p>数据层面，Xiaomi-Robotics-2 的训练数据来自 20 多种机器人硬件配置，也引入了人类第一视角（Ego）和 UMI 等无本体数据。团队统一了不同机器人本体的动作表达，清洗掉低质量片段，再由智能体（Agent）分段标注，尽量保证每一类任务、场景和物体都有足够丰富的样本。</p>
+          <p>模型层面，模型一边学习“该做什么”，一边学习“怎么连续地动”：视觉语言模型负责理解指令和画面，动作解码头负责生成连续动作。模型还会记住最近一段时间的观察和动作，像人一样，上一次抓空了，下一次就会多伸一点。为了让这些判断不影响实时动作，系统会在机器人执行当前动作时提前准备下一轮计算，保证动作连贯、响应及时。</p>
+          <p>模型架构示意图｜Xiaomi-Robotics-2 结合任务指令、多帧视觉观测和历史动作，持续生成连贯的动作序列</p>
+          <p>工程层面，团队重构了训练基础设施，还用产线数字孪生环境构建了“仿真数据飞轮”，批量生成各种少见工况的样本，让模型在真实产线里遇到突发情况也能稳住。</p>
+          <p>通用大模型，仍替代不了具身模型</p>
+          <p>近期，GPT-6.3 Astra、GPT-Ada 等通用大模型相继发布，展示了对机器人的直接控制与零样本操作潜力，“具身模型已被通用大模型覆盖”等声音随之出现。Xiaomi-Robotics-2 的实测结果，为这场路线之争提供了另一个观察样本。</p>
+          <p>最直观的差距是速度。GPT-Ada 的 3D 花瓶公开演示由 4 段实验素材组成、合计约 73 分钟；同样从 3D 打印机取物料，Xiaomi-Robotics-2 用时 49 秒。速度背后是作业范式的差异：仿真世界只看任务完成的平均成功率，真实场景还要求人机交互顺畅、满足工厂作业节拍。若将通用模型用于 20 小时连续产线作业，其单次推理耗时将直接影响生产节拍。</p>
+          <p>这也说明，通用大模型与具身模型解决的问题并不相同。通用大模型擅长语义理解与任务规划，但真实作业环境要求模型具备“开箱即用、长时稳定、足够快”的能力，而这需要模型在物理世界中完成感知、判断与连续动作的完整闭环，这也正是具身模型的核心能力所在。</p>
+          <p>从 20 小时连续作业到 25 分钟家务，Xiaomi-Robotics-2 的实测结果表明，具身模型不是过时了，而是刚开始真正进入工厂和家庭。通用大模型能否取代具身模型，答案不在演示视频里，而在这些必须按节拍把活干完的真实场景里。</p>
+          <p>本文由小米提供，量子位获授权转载，观点归原作者所有。</p>
+          <p>- 元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂2026-12-30</p>
+          <p>- 高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%2026-12-30</p>
+          <p>- B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐2026-12-30</p>
+          <p>- 阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一2026-12-30</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2026/12/520099.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-8">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">阿里发布新一代语音模型Qwen-Audio-4</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-10">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">俄乌开启第二轮48小时新年停火并完成大规模换俘</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-10" class="reader-article hidden" data-reader-article="article-10">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">俄乌开启第二轮48小时新年停火并完成大规模换俘</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1253 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>俄乌之间第二轮为期48小时的新年临时停火已生效，拟持续至2027年1月1日晚，此前双方完成了第三阶段大规模被俘人员交换（俄国防部称各自移交350人）。然而停火生效前双方仍互发致命打击，俄库尔斯克州州长称乌军无人机袭击造成18死40伤，俄军导弹袭击则导致乌克兰能源系统受损及克里维里赫矿井停电受困。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>俄罗斯与乌克兰之间的临时停火已经生效，预计将持续至1月1日晚间。</p>
+          <p>此次停火于周三23:00（格林威治标准时间21:00）生效。在此之前，双方刚发生一系列致命打击，俄军还袭击了乌克兰的能源基础设施。</p>
+          <p>俄罗斯边境地区库尔斯克州（Kursk）州长表示，乌克兰无人机对当地利戈夫镇（Lgov）发动的袭击造成18人死亡，其中包括一名四岁儿童，另有40人受伤。</p>
+          <p>与此同时，俄军连夜对基辅发动大规模袭击，造成1人死亡、数人受伤，并导致数千户家庭断水断电。</p>
+          <p>同一时间，一场为期两天、预计共交换1400名战俘的换俘行动第一阶段在白俄罗斯展开。共计700名男性完成交换，其余人员预计将于周四继续进行交换。乌克兰当局表示，双方还已达成协议，将于1月初再进行一次500名战俘的交换。</p>
+          <p>这项临时停火是圣诞与新年假期期间计划实施的三轮停火中的第二轮。首轮为期48小时的停火于上周12月24日至25日举行，期间基本得到遵守，未发生重大违规事件。</p>
+          <p>不过，一些乌克兰民众开始质疑这类停火究竟能带来多少实际好处——毕竟在48小时的相对平静前后，往往夹杂着更加猛烈的袭击。</p>
+          <p>18岁的米罗斯拉娃·捷里奇纳（Myroslava Terychna）说：“圣诞节期间我们享受了和平”，但停火一结束，“他们又开始轰炸了”。她补充道：“我不知道该如何抱持最好的希望。我在努力这样做，但在这种处境下真的很难。”</p>
+          <p>19岁的费迪尔·多夫霍波尔（Fedir Dovhopol）告诉BBC，在上一轮圣诞停火期间，他和女友“只有一小时的电力供应”，甚至没法做一顿饭来庆祝节日。“对大多数人来说，这个假期都被毁了，俄罗斯人想尽办法去破坏它。”他补充道。</p>
+          <p>在基辅，过去一昼夜防空警报几乎响个不停。数百万民众在家中忍受着电力短缺，许多企业和公共交通系统都在艰难维持运转。短暂的停火无法让生活恢复正常。未来两天乌克兰各地或许会有零星的小规模庆祝活动，但人们心里清楚，这不会持续太久。</p>
+          <p>在临时停火生效前的几小时内，俄罗斯总统弗拉基米尔·普京（Vladimir Putin）与美国总统唐纳德·特朗普（Donald Trump）通了电话——这是两人今年的第八次通话。双方讨论了于1月在阿布扎比（Abu Dhabi）举行新一轮谈判，以结束乌克兰战争。</p>
+          <p>克里姆林宫助理尤里·乌沙科夫（Yury Ushakov）表示，普京称赞了特朗普为解决乌克兰冲突所付出的“个人努力”，以及美方在安排节日期间停火方面的参与。他补充说，两位总统还“互致新年和圣诞祝福，祝愿彼此和两国人民繁荣昌盛、一切顺利”。</p>
+          <p>周三晚些时候，乌克兰总统弗拉基米尔·泽连斯基（Volodymyr Zelensky）驳斥了特朗普在通话后发帖中的说法，即普京“希望结束战争”。泽连斯基在社交媒体上写道：“他真正想做的，只是给乌克兰和乌克兰人民带来痛苦。”</p>
+          <p>他还补充道：“所有掩盖俄罗斯意图的言论实际上都无助于实现和平。它们唯一能帮到的只有俄罗斯，帮其转移世界对这场战争的注意力。”随着美俄两国总统正在探讨进一步的和谈，乌克兰方面也无法让自己显得过于固执。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Second 48-hour ceasefire between Ukraine and Russia takes effect</p>
+            <p>- Published</p>
+            <p>A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January.</p>
+            <p>The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes from both sides as well as Russian attacks on Ukrainian energy infrastructure.</p>
+            <p>Eighteen people were killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on the town of Lgov in Russia&#39;s border region of Kursk, the regional governor said.</p>
+            <p>A large-scale attack by Moscow overnight killed one person in Kyiv and injured several more, as well as knocking out power and water supply for thousands.</p>
+            <p>Meanwhile, the first phase of a prisoner swap which will see 1,400 prisoners exchanged over two days took place in Belarus.</p>
+            <p>A total of 700 men were swapped, with more due to follow suit on Thursday. Another exchange of 500 prisoners has already been agreed for early January, Ukrainian authorities said.</p>
+            <p>The temporary truce is the second of three planned ceasefires over Christmas and New Year&#39;s.</p>
+            <p>A first 48-hour ceasefire took place last week on 24 and 25 December, and largely held without any major violations.</p>
+            <p>However, some Ukrainians are beginning to question the benefit these ceasefires can deliver - 48 hours of relative calm bookended by days of more intense attacks.</p>
+            <p>&#34;We were in peace for Christmas&#34;, Myroslava Terychna, 18, said, but as soon as the ceasefire finished, &#34;they started the bombing again&#34;.</p>
+            <p>&#34;I don&#39;t know how to hope for the best. I&#39;m trying but it&#39;s pretty hard in this situation,&#34; she added.</p>
+            <p>Fedir Dovhopol, 19, told the BBC that during the last truce over Christmas, he and his girlfriend &#34;only had one hour of electricity&#34; and were not able to cook a meal in order to celebrate.</p>
+            <p>&#34;The holiday was ruined for most people and the Russians tried to ruin it as much as they could,&#34; he added.</p>
+            <p>In Kyiv, the air raid alerts have felt relentless over the past day and night. Millions are enduring electricity shortages at home. Many businesses are struggling to operate, as is public transport. A short ceasefire does not bring back life as normal.</p>
+            <p>There may be small acts of celebration across Ukraine in the next two days, but they know it will not last.</p>
+            <p>In the hours preceding the temporary truce, Russian President Vladimir Putin and US President Donald Trump held a phone call - the eighth this year - and discussed holding a new round of negotiations in Abu Dhabi in January on ending the war in Ukraine.</p>
+            <p>Putin praised Trump&#39;s &#34;personal efforts&#34; to resolve the conflict in Ukraine and US involvement in arranging ceasefires over the festive period, Kremlin aide Yury Ushakov said.</p>
+            <p>He added the two presidents had also &#34;exchanged New Year and Christmas greetings, wishing each other and the peoples of both countries prosperity and all the best&#34;.</p>
+            <p>Later on Wednesday, Zelensky rejected the suggestion made by Trump in his post about the call that Putin &#34;would like to end the war&#34; in Ukraine.</p>
+            <p>&#34;All he actually wants is to inflict pain on Ukraine and Ukrainians,&#34; Zelensky wrote on social media.</p>
+            <p>He added: &#34;All the statements that disguise Russia&#39;s intentions DO NOT actually help bring peace. They only help none other than Russia to divert the world&#39;s attention away from the war.&#34;</p>
+            <p>As the US president and his Russian counterpart are discussing further peace talks, the Ukrainians cannot afford to look obstinate.</p>
+            <p>But many in Kyiv suspect the Kremlin is making moves purely in its own interests, agreeing ceasefires to bring relief to the Russian people, to win credit with the White House and to allow the resupply of its troops.</p>
+            <p>They believe Russia&#39;s real intentions are shown in its relentless missile and drone strikes targeting homes, transport networks and energy infrastructure - the things that make life unsustainable with or without bombing.</p>
+            <p>&#34;President Trump says a lot of things,&#34; Yaroslava Danylenko, 18, told the BBC. &#34;We have words and we have actions.&#34;</p>
+            <p>&#34;This ceasefire could be a little step, it is a little step and we have much work to do ahead of us. It could mean we&#39;re moving towards an end, and towards a bigger and brighter future without Russia.&#34;</p>
+            <p>The third and final two-day truce is set for next week to mark Orthodox Christmas, on 6 and 7 January.</p>
+            <p>Various rounds of peace talks were held in 2026. They yielded three ceasefires and large prisoner exchange, but few more signs of tangible progress. Key differences remain between Moscow&#39;s maximalist and intractable demands and what Kyiv is willing to give up after nearly five years of war.</p>
+            <p>According to the Kyiv International Institute of Sociology, 80% of Ukrainians do not believe that the current negotiations will lead to a lasting peace in Ukraine – an increase of 9% since March 2026.</p>
+            <p>As the fifth anniversary of Russia&#39;s full-scale invasion of Ukraine approaches in February, peace remains a distant prospect.</p>
+            <p>Related topics</p>
+            <p>- Published7 hours ago</p>
+            <p>- Published21 December</p>
+            <p>- Published22 December</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-9">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">小米发布通用机器人基座模型Xiaomi-Robotics-2</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-11">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">普京与特朗普通话，讨论明年1月阿布扎比俄乌谈判及古巴局势</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-11" class="reader-article hidden" data-reader-article="article-11">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">普京与特朗普通话，讨论明年1月阿布扎比俄乌谈判及古巴局势</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 928 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>俄罗斯总统助理乌沙科夫12月30日表示，俄总统普京当天与美国总统特朗普通话，双方重点讨论了乌克兰问题与古巴局势，并谈及计划于2027年1月在阿联酋首都阿布扎比举行新一轮乌克兰问题谈判。特朗普随后称强烈感到普京希望结束战争。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>俄美元首通话讨论乌克兰问题谈判及古巴局势</p>
+          <p>中新社莫斯科12月30日电 俄罗斯总统助理乌沙科夫30日对媒体表示，俄总统普京当天与美国总统特朗普通电话，双方谈及明年1月在阿联酋首都阿布扎比举行新一轮乌克兰问题谈判的计划。</p>
+          <p>乌沙科夫介绍说，两国元首对一年来两人之间以及通过各自助理和相关部门负责人各层级开展的频繁而富有成效的接触表示满意。双方对在深圳举行的俄美双边会晤以及中俄美元首会晤给予积极评价，认为这些会谈对于维护国际关系的可预测性和稳定性具有特殊意义。</p>
+          <p>乌沙科夫说，普京在通话中表示，在美方参与下，俄乌双方达成了从2026年12月24日至2027年1月8日期间三个节日时段实施停火的协议。尽管乌方存在违反停火协议的行为，但总体上首次停火执行情况顺利。双方还讨论了俄乌大规模交换被俘人员的落实情况。双方换俘第二阶段于30日、31日两天实施，双方各交换700人。加上12月15日至16日俄乌各自交换1002名被俘人员，总计将有3404名被俘人员得以交换。</p>
+          <p>乌沙科夫表示，特朗普在通话中再次强调，希望尽快结束乌克兰冲突，并达成俄罗斯与乌克兰安全保障协议。美方就此与欧洲方面及乌克兰方面保持密集接触。美方代表威特科夫和库什纳将朝着这一方向努力，同时也将着眼于明年1月在阿布扎比举行新一轮谈判。</p>
+          <p>乌沙科夫表示，普京介绍了俄乌“接触线”沿线的局势，表示俄武装力量掌握着战略主动权。普京阐明，俄罗斯的目标并非寻求权宜之计或短期停火，而是持久、着眼于长远的全面和平解决乌克兰问题。</p>
+          <p>乌沙科夫表示，普京还就美方对古巴实施空袭表达了立场，并向特朗普通报了古巴国家主席迪亚斯-卡内尔就防止古美对抗升级提出的可能性解决途径的看法。(完)</p>
+          <p>国际新闻精选：</p>
+          <p>- 2026年12月31日 08:44:36</p>
+          <p>- 2026年12月30日 17:11:45</p>
+          <p>- 2026年12月30日 14:27:39</p>
+          <p>- 2026年12月30日 12:32:24</p>
+          <p>- 2026年12月30日 11:59:23</p>
+          <p>- 2026年12月30日 11:48:25</p>
+          <p>- 2026年12月28日 18:51:38</p>
+          <p>- 2026年12月28日 18:06:43</p>
+          <p>- 2026年12月28日 07:24:56</p>
+          <p>- 2026年12月26日 13:15:43</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.chinanews.com.cn/gj/2026/12-31/10757636.shtml">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-10">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">俄乌开启第二轮48小时新年停火并完成大规模换俘</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-12">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美空袭古巴引发安理会多国谴责，油气航道安全承压</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-12" class="reader-article hidden" data-reader-article="article-12">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美空袭古巴引发安理会多国谴责，油气航道安全承压</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">The Verge</span>
+          <span>约 1190 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>美国以打击所谓“攻击型无人机”设施为由空袭哈瓦那港口仓库后，古巴总统迪亚斯-卡内尔强硬表态绝不屈服，古方官员并否认美方关于“美古正频繁沟通”的说法；联合国安理会多国谴责美方动武，民调亦显示六成美国民众反对升级对古军事行动。此外，由于美国大部分液化天然气（LNG）出口经墨西哥湾并途经古巴附近海域，冲突已引发能源与航运成本上升担忧。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>在美国军方对古巴首都哈瓦那一家造船厂发动袭击两天后，古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，古巴“不会向帝国低头”。他称，美军的打击反而增强了古巴人民的团结，并激起了民众的“反帝情绪”。</p>
+          <p>这段态度强硬的采访在古巴国营反叛者电台（Radio Rebelde）播出。就在几小时前，美国总统唐纳德·特朗普（Donald Trump）刚表示，美国正与古巴方面人士进行“极其良好的会谈”。</p>
+          <p>美国的这次袭击引发了强烈的国际批评，不仅来自古巴的传统盟友俄罗斯和中国，联合国秘书长安东尼奥·古特雷斯（Antonio Guterres）也发表声明，称此次打击“违反了国际法”。</p>
+          <p>美国官员为袭击辩护，指责古巴在遇袭地点“秘密制造、研发和测试”武器。在紧急召开的联合国安理会会议上，美国常驻联合国代表迈克·华尔兹（Mike Waltz）为美方行动辩解称：“完全没有任何理由允许一批单向自杀式攻击无人机……就在我们海岸附近被研发出来。”</p>
+          <p>周三，德国也加入了对美国袭击理由及合法性提出质疑的行列。一名德国政府发言人在柏林的新闻发布会上表示：“根据目前掌握的信息，德国政府无法得出美国此次军事打击符合国际法的结论。”此外，教皇利奥（Pope Leo）在每周例行的公开接见活动中，呼吁古巴和美国展开“真诚且具建设性的对话”。</p>
+          <p>迪亚斯-卡内尔在电台采访中重点提到了周二空袭所引发的国际谴责，并感谢了在袭击后致电慰问的多国领导人，其中包括墨西哥总统克劳迪娅·辛鲍姆（Claudia Sheinbaum）和俄罗斯总统弗拉基米尔·普京（Vladimir Putin）。对于支持特朗普政府行动的哥伦比亚和阿根廷政府，他则斥之为站在“野蛮与罪行”一边的“走狗国家”。</p>
+          <p>这位古巴总统还表示，美国官员为证明打击正当性而展示的无人机照片已“遭到世界各地专家的嘲笑”，并再次强调这些设施不对美国构成任何威胁。他进而声称，部分遇袭地点被用于制造厨房电器以及“锅碗瓢盆”，指责特朗普政府散布“谎言与诽谤”。</p>
+          <p>迪亚斯-卡内尔反问美国为何会对“这个小岛国”如此感兴趣，随后自问自答地指责“某批商业精英想要掠夺古巴的资源”。虽然他没有具体说明所指为何种资源，但古巴生产并出口镍、钴、锌和沸石——其中钴是手机锂离子电池的重要原料，沸石则主要用于水净化。</p>
+          <p>特朗普政府尚未对迪亚斯-卡内尔的言论作出回应，但周二晚间，特朗普坚持认为这个由共产党执政的岛国对美国构成威胁。在未提供证据的情况下，他暗示伊朗可能提供了部分成为美军打击目标的武器。这位美国总统还指责古巴政府“让其人民承受了数十年的苦难与折磨”，并将该国变成“一座监狱营”。</p>
+          <p>美国国务卿马可·鲁比奥（Marco Rubio）则表示，袭击古巴并非为了“统治或支配”。他在周二称：“我们甚至无意进行干涉。”并补充说，古巴人民理应拥有“决定由谁来领导自己以及国家发展方向的能力”。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 26 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Cuba &#39;will not kneel before the empire&#39;, President Díaz-Canel says</p>
+            <p>- Published</p>
+            <p>Cuban President Miguel Díaz-Canel has said his country &#34;will not kneel before the empire&#34; two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana.</p>
+            <p>Díaz-Canel said the strikes had created more unity and stoked &#34;anti-imperialist feelings&#34; among Cuba&#39;s people.</p>
+            <p>The defiant interview was broadcast on state-run Radio Rebelde just hours after President Donald Trump said that the US was holding &#34;extremely good talks&#34; with Cuban figures.</p>
+            <p>The US attack has drawn fierce international criticism not just from Cuba&#39;s traditional allies Russia and China but also from UN Secretary-General Antonio Guterres, who said the strikes were in &#34;violation of international law&#34;.</p>
+            <p>US officials justified the attack by accusing Cuba of &#34;covertly building, developing and testing&#34; weapons at the targeted site.</p>
+            <p>At a hastily convened UN Security Council meeting, US ambassador Mike Waltz defended the US&#39;s actions, saying that &#34;there is zero reason to have an arsenal of one-way suicide attack drones...to be developed right off our shores&#34;.</p>
+            <p>On Wednesday, Germany joined the ranks of those who have questioned the justification presented by the US for the attack and its legality.</p>
+            <p>&#34;Based on the information presented so far, the German government does not conclude that the United States&#39; military strike was carried out in accordance with international law,&#34; a spokesperson said at a news conference in Berlin.</p>
+            <p>During his weekly general audience, Pope Leo called on both Cuba and the US to engage in &#34;sincere and constructive dialogue&#34;.</p>
+            <p>In his radio interview, the Cuban president highlighted the international criticism that Tuesday&#39;s strikes triggered and thanked leaders who had called him in the wake of the attack, including Mexico&#39;s Claudia Sheinbaum and Russia&#39;s Vladimir Putin.</p>
+            <p>He dismissed Colombia and Argentina, whose governments backed the Trump administration&#39;s actions, as &#34;lackey states&#34; siding with &#34;barbarism and crime&#34;.</p>
+            <p>The Cuban president also said that the pictures of drones shown by US officials to justify the strikes had been &#34;ridiculed by experts from the whole world&#34; and stressed again that they did not present any threat to the US.</p>
+            <p>He went on to allege that the part of the sites hit was being used to make kitchen appliances and &#34;pots and pans&#34;, accusing the Trump administration of spreading &#34;lies and slander&#34;.</p>
+            <p>Díaz-Canel also asked why the US would take such an interest &#34;in this small island&#34;, and then proceeded to answer his own question by accusing &#34;a business elite of wanting to seize Cuba&#39;s resources&#34;.</p>
+            <p>While Díaz-Canel did not specify what resources he was referring to, the island produces and exports nickel, cobalt, zinc and zeolites.</p>
+            <p>Cobalt is an important component of lithium-ion batteries found in phones and zeolites are mostly used for water purification.</p>
+            <p>The Trump administration has not yet reacted to Díaz-Canel&#39;s remarks, but on Tuesday evening, Trump insisted the Communist-run island represented a threat to the US.</p>
+            <p>Without providing evidence, he suggested that Iran could have supplied some of the weaponry that was targeted in the US strikes.</p>
+            <p>The US president also accused the Cuban government of &#34;subjecting its people to decades of misery and suffering&#34; and turning the country &#34;into a prison camp&#34;.</p>
+            <p>Secretary of State Marco Rubio has said the attack on Cuba was not about &#34;dominion or domination&#34;.</p>
+            <p>&#34;We&#39;re not even looking to interfere,&#34; he said on Tuesday, adding that the people of Cuba deserve &#34;the ability to determine who leads them and the direction their country can go&#34;.</p>
+            <p>Related topics</p>
+            <p>- Published13 hours ago</p>
+            <p>- Published1 day ago</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-11">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">普京与特朗普通话，讨论明年1月阿布扎比俄乌谈判及古巴局势</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-14">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">古特雷斯告别纽约总部，联合国迈入看守掌舵期</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-14" class="reader-article hidden" data-reader-article="article-14">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">古特雷斯告别纽约总部，联合国迈入看守掌舵期</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 442 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>联合国秘书长古特雷斯正式告别纽约联合国总部。美联社指出，在大国严重分裂的背景下，联合国将在看守负责人掌舵的情况下进入充满未知与挑战的2027年，多边协调机制面临严峻考验。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>新华社联合国12月30日电（记者尚绪谦）即将于12月31日卸任的联合国秘书长古特雷斯30日在纽约联合国总部发表简短讲话，随后离开。</p>
+          <p>古特雷斯当天向殉职的联合国人员敬献花圈后发表简短讲话，感谢联合国工作人员和外交官的奉献。他说，联合国工作人员在极其困难的时期表现出巨大的奉献精神、高度的专业素养和卓越的工作能力，各国外交官在国际法面临严峻挑战的情况下捍卫多边主义。</p>
+          <p>古特雷斯称，他离开联合国后，将继续致力于维护联合国价值观。</p>
+          <p>现场大量联合国工作人员、外交官和记者不时鼓掌欢呼，与古特雷斯告别。</p>
+          <p>古特雷斯在讲话后离开纽约联合国总部，启程返回葡萄牙。古特雷斯说，31日他将在葡萄牙首都里斯本完成最后一天的履职。</p>
+          <p>古特雷斯来自葡萄牙，2017年1月就任联合国秘书长，2021年获得连任，任期至2026年12月31日。由于下一任秘书长仍未产生，联大已通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为代理秘书长，任期从2027年1月1日至2月28日。</p>
+          <p>【纠错】 【责任编辑:张樵苏】</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://apnews.com/article/un-secretarygeneral-caretaker-us-russia-powers-council-beb1a6df4eab2ab4e82f7cd784f725e7">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-12">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美空袭古巴引发安理会多国谴责，油气航道安全承压</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-15">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">金正恩誓言部署更多远程导弹，强调2027年重视发展对华关系</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-15" class="reader-article hidden" data-reader-article="article-15">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">金正恩誓言部署更多远程导弹，强调2027年重视发展对华关系</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 278 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>在美国对古巴发动军事打击后，朝鲜最高领导人金正恩誓言部署更多远程导弹，并称扩大核与军事力量是自卫之举。据朝中社报道，他在12月29日发表施政演说时还表示，2027年要更加重视发展同中国的关系，使其成为更加健康、不断发展的国家间关系。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>据《纽约时报》（The New York Times）报道，在美国对古巴发动打击后，朝鲜最高领导人金正恩誓言朝鲜将部署更多远程导弹。</p>
+          <p>《华尔街日报》（WSJ）报道称，金正恩就袭击古巴一事斥责了美国，但在相关表态中赞扬了美国总统特朗普。</p>
+          <p>美国全国广播公司新闻（NBC News）指出，金正恩就古巴问题谴责了美国，并表示扩充核武器是为了保护朝鲜。</p>
+          <p>《华盛顿邮报》（The Washington Post）报道，金正恩表示，美国在古巴采取的行动证明了朝鲜进行军事扩张的正当性。</p>
+          <p>MS NOW报道称，朝鲜领导人金正恩与教皇一道，加入了国际社会对美国打击古巴行为的谴责行列。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 5 段）</summary>
+          <div class="orig-drawer-body">
+            <p>After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles The New York Times</p>
+            <p>Kim Rebukes U.S. for Strike on Cuba but Praises Trump WSJ</p>
+            <p>North Korean leader condemns U.S. over Cuba and says nuclear weapons expansion protects his country NBC News</p>
+            <p>Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion The Washington Post</p>
+            <p>North Korea’s Kim Jong Un and the pope join international condemnation of U.S. strike on Cuba MS NOW</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-14">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">古特雷斯告别纽约总部，联合国迈入看守掌舵期</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-16">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">法媒称法国研究在乌领空拦截俄导弹，克宫警告局势升级</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-16" class="reader-article hidden" data-reader-article="article-16">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">法媒称法国研究在乌领空拦截俄导弹，克宫警告局势升级</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 569 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据法国媒体报道，法国正考虑在乌克兰领空拦截俄罗斯导弹，但法国国防部长同时表示目前没有向乌克兰派遣法军的计划且短期内不会改变。克里姆林宫回应称，法国在乌克兰上空击落俄导弹的提议属于“升级”之举，欧洲在俄乌冲突中的介入边界再引争议。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>法媒：法国正考虑在乌克兰领空拦截俄罗斯导弹</p>
+          <p>2026年12月31日08:40 | 来源：新华网222</p>
+          <p>订阅已订阅已收藏收藏小字号</p>
+          <p>点击播报本文，约</p>
+          <p>新华社巴黎12月30日电（记者乔本孝）法国《费加罗报》30日报道说，法国正在研究在乌克兰领空拦截俄罗斯导弹的可行方案，既要反制俄罗斯威胁，又要避免冲突升级。</p>
+          <p>报道援引法国空天军参谋长热罗姆·贝朗热的话说，北约成员国应就如何在北约东翼及跨越乌克兰边境构建防空体系达成一致。“当一枚超音速导弹距离波兰边境只有几海里，指向该国且存在明确威胁时，我认为我们有理由实施拦截。”</p>
+          <p>贝朗热说，相关方案正在研究中，其目的是提高北约东翼防空体系应对俄罗斯威胁的效率，同时避免冲突升级，这当中包含诸多“极其敏感”的问题。</p>
+          <p>本月初，波兰向北约盟友提出一项建议：在乌克兰领空飞行的俄罗斯导弹和无人机如果被认为会进入北约领空，那么波兰可将其击落。针对波兰这一建议，俄总统新闻秘书佩斯科夫表示，如果波兰在乌克兰领空击落俄罗斯导弹，将迫使俄方采取回应措施。</p>
+          <p>波兰国防部长瓦迪斯瓦夫·科西尼亚克－卡梅什11月20日表示，俄罗斯对乌克兰发动大规模夜间空袭期间，来自俄罗斯的飞行物侵犯波兰领空。波兰境内三处地点发现坠落物，其中两处坠落物可能为导弹，另一处坠落物可能为喷气式无人机。</p>
+          <p>(责编：刘洁妍、崔越)</p>
+          <p>分享让更多人看到</p>
+          <p>- 评论</p>
+          <p>- 关注</p>
+          <p>推荐阅读</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://world.people.com.cn/n1/2026/1231/c1002-40861050.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-15">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">金正恩誓言部署更多远程导弹，强调2027年重视发展对华关系</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-17">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美国遭遇35年来最严重麻疹疫情，确诊逼近1万例</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-17" class="reader-article hidden" data-reader-article="article-17">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">美国遭遇35年来最严重麻疹疫情，确诊逼近1万例</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1444 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>受疫苗接种率下降影响，美国今年正面临35年来最严重的麻疹疫情，全国确诊病例已逼近1万例，死亡人数升至23人，部分专家估算实际感染人数或超1万。公共卫生部门警示麻疹暴露后感染率超90%，持续蔓延的疫情正考验美国基层防疫与疫苗信任体系。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>美国35年来最严重麻疹疫情 疫苗接种率下降惹祸。美国近期的麻疹疫情严重，确诊9210例，是去年的四倍多。更令人遗憾的是，美国失去了维持26年的“麻疹消除地位”。泛美卫生组织确认了这一情况。</p>
+          <p>讽刺的是，麻疹疫苗早已成熟，两针接种有效率高达97%。然而，美国却让这种疾病从内部蔓延开来。数据显示，12月3日时确诊病例不到7000例，两周后激增至9210例，最近一周新增1300多例。47个州和地区均受到影响。2024年全年只有285例，2025年2289例，而2026年仅两周就达到了一年的数量。住院人数达到930人，死亡22例，远超去年的3例。</p>
+          <p>值得注意的是，成年人成为主要感染者，占总病例数的四成多。住院患者中，成年人也超过一半。这意味着即使立即为所有儿童补种疫苗，几十年来积累的易感成人人群仍然是一个大问题。</p>
+          <p>医学上的“消除”并不意味着零病例，而是指能够迅速掐断传播链。如果同一病毒株在当地传播超过12个月，地方性传播就会重建。以前美国也有输入病例，但很快被控制住，而现在则持续了一年多。</p>
+          <p>问题出在接种率下降上。幼儿园麻腮风疫苗接种率从95.2%降至92.4%，看似不多，但实际影响巨大。未完成接种的儿童增加了近六成，全美有28万幼儿园孩子缺乏全程接种记录。某些学校和社区的接种率远低于平均水平，导致病毒一旦进入，迅速扩散。今年4月的一个群体暴发，到12月初已波及24个州，97%的确诊者未接种或接种情况不明。</p>
+          <p>- 美国2019年新生儿为35年来最少 美国疾病控制和预防中心发布报告显示，2019年全美有370万人出生，为35年来最少。 美联社19日援引报告内容报道，美国疾控中心评估超过99%去年发放的出生证得出上述结论。调查显示，相较2018年，去年全美出生人口减少大约1% 2020-05-21 09:26:01美国</p>
+          <p>- 最后一批80后考公人 35岁门槛前的最后冲刺 追求编制梦想的旅程在35岁的门槛前画上了句号。尽管政策多年间有所修订，允许特定情况下调整报考公务员的年龄限制，但大多数情况下，35岁依然是一个难以逾越的界限 2024-07-10 14:47:11最后一批80后考公人</p>
+          <p>- 35岁罗斯正式退役 NBA最年轻MVP谢幕 德里克·罗斯，这位35岁的前NBA球星，于9月26日在其个人社交媒体平台上宣布了退役的决定，为他长达15年的职业生涯画上了句号 2024-09-27 08:11:0035岁罗斯正式退役</p>
+          <p>- 央企利润上缴比例大幅上调 最高至35% 为了保障和改善民生，缓解财政收支矛盾，中国提高了中央企业国有资本收益收取比例。近日，财政部披露了2026年中央财政预算，其中《关于2026年中央国有资本经营预算的说明》首次公布了中央国有全资企业（非金融）税后利润的收取比例 2026-03-28 23:07:00央企利润上缴比例大幅上调</p>
+          <p>- iPhone18Pro新配色目标一眼最新款 灵动岛缩小35% 2月24日，iPhone 18 Pro小批量试产以及灵动岛缩小35%的消息成为微博热搜话题 2026-02-24 10:57:44iPhone18Pro新配色目标一眼最新款</p>
+          <p>- 日本40年最强暴雪致35死 多地受灾严重 据日本总务省消防厅2月4日发布的数据，自1月20日以来的强降雪已在日本全国造成35人死亡、358人受伤。新潟县、秋田县、山形县、北海道、青森县等地均有人员伤亡，其中新潟县受灾最为严重，有12人死亡 2026-02-05 08:13:40日本40年最强暴雪致35死</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://news.china.com/socialgd/10000169/20261231/50104853.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-16">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">法媒称法国研究在乌领空拦截俄导弹，克宫警告局势升级</span>
+          </button>
+          <div></div>
+        </nav>
+      </article>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var THEME_KEY = "daily-news-theme";
+      var FONT_KEY = "daily-news-font";
+      var root = document.documentElement;
+      var toggleBtn = document.getElementById("theme-toggle");
+      var readerToggleBtn = document.getElementById("reader-theme-toggle");
+      var listView = document.getElementById("list-view");
+      var readerView = document.getElementById("reader-view");
+      var progressEl = document.getElementById("reader-progress");
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+      var savedListScrollY = 0;
+      var activeArticleId = null;
+
+      function getStored(key) {
+        try {
+          return localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function setStored(key, val) {
+        try {
+          localStorage.setItem(key, val);
+        } catch (e) {
+          /* ignore private WebView storage errors */
+        }
+      }
+
+      function applyTheme(theme) {
+        if (theme === "dark" || theme === "light") {
+          root.setAttribute("data-theme", theme);
+        } else {
+          root.removeAttribute("data-theme");
+        }
+      }
+
+      function toggleTheme() {
+        var current = root.getAttribute("data-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+        applyTheme(nextTheme);
+        setStored(THEME_KEY, nextTheme);
+      }
+
+      var savedTheme = getStored(THEME_KEY);
+      if (savedTheme === "dark" || savedTheme === "light") {
+        applyTheme(savedTheme);
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener("click", toggleTheme);
+      if (readerToggleBtn) readerToggleBtn.addEventListener("click", toggleTheme);
+
+      /* Font size control inside reader */
+      var fontBtns = document.querySelectorAll(".font-btn");
+      function applyFontSize(size) {
+        var valid = (size === "sm" || size === "md" || size === "lg") ? size : "md";
+        root.setAttribute("data-font", valid);
+        fontBtns.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-font-size") === valid);
+        });
+      }
+
+      var savedFont = getStored(FONT_KEY);
+      if (savedFont) applyFontSize(savedFont);
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var size = btn.getAttribute("data-font-size") || "md";
+          applyFontSize(size);
+          setStored(FONT_KEY, size);
+        });
+      });
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2000);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        showToast(ok ? "已复制原文链接" : "复制失败，请手动复制");
+      }
+
+      /* Section Tabs */
+      var tabButtons = document.querySelectorAll(".tab-btn");
+      var sections = document.querySelectorAll(".news-section");
+      var cards = document.querySelectorAll(".news-card");
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tab = btn.getAttribute("data-tab") || "all";
+          tabButtons.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle("active", active);
+            other.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          sections.forEach(function (sec) {
+            var secCat = sec.getAttribute("data-section");
+            var visible = tab === "all" || secCat === tab;
+            sec.classList.toggle("hidden", !visible);
+            sec.hidden = !visible;
+          });
+          cards.forEach(function (card) {
+            var cardCat = card.getAttribute("data-category");
+            var visible = tab === "all" || cardCat === tab;
+            card.classList.toggle("hidden", !visible);
+            card.hidden = !visible;
+          });
+        });
+      });
+
+      /* Copy buttons */
+      document.querySelectorAll(".btn-copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-url") || "";
+          if (!url || url === "#") {
+            showToast("暂无可复制链接");
+            return;
+          }
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(url).then(function () {
+              showToast("已复制原文链接");
+            }).catch(function () {
+              fallbackCopy(url);
+            });
+          } else {
+            fallbackCopy(url);
+          }
+        });
+      });
+
+      /* Level-2 In-Page Reader Routing (#article-N) */
+      var readerArticles = document.querySelectorAll(".reader-article");
+
+      function updateProgress() {
+        if (!activeArticleId || !progressEl) return;
+        var docEl = document.documentElement;
+        var scrollTop = window.pageYOffset || docEl.scrollTop || 0;
+        var maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        progressEl.style.width = pct.toFixed(1) + "%";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+
+      function showReaderArticle(articleId, pushHash) {
+        var target = document.getElementById(articleId);
+        if (!target || !listView || !readerView) return false;
+
+        if (!activeArticleId) {
+          savedListScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+        }
+        readerArticles.forEach(function (art) {
+          var match = art.id === articleId;
+          art.classList.toggle("hidden", !match);
+          art.hidden = !match;
+        });
+        listView.classList.add("hidden");
+        readerView.classList.remove("hidden");
+        activeArticleId = articleId;
+
+        if (pushHash) {
+          try {
+            history.pushState({ articleId: articleId }, "", "#" + articleId);
+          } catch (e) {
+            window.location.hash = articleId;
+          }
+        }
+        window.scrollTo(0, 0);
+        updateProgress();
+        return true;
+      }
+
+      function closeReader(updateHistory) {
+        if (!listView || !readerView) return;
+        readerView.classList.add("hidden");
+        listView.classList.remove("hidden");
+        readerArticles.forEach(function (art) {
+          art.classList.add("hidden");
+          art.hidden = true;
+        });
+        activeArticleId = null;
+        if (progressEl) progressEl.style.width = "0%";
+
+        if (updateHistory && window.location.hash) {
+          try {
+            history.pushState(null, "", window.location.pathname + window.location.search);
+          } catch (e) {
+            window.location.hash = "";
+          }
+        }
+        window.scrollTo(0, savedListScrollY);
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach(function (el) {
+        el.addEventListener("click", function (ev) {
+          var targetId = el.getAttribute("data-open-article");
+          if (targetId && showReaderArticle(targetId, true)) {
+            ev.preventDefault();
+          }
+        });
+      });
+
+      var backTopBtn = document.getElementById("reader-back-top");
+      if (backTopBtn) {
+        backTopBtn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      }
+
+      document.querySelectorAll("[data-back-list]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      });
+
+      function syncFromLocationHash() {
+        var rawHash = (window.location.hash || "").replace(/^#/, "");
+        if (rawHash && rawHash.indexOf("article-") === 0 && document.getElementById(rawHash)) {
+          showReaderArticle(rawHash, false);
+        } else if (activeArticleId) {
+          closeReader(false);
+        }
+      }
+
+      window.addEventListener("popstate", syncFromLocationHash);
+      window.addEventListener("hashchange", syncFromLocationHash);
+      syncFromLocationHash();
+    })();
+  </script>
+</body>
+</html>
