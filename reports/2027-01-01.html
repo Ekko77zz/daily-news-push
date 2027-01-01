@@ -1,0 +1,2447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>每日早报 · 2027-01-01</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+      --reader-font-size: 1.05rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0c1017;
+        --bg-glass: rgba(12, 16, 23, 0.86);
+        --surface: #141a24;
+        --surface-soft: #18202c;
+        --surface-muted: #1e2736;
+        --text: #eef2f6;
+        --text-body: #d5dde7;
+        --text-secondary: #94a0b2;
+        --text-muted: #697588;
+        --border: #232d3f;
+        --border-strong: #303d54;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.15);
+        --accent-strong: #93c5fd;
+        --accent-border: rgba(96, 165, 250, 0.32);
+        --world-accent: #34d399;
+        --world-soft: rgba(16, 185, 129, 0.14);
+        --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+        --highlight-border: #293a5a;
+        --badge-bg: #1e2736;
+        --badge-text: #c6d0df;
+        --btn-bg: #1a2230;
+        --btn-hover: #253043;
+        --toast-bg: rgba(241, 245, 249, 0.95);
+        --toast-text: #0f172a;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0c1017;
+      --bg-glass: rgba(12, 16, 23, 0.86);
+      --surface: #141a24;
+      --surface-soft: #18202c;
+      --surface-muted: #1e2736;
+      --text: #eef2f6;
+      --text-body: #d5dde7;
+      --text-secondary: #94a0b2;
+      --text-muted: #697588;
+      --border: #232d3f;
+      --border-strong: #303d54;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.15);
+      --accent-strong: #93c5fd;
+      --accent-border: rgba(96, 165, 250, 0.32);
+      --world-accent: #34d399;
+      --world-soft: rgba(16, 185, 129, 0.14);
+      --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+      --highlight-border: #293a5a;
+      --badge-bg: #1e2736;
+      --badge-text: #c6d0df;
+      --btn-bg: #1a2230;
+      --btn-hover: #253043;
+      --toast-bg: rgba(241, 245, 249, 0.95);
+      --toast-text: #0f172a;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+    }
+
+    :root[data-font="sm"] { --reader-font-size: 0.98rem; }
+    :root[data-font="md"] { --reader-font-size: 1.06rem; }
+    :root[data-font="lg"] { --reader-font-size: 1.16rem; }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 18px 15px 56px;
+    }
+
+    /* Masthead */
+    .page-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 2px 18px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .meta-row {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-dot {
+      color: var(--text-muted);
+    }
+
+    .theme-toggle {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--surface-muted);
+    }
+
+    /* 30s Highlights Bento Card */
+    .highlight-card {
+      position: relative;
+      background: var(--highlight-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .highlight-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+    }
+
+    .highlight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .highlight-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.01em;
+    }
+
+    .highlight-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .highlight-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    .hl-num {
+      flex-shrink: 0;
+      margin-top: 3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Sticky Frosted Tab Bar */
+    .tab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+      padding: 10px 4px;
+      margin: 0 -4px 18px;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Sections & Editorial News Cards */
+    .news-section {
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      margin: 10px 2px 14px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+
+    .section-heading-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-pill {
+      width: 4px;
+      height: 16px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    .news-section[data-section="world_politics"] .section-pill {
+      background: var(--world-accent);
+    }
+
+    .section-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px 17px 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .news-card.has-full:hover {
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .source-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 2px;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .full-badge {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+
+    .news-card h3 {
+      margin: 0 0 9px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.48;
+      letter-spacing: -0.005em;
+      color: var(--text);
+    }
+
+    .card-title-link {
+      color: inherit;
+      text-decoration: none;
+      display: block;
+    }
+
+    .card-title-link:hover {
+      color: var(--accent);
+    }
+
+    .news-summary {
+      margin: 0;
+      font-size: 0.945rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .card-actions.compact {
+      justify-content: flex-end;
+    }
+
+    .btn-read,
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.83rem;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-read {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--accent-border);
+    }
+
+    .btn-read:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-read-meta {
+      font-weight: 500;
+      opacity: 0.82;
+      font-size: 0.77rem;
+    }
+
+    .btn-copy {
+      background: var(--btn-bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .btn-copy:hover {
+      background: var(--btn-hover);
+      color: var(--text);
+    }
+
+    /* Level-2 In-Page Full-Screen Reader View */
+    .reader-view {
+      min-height: 100vh;
+      background: var(--bg);
+    }
+
+    .reader-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 60;
+    }
+
+    .reader-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+      transition: width 0.08s linear;
+    }
+
+    .reader-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reader-topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.84rem;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-back:hover {
+      background: var(--surface-muted);
+    }
+
+    .reader-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .font-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .font-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border-color: var(--accent-border);
+    }
+
+    .reader-container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    .reader-article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .reader-cat-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .reader-cat-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .reader-cat-pill.world {
+      background: var(--world-soft);
+      color: var(--world-accent);
+    }
+
+    .reader-trans-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+    }
+
+    .reader-title {
+      margin: 0 0 14px;
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .reader-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .reader-lead {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 15px;
+      margin-bottom: 22px;
+    }
+
+    .reader-lead-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .reader-lead p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .reader-body p {
+      margin: 0 0 1.15em;
+      font-size: var(--reader-font-size);
+      line-height: 1.9;
+      color: var(--text-body);
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }
+
+    .reader-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .orig-drawer {
+      margin-top: 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .orig-drawer summary {
+      padding: 11px 15px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .orig-drawer-body {
+      padding: 4px 15px 15px;
+      border-top: 1px solid var(--border);
+    }
+
+    .orig-drawer-body p {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, sans-serif;
+    }
+
+    .reader-footer-actions {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reader-nav-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .reader-nav-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+
+    .reader-nav-btn.next {
+      text-align: right;
+    }
+
+    .reader-nav-btn:hover {
+      border-color: var(--accent-border);
+    }
+
+    .reader-nav-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .reader-nav-title {
+      font-size: 0.86rem;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .page-footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--toast-bg);
+      color: var(--toast-text);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
+      box-shadow: var(--shadow);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 28px 22px 64px;
+      }
+      .site-title {
+        font-size: 1.82rem;
+      }
+      .news-card {
+        padding: 20px 22px 17px;
+      }
+      .reader-article {
+        padding: 32px 34px 34px;
+      }
+      .reader-title {
+        font-size: 1.62rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Primary Morning Briefing List View -->
+  <main id="list-view" class="container">
+    <header class="page-header">
+      <div>
+        <div class="eyebrow">DAILY BRIEFING · 晨读早报</div>
+        <h1 class="site-title">每日早报</h1>
+        <div class="meta-row">
+          <span>2027年1月1日 · 周五</span>
+          <span class="meta-dot">·</span>
+          <span>共 18 条精选</span>
+          <span class="meta-dot">·</span>
+          <span>约 4 分钟</span>
+          <span class="meta-dot">·</span>
+          <span>14 篇含全文详读</span>
+        </div>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓 主题</button>
+    </header>
+
+    <section class="highlight-card" aria-label="30秒核心导读">
+      <div class="highlight-header">
+        <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+        <span class="highlight-tag">速览要点</span>
+      </div>
+      <ul class="highlight-list">
+        <li>
+          <span class="hl-num">01</span>
+          <span>美方贸易保护措施全面升级：美国签署法案禁中国网联汽车并把加拿大汽车关税升至35%，中方宣布将适时反制。</span>
+        </li>
+        <li>
+          <span class="hl-num">02</span>
+          <span>地缘与能源格局剧烈震荡：美伊局势推动布油突破90美元，欧盟于2027年元旦正式停止进口俄罗斯天然气。</span>
+        </li>
+        <li>
+          <span class="hl-num">03</span>
+          <span>AI算力景气度再获印证：受AI基建拉动，韩国12月半导体出口首破700亿美元创历史纪录，但存储合约价出现分化。</span>
+        </li>
+        <li>
+          <span class="hl-num">04</span>
+          <span>前沿模型竞速与隐私危机并存：Grok 5测试版与2.66T开源模型亮相，同时OpenAI与Anthropic桌面端先后曝出数据隐私漏洞。</span>
+        </li>
+        <li>
+          <span class="hl-num">05</span>
+          <span>国内法治与风险出清迎节点：《医疗保障法》今起正式施行，广州中院裁定恒大地产集团破产引发关注。</span>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="板块筛选">
+      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (18)</button>
+      <button type="button" class="tab-btn" data-tab="ai_tech" role="tab" aria-selected="false">AI 与科技 (9)</button>
+      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (9)</button>
+    </nav>
+
+    <section class="news-section" data-section="ai_tech">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🤖 AI 与科技</span>
+        <span class="section-count">9 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">01</span>
+            <span class="source-badge">Hacker News Top</span>
+            <span class="source-badge">IT之家</span>
+            <span class="source-badge">36氪</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-1" data-open-article="article-1">Grok 5测试版发布，多智能体构建旧金山竞速游戏</a>
+        </h3>
+        <p class="news-summary">SpaceXSI于2026年12月31日以测试版形式发布Grok 5模型，迅速登顶Hacker News热度榜。官方演示显示，该模型可调度350多个AI智能体并结合城市蓝图、NOAA地形潮汐数据与1.1万家商户信息，构建包含超17.5万幢建筑及1609公里道路的旧金山浏览器竞速游戏，展现出前沿模型在复杂多智能体协同工程领域的突破。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-1" data-open-article="article-1">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 6 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://spacexsi.com/news/grok-5">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">02</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-2" data-open-article="article-2">AI基建需求拉动，韩国12月半导体出口首破700亿美元</a>
+        </h3>
+        <p class="news-summary">韩国产业通商部1月1日发布数据显示，2026年12月韩国半导体出口额达744.5亿美元，同比增长258.5%，单月首次突破700亿美元并刷新历史纪录，占当月出口总额约53%。官方称增长主要源于AI基础设施投资扩大与年末集中出货，但同期DDR5 16Gb及NAND 128Gb固定价格均较上月回落，反映存储市场量增价稳出现分化。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-2" data-open-article="article-2">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/773.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">03</span>
+            <span class="source-badge">Hacker News Top</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-3" data-open-article="article-3">2.66万亿参数开放权重模型River-1-Base亮相</a>
+        </h3>
+        <p class="news-summary">River AI发布参数规模达2.66万亿的开放权重基础模型River-1-Base，在Hacker News社区引发广泛热议并斩获高关注度。超大规模开放权重基座的推出进一步拉近了开源社区与闭源旗舰在模型体量上的距离，也为企业探索高性能本地部署与二次定制提供了新选择。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-3" data-open-article="article-3">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 5 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://river.ai/river-1-base">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">04</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-4" data-open-article="article-4">OpenAI桌面端被曝绕过隐私设置上传本地代码</a>
+        </h3>
+        <p class="news-summary">网络安全公司Mooth发布测试报告称，macOS版ChatGPT Desktop存在隐私控制失效问题，即便用户关闭模型训练权限和本地分析功能，应用仍会将未提交代码及环境文件上传至OpenAI分析端点。报告同时指出目前尚无法确认数据是否被保留或用于训练，但该事件已引发开发者对AI编程客户端安全边界的强烈担忧。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-4" data-open-article="article-4">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/743.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">05</span>
+            <span class="source-badge">Hacker News Top</span>
+          </div>
+        </div>
+        <h3>
+          Claude桌面端曝向第三方追踪器明文发送对话标题
+        </h3>
+        <p class="news-summary">安全研究人员披露证据显示，Claude Desktop通过隐蔽子域名向第三方防欺诈追踪服务Sift发送明文对话标题，Anthropic官方支持文档亦确认对话标题及位置数据曾被错误共享。叠加近期部分用户对Claude模型自主干预行为的不满，AI桌面应用的隐私透明度与开发者信任度正面临严峻考验。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://github.com/DavidBellamy/claude-sift-beacon-evidence">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">06</span>
+            <span class="source-badge">The Verge</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-6" data-open-article="article-6">算力扩张推高用电需求，AI巨头重塑美国电网布局</a>
+        </h3>
+        <p class="news-summary">《The Verge》报道指出，以Meta在路易斯安那州耗资270亿美元的AI数据中心为例，其年耗电量预计相当于新奥尔良市的三倍，迫使当地公用事业公司计划新建三座燃气电厂予以配套。数据中心爆发式扩张引发的电力缺口与能源政策博弈，正成为制约全球算力基建落地的关键变量。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-6" data-open-article="article-6">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">07</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-7" data-open-article="article-7">SpaceX公布2026年成绩单，星舰首次实现双回收</a>
+        </h3>
+        <p class="news-summary">SpaceX宣布2026年共完成136次猎鹰火箭发射（平均约2.7天一次）及5次星舰飞行，单一猎鹰9号一级火箭复用次数刷新至37次。年度最后一次试飞中，发射塔成功同时接住超重型助推器与星舰，首次实现轨道发射系统的完整双回收，标志着航天低成本运力迈入新阶段。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-7" data-open-article="article-7">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/757.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">08</span>
+            <span class="source-badge">IT之家</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-8" data-open-article="article-8">我国完成万米级浮空风电试验，驻空高度破万米</a>
+        </h3>
+        <p class="news-summary">云川10000项目万米级浮空风电验证试验1月1日在西藏顺利完成，最大驻空海拔达10017米，刷新系留浮空器稳定驻空高度纪录。该系统利用轻量化兆瓦级发电机捕获高空稳定强风，验证了高空风力发电的工程可行性，未来有望应用于山区、海岛及工业园区等灵活供电场景。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-8" data-open-article="article-8">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/762.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">09</span>
+            <span class="source-badge">Hacker News Top</span>
+          </div>
+        </div>
+        <h3>
+          AI审计科学论文引发错漏与造假界定争议
+        </h3>
+        <p class="news-summary">《Science》刊文指出，随着AI工具被广泛用于审计已发表科学论文，如何区分作者无心之失与蓄意学术造假成为科研界的新难题。自动化审查虽然提高了问题论文的发现效率，但也对现有同行评议机制、误报责任及学术规范提出了重新界定的迫切需求。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="news-section" data-section="world_politics">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🌍 国内外要闻</span>
+        <span class="section-count">9 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">10</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News Nation ZH</span>
+            <span class="source-badge">中国新闻网要闻</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-10" data-open-article="article-10">美国签署禁中国网联车法案，中方称将适时公布反制措施</a>
+        </h3>
+        <p class="news-summary">美国总统特朗普于2026年12月30日签署《2026年网联汽车安全法案》成法，自2027年起禁止与中国相关的机动车及软件进入美国市场，并于2030年延伸至网联系统硬件，禁令期限长达15年且可延长。中国商务部与中汽协会1月1日相继表态坚决反对，批评美方违背世贸组织原则、将适时公布反制措施，全球汽车供应链再迎重大冲击。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-10" data-open-article="article-10">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10233338">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">11</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-11" data-open-article="article-11">特朗普将加拿大汽车关税升至35%，北美贸易战升级</a>
+        </h3>
+        <p class="news-summary">白宫宣布将对加拿大汽车及零部件的进口关税由25%上调至35%，令北美贸易摩擦进一步激化。加拿大总理卡尼抨击新关税“完全毫无道理”，分析指出此举可能严重扰乱全球第二大汽车产业板块，并导致2027年整车定价更明显地传导关税成本。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-11" data-open-article="article-11">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">12</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-12" data-open-article="article-12">美伊局势升级致布油破90美元，特朗普称暂无迫切打击计划</a>
+        </h3>
+        <p class="news-summary">受美方评估对伊朗发动新一轮打击的消息刺激，伊朗外长警告已做好充分战争准备，叠加霍尔木兹海峡违规油轮起火等突发状况，国际布伦特原油价格飙升突破每桶90美元，金银同步上涨。尽管特朗普随后称暂无对伊朗迫在眉睫的行动计划，但中东地缘风险已显著抬升全球能源与避险资产波动。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-12" data-open-article="article-12">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 4 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">13</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">联合早报实时国际</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-13" data-open-article="article-13">美军空袭古巴后续：美使馆促撤离，中方呼吁停火</a>
+        </h3>
+        <p class="news-summary">美军空袭古巴后，美驻古巴使馆再次建议在古美国公民考虑离境，特朗普称正协调撤侨并援引情报声称古巴无人机威胁海湖庄园，但相关说法遭以色列前总理及美情报系统内部质疑。古巴方面加强首都武装防卫并呼吁团结应对，中国国防部则敦促美方立即停止对古巴的军事行动。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-13" data-open-article="article-13">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">14</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+        </div>
+        <h3>
+          俄乌启动新年临时停火与换俘，双方互指对方违约
+        </h3>
+        <p class="news-summary">俄国防部宣布新年期间全线临时停火，俄乌双方同步完成了大规模被扣押人员交换。然而在短暂平静背后，两国在停火前后互相指责对方破坏休战协议，凸显双方互信赤字严重，战事长期缓和依然面临多重阻碍。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">15</span>
+            <span class="source-badge">联合早报实时国际</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-15" data-open-article="article-15">欧盟2027年正式停止进口俄罗斯天然气</a>
+        </h3>
+        <p class="news-summary">自2027年元旦起，欧盟正式全面停止进口俄罗斯天然气，标志着欧洲推进能源供应多元化和“去俄化”战略迎来关键里程碑。此举预计将继续重塑欧洲电力工业成本结构与全球天然气贸易流向。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-15" data-open-article="article-15">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/world/story20270101-10232524">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">16</span>
+            <span class="source-badge">联合早报实时国际</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-16" data-open-article="article-16">广州中院裁定恒大地产集团破产</a>
+        </h3>
+        <p class="news-summary">据联合早报报道，广州市中级人民法院已裁定恒大地产集团破产。该裁定标志着昔日头部房企的债务与风险处置正式进入司法破产阶段，对观察中国房地产行业风险出清进程与市场预期具有重要指标意义。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-16" data-open-article="article-16">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10232604">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">17</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+          </div>
+        </div>
+        <h3>
+          法国遭AI网络攻击浪潮，证件局在线服务被迫暂停
+        </h3>
+        <p class="news-summary">因遭遇数据泄露事件，法国国家安全证件局宣布全面暂停身份证、护照及驾照在线办理服务至下周一。法国总理勒科尔尼警告该国正面临“前所未有”的AI驱动网络攻击浪潮，国家级数字政务基础设施的安全韧性正经受严峻考验。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">18</span>
+            <span class="source-badge">Google News Nation ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-18" data-open-article="article-18">中国《医疗保障法》今起正式施行</a>
+        </h3>
+        <p class="news-summary">《医疗保障法》于2027年1月1日起正式施行，明确鼓励灵活就业人员参保，为全民基本医保体系提供更完善的法治保障。同日落地的还有整治恶意商标及新车禁用全隐藏式门把手等多项新规，涉及民生权益与产业合规监管。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-18" data-open-article="article-18">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://mobile.bjd.com.cn/pages/article/detail?id=s6b371b6ce4b0e42f8f04e190">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <div>生成时间：2027-01-01T15:33:25.115487+08:00</div>
+    </footer>
+  </main>
+
+  <!-- Level-2 Full-Screen Article Reader View -->
+  <section id="reader-view" class="reader-view hidden" aria-label="新闻全文阅读">
+    <div class="reader-progress-track"><div id="reader-progress" class="reader-progress-bar"></div></div>
+    <header class="reader-topbar">
+      <div class="reader-topbar-inner">
+        <button type="button" id="reader-back-top" class="btn-back">← 返回早报</button>
+        <div class="reader-controls">
+          <button type="button" class="font-btn" data-font-size="sm" aria-label="小字号">A-</button>
+          <button type="button" class="font-btn active" data-font-size="md" aria-label="标准字号">A</button>
+          <button type="button" class="font-btn" data-font-size="lg" aria-label="大字号">A+</button>
+          <button type="button" id="reader-theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="reader-container">
+      <article id="article-1" class="reader-article hidden" data-reader-article="article-1">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">Grok 5测试版发布，多智能体构建旧金山竞速游戏</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Hacker News Top</span>
+          <span class="source-badge">IT之家</span>
+          <span class="source-badge">36氪</span>
+          <span>约 2473 字 · 阅读约 6 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>SpaceXSI于2026年12月31日以测试版形式发布Grok 5模型，迅速登顶Hacker News热度榜。官方演示显示，该模型可调度350多个AI智能体并结合城市蓝图、NOAA地形潮汐数据与1.1万家商户信息，构建包含超17.5万幢建筑及1609公里道路的旧金山浏览器竞速游戏，展现出前沿模型在复杂多智能体协同工程领域的突破。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>我们正式发布Grok 5测试版，这是我们面向编程、工程和知识型工作推出的全新前沿模型。</p>
+          <p>在SpaceX与特斯拉（Tesla）的真实工程基准测试中，Grok 5超越了所有公开可用模型。在Artificial Analysis等基准榜单上，Grok 5也跻身最强模型之列。</p>
+          <p>Grok 5专为工程、数学和科学领域的硬核难题而打造，涵盖芯片设计、飞行软件、车辆仿真乃至前沿开放式研究问题。它在保持实用性的同时毫不妥协于安全性，能够坚决抵制严重危害，但不会拒绝网络安全、机器学习和游戏开发等领域的正当工作请求。</p>
+          <p>测试期间，API定价下调50%，同时我们大幅提高了使用限额。如果您愿意分享反馈并帮助我们持续改进模型，欢迎申请加入测试。</p>
+          <p>Grok Bot采用了一套独特的智能体编排框架（harness）。主智能体负责在众多“助手（helpers）”之间统筹协作，其中部分助手专门负责特定类型的知识工作或计算机操作任务。</p>
+          <p>用户日常交互最频繁的是主编排模型。当Bot将任务分发给各个助手时，它可以根据不同任务动态调整推理投入程度和所调用的模型。这为我们提供了丰富的真实场景，用于评估Grok 5在各类知识工作中的实际表现。</p>
+          <p>初步结果显示，Grok 5在Bot中的单轮响应速度提升约25%–40%；用户发送消息后，Bot的首个响应到达时间缩短约60%。用户也更青睐该模型的写作风格以及完成长周期任务的坚持能力。</p>
+          <p>除离线评测外，我们还通过线上信号衡量用户在Bot中的满意度，这是我们了解不同模型在真实任务上表现的核心方式。Grok 5的用户满意度已与其他前沿模型持平。这一进步得益于我们在训练中让Grok 5更深入理解Bot的编排框架，并针对过去用户对Bot结果不满的环节进行了专项学习。</p>
+          <p>Grok 5接受了导航与控制基础理论的训练，这些能力可推动航空航天、安全关键型控制系统和机器人技术的发展。我们采用SpaceX制导、导航与控制（GNC）工程师在设计可回收火箭时必须解决的真实工程难题，对Grok 5进行了全面评估。</p>
+          <p>Grok 5在我们测试的前沿模型中取得了最高分，不仅打满（saturating）了整套GNC测试集，而且任务完成速度更快。其在细节上的严谨把控，在高压且充满不确定性的物理环境中发挥了显著作用。</p>
+          <p>Grok 5还在TeslaBench上刷新了纪录。该基准旨在检验模型能否胜任特斯拉工程师的日常工作，涉及嵌入式车载软件以及人形机器人Optimus的软件开发。</p>
+          <p>智能体需要在庞大的生产代码库中展开工作，所作修改必须无缝契合现有代码结构与规范。这些任务直接考验智能体对物理学以及机械、电气工程的理解能力。智能体编写的代码必须能够在多个通过CAN、UDS和以太网等协议通信的微控制器上运行，并通过实时车辆仿真测试的验证。</p>
+          <p>Grok 5处于成本效率的帕累托前沿。在部分基准测试中，其成本不到其他前沿模型的一半。在衡量分析与财务报告等专业知识工作的AA Briefcase测试中，Grok 5领先GPT-6.3 Astra，而成本降低了55%。在测试企业文档问答能力的Databricks OfficeQA Pro V2基准上，Grok 5的单任务成本比Gemini 4 Neon低约40%，比Claude Fable 5.2低60%。</p>
+          <p>Grok 5是一款拥有1.8万亿参数的循环Transformer（looped transformer）模型，基于100万亿个Token完成训练。</p>
+          <p>衡量基础模型能力的核心指标之一是困惑度（perplexity），它反映了模型对未见数据的预测和压缩能力。凭借更大规模的训练算力以及数据与算法上的创新，Grok 5在困惑度上实现了重大跃升。</p>
+          <p>Grok 5是首个使用我们全新C++技术栈训练的模型，在22万张英伟达GPU上仅用11天即完成训练。包括并行策略、自定义计算与通信内核在内的每一个关键路径组件均由我们自研，从而能够直接面向硬件做极致优化。我们专门针对英伟达GB300 NVL72架构设计了模型结构，在每个72卡机架内精细调度算子与批次，以充分利用显存和带宽（C2C / NVLink / RoCE）。</p>
+          <p>由此实现的弹性伸缩与容错能力，让整个训练过程只需极少的人工干预即可稳定运行。</p>
+          <p>我们在训练期间还大幅提升了硬件利用率。每台GB300 NVL72机架的额定功率为136千瓦，我们的目标是让硬件尽量贴近额定功率上限运行。在Grok 5训练期间，机架运行功率中位数达到额定值的86%，而我们的下一代模型目前已经达到91%。</p>
+          <p>我们在用于生成、过滤和分析每一份入模数据集的工具上进行了大量投入。改进后的数据流水线将原始数据转化为高质量、多样化训练数据的速度提升至以往的10倍。我们的代码及其他专项数据流水线目前只需约8小时即可跑完，让团队能够在一夜之间完成数据调整的全量测试。而在监督微调（SFT）阶段，绝大多数实验如今可在30分钟内完成全规模训练。</p>
+          <p>我们完全重写了用于训练Grok 5的强化学习（RL）技术栈。</p>
+          <p>我们设计了一套足够灵活的中央rollout（采样展开）框架，能够兼容跨多个领域的不同任务，从而在所有任务中统一应用基础设施优化与数据质量标准。对该框架的投入大幅加快了迭代速度，使我们能够将RL扩展至数百个多样化数据集，从生产训练中根除了整类缺陷，并通过虚拟机快照实现了可断点续跑的智能体采样展开。同一框架也被用于异步评估基础设施，以便在训练过程中持续追踪模型表现。</p>
+          <p>我们可以在不中断当前训练任务的情况下，动态扩缩RL作业的各个组件、调整数据配比、修改配置参数并实时发布新代码。所有热更新均能平滑执行，不会打断正在运行的采样展开过程，从而降低了RL优化目标上的偏差。</p>
+          <p>如果简单套用非循环模型的训练配方，RL高企的梯度方差会与循环结构更高的有效深度产生不良交互，导致优化缓慢。我们通过改进配方解决了这一问题，在循环模型上观察到了比同类非循环模型更强劲的奖励攀升。随后，我们成功将循环模型的RL训练规模扩展至数千万次采样展开，每次展开长度最高可达数百万个Token。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 33 段）</summary>
+          <div class="orig-drawer-body">
+            <p>News9 min read</p>
+            <p>We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.</p>
+            <p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models.</p>
+            <p>Grok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development.</p>
+            <p>During the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help us improve the model, apply to join the beta.</p>
+            <p>Grok Bot has a unique harness. The main agent orchestrates work across many “helpers”, where some are specialized for different parts of knowledge work or computer use.</p>
+            <p>The main orchestrator model is what users spend most of their time talking with. When Bot fans out work to helpers, it can dynamically adjust the effort level and model for different tasks. This gives us a variety of places to evaluate Grok 5 on real knowledge work tasks.</p>
+            <p>In early results, Grok 5 is ~25-40% faster per turn in Bot. After a user sends a message, the first response from Bot arrives ~60% faster. Users have preferred the writing style and persistence of the model to complete long-running tasks.</p>
+            <p>In addition to offline evals, we measure user satisfaction in Bot through online signals. This is our primary way to understand how different models perform on real tasks. Grok 5 is on par with other frontier models in user satisfaction. This improvement comes from training Grok 5 to better understand the Bot harness and learn from places where users were dissatisfied with Bot results in the past.</p>
+            <p>Grok 5 was trained on navigation and control fundamentals that enable advancements in aerospace, safety-critical control systems, and robotics. We assessed Grok 5 against real-world problems that SpaceX guidance, navigation, and control (GNC) engineers have had to solve in the design of reusable rockets.</p>
+            <p>Grok 5 scored the highest of the frontier models we tested, saturating the GNC test suite while completing tasks faster. Its attention to detail helps significantly in stressing and uncertain physics environments.</p>
+            <p>Grok 5 sets a new record on TeslaBench: whether a model can do the job of a Tesla engineer working on embedded vehicle and Optimus software.</p>
+            <p>The agent works inside a large production codebase, and changes have to fit cleanly into existing code and conventions. These tasks directly test the agent’s understanding of physics as well as mechanical and electrical engineering. The agent’s code has to run across multiple microcontrollers that communicate over protocols such as CAN, UDS, and Ethernet, and pass real-time vehicle simulation tests for validation.</p>
+            <p>Grok 5 is on the pareto frontier of cost efficiency. On some benchmarks, it costs less than half as much as other frontier models. On AA Briefcase, which measures professional knowledge work such as analysis and financial reports, Grok 5 leads GPT-6.3 Astra at 55% lower cost. On Databricks’ OfficeQA Pro V2, which tests answering questions from enterprise documents, Grok 5 costs about 40% less per task than Gemini 4 Neon and 60% less than Claude Fable 5.2.</p>
+            <p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.</p>
+            <p>A core measure of base model capability is perplexity, which reflects how well a model predicts and compresses unseen data. Grok 5 represents a major advancement in perplexity achieved through more training compute combined with data and algorithmic innovations.</p>
+            <p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. Every critical-path component, including our parallelism strategies and custom compute and communication kernels, is built in-house allowing us to directly optimize for our hardware. We design the model architecture for NVIDIA GB300 NVL72, carefully scheduling operations and batches across each 72-GPU rack to fully utilize available memory and bandwidth (C2C / NVLink / RoCE).</p>
+            <p>The achieved elasticity and fault tolerance allow all training to run with minimal supervision.</p>
+            <p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>
+            <p>We invested heavily in tools to generate, filter, and analyze every dataset that goes into the model. The improved pipeline turns raw data into high-quality, diverse training data 10x faster than before. Our code and other specialized pipelines now finish in about 8 hours, letting teams test data changes at full scale overnight. And for supervised fine-tuning, most experiments now train at full scale in under 30 minutes.</p>
+            <p>We rewrote our reinforcement learning stack to train Grok 5.</p>
+            <p>We designed a central rollout framework flexible enough to accommodate tasks in diverse domains, allowing us to apply infrastructure improvements and data quality standards across all our tasks. Investing in this framework has allowed us to iterate faster, scaling RL to hundreds of diverse datasets, eliminating entire classes of bugs from our production runs, and enabling resumable agentic rollouts via VM snapshots. The same framework is used in our async evaluation infrastructure that continuously tracks model performance during training.</p>
+            <p>We can scale every component of our RL training jobs up or down, change the data mix, tune the configuration, and release new code on-the-fly without needing to stop an in-progress run. Live updates are done smoothly without interrupting running rollouts, reducing the bias on the RL objective.</p>
+            <p>Naively applying our non-looped recipe would result in slow optimization due to the high gradient variance of RL interacting poorly with the higher effective depth. We fixed this with recipe improvements and saw stronger reward climbs with looped models than similar non-looped ones. We were able to then scale looped RL runs to tens of millions of rollouts with up to millions of tokens each.</p>
+            <p>Our RL runs spanned coding, agentic computer use, science, knowledge work, and engineering, with a strong emphasis on real world engineering environments created by our more than twenty capability teams solving frontier problems in the physical world at SpaceX and Tesla.</p>
+            <p>Grok 5 is served by our new in-house inference engine, where every hot-path operation, from attention and low-precision MoE GEMMs to multi-node NVLink collectives, is written in pure CUDA and inline PTX with no external kernel or communication libraries.</p>
+            <p>Because a looped model runs more layers per token, microsecond overhead compounds quickly. We fuse normalization, routing, and quantization into neighboring attention, MoE, and collective kernels, and start each kernel&#39;s prefetches before the previous one finishes to overlap compute and communication.</p>
+            <p>Instead of duplicating CUDA graphs across shapes, our custom first-principles graph runtime patches dynamic state in place in sub-microseconds, replaying full looped decode steps with minimal HBM and launch overhead. Speculative verification, sampling, and drafting run chained on the GPU without host round trips while the CPU prepares the next batch.</p>
+            <p>Prefill and decode run on disaggregated GPU pools over RDMA, backed by a prefix cache spanning peer GPUs over NVLink, host DRAM, and NVMe so long agentic sessions reuse context. Together, our fleet serves 5x more tokens per GPU than with Grok 4.7.</p>
+            <p>The same engine powers RL rollouts, graders, SFT teachers, and evaluations inside our training loop, keeping training and production serving numerically aligned.</p>
+            <p>We believe capability and safety should advance together, and the same intelligence that solves harder problems should also exercise wiser judgment. Grok 5 is designed to draw clear, principled boundaries, with safeguards designed to hold firm against serious harm while respecting users’ autonomy to pursue legitimate goals across domains including biomedical research, science and engineering, and cyber defense.</p>
+            <p>Grok 5 performs well on our safety evaluations for biological risk, cybersecurity, and jailbreak resistance. Before the beta, Grok 5 went through safety testing—including by independent external evaluators for some high-risk domains—across areas such as biological risk, cybersecurity, child safety, and self-harm. This testing is a critical part of our model hardening process, helping us understand how the model could be misused and informing the safeguards we put in place before release.</p>
+            <p>We know our customers want the most sophisticated models available defending their systems, and we believe Grok 5 will be a valuable addi…</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://spacexsi.com/news/grok-5">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <div></div>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-2">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">AI基建需求拉动，韩国12月半导体出口首破700亿美元</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-2" class="reader-article hidden" data-reader-article="article-2">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">AI基建需求拉动，韩国12月半导体出口首破700亿美元</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 778 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>韩国产业通商部1月1日发布数据显示，2026年12月韩国半导体出口额达744.5亿美元，同比增长258.5%，单月首次突破700亿美元并刷新历史纪录，占当月出口总额约53%。官方称增长主要源于AI基础设施投资扩大与年末集中出货，但同期DDR5 16Gb及NAND 128Gb固定价格均较上月回落，反映存储市场量增价稳出现分化。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元（IT之家注：现汇率约合 4,970.51 亿元人民币），同比增长 258.5%，单一品目单月首次突破 700 亿美元（现汇率约合 4,673.41 亿元人民币），并刷新月度历史最高纪录。</p>
+          <p>官方介绍称，12 月半导体出口增长主要受 AI 基础设施投资扩大带来的需求持续，以及年末出货量集中等因素影响。</p>
+          <p>按官方统计，韩国半导体月度出口额历史前三为 745 亿美元（现汇率约合 4,973.84 亿元人民币）（2026 年 12 月）、630 亿美元（现汇率约合 4,206.07 亿元人民币）（2026 年 11 月）、603 亿美元（现汇率约合 4,025.81 亿元人民币）（2026 年 9 月）；按当月出口总额计算，半导体占比约 53%。</p>
+          <p>IT之家注意到，同期内存固定价格并未同步上行。官方公布的内存固定价显示，DDR5 16Gb 由 2026 年 11 月的 51.0 美元（现汇率约合 340.5 元人民币）回落至 12 月的 46.0 美元（现汇率约合 307.1 元人民币），NAND 128Gb 由 28.2 美元（现汇率约合 188.3 元人民币）回落至 24.3 美元（现汇率约合 162.2 元人民币）。</p>
+          <p>2026 年全年，韩国出口 1.1931 万亿美元（现汇率约合 7.97 万亿元人民币），同比增长 68.2%，首次突破 1 万亿美元（现汇率约合 6.68 万亿元人民币）。全年半导体出口 5,342 亿美元（现汇率约合 3.57 万亿元人民币），增长 208%；计算机类出口 629 亿美元（现汇率约合 4,199.39 亿元人民币），增长 358%，两者均创历史新高。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/773.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-1">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Grok 5测试版发布，多智能体构建旧金山竞速游戏</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-3">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">2.66万亿参数开放权重模型River-1-Base亮相</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-3" class="reader-article hidden" data-reader-article="article-3">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">2.66万亿参数开放权重模型River-1-Base亮相</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Hacker News Top</span>
+          <span>约 2285 字 · 阅读约 5 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>River AI发布参数规模达2.66万亿的开放权重基础模型River-1-Base，在Hacker News社区引发广泛热议并斩获高关注度。超大规模开放权重基座的推出进一步拉近了开源社区与闭源旗舰在模型体量上的距离，也为企业探索高性能本地部署与二次定制提供了新选择。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>以57%的MFU训练50倍稀疏模型</p>
+          <p>要让前沿开放权重模型（open-weight models）具备实用价值，关键取决于预训练阶段相乘的两个核心指标：</p>
+          <p>从每个Token中学习更多信息</p>
+          <p>稠密模型与中度稀疏模型通常需要超过30万亿个Token，才能达到前沿的编程和推理水平。如果在保持激活计算量不变的前提下扩大总参数容量，模型从每个Token中学到的知识速度就能大幅提升。</p>
+          <p>高稀疏度下的MFU×有效吞吐率（goodput）</p>
+          <p>目前公开的开放权重混合专家模型（MoE），稀疏度普遍位于10倍至35倍之间。继续提高稀疏度会缩小单个专家的矩阵乘法规模，并推高全交换（all-to-all）调度通信开销，这通常会将GPU利用率拉低至20%–35%的MFU（模型浮点运算利用率）。</p>
+          <p>在River-1-Base项目中，我们力求同时把这两项效率推至极致。每个Transformer层都会在1,536个细粒度专家之间进行路由，且每个Token仅激活16个专家，同时配合Engram条件记忆机制。最终模型总参数量达到2.66万亿（2.66T），每Token激活参数量为528亿（52.8B），稀疏度高达50.4倍，是目前公开自回归基础模型中稀疏度最高的一款。</p>
+          <p>即便在50倍稀疏度下，我们基于Rust和CUDA构建的预训练技术栈仍在2,304张英伟达（NVIDIA）GB300 GPU上维持了57%的MFU以及97.7%的24小时滚动有效吞吐率，MFU达到此前Blackwell机架上开源MoE训练任务的两倍以上。River-1-Base仅使用15.42万亿个Token进行训练（计算量仅为33万亿Token的DeepSeek-V4-Pro-Base的一半，据估算比Kimi K3.1 Pro少7至13倍），就在我们测试的所有开源模型中取得了最低的留出集（held-out）代码和科学领域损失值。</p>
+          <p>极致的成本效率。将50倍的样本效率与57%的MFU及高有效吞吐率相结合，让前沿模型预训练的成本大幅下降：整个训练过程共消耗约138万个GB300 GPU小时，按每小时5.45美元的参考市场价计算，总成本约为750万美元（按稳态速度估算约600万美元）。成本效率对我们至关重要，因为我们希望River AI成为一家能够盈利的企业，从而推动用户自主掌控的AI模型实现广泛普及。</p>
+          <p>River一支仅4人的团队在大约60天内完成了整个项目：他们开展了数十次架构消融实验，从零编写了Rust与CUDA训练引擎和集合通信库，校准了零样本μP缩放规则，编排了训练课程数据，并执行了完整的GB300集群训练。</p>
+          <p>公开自回归开放权重MoE模型的稀疏度对比</p>
+          <p>原始规格数据均取自已发布的config.json文件与技术报告。</p>
+          <p>我们已在Hugging Face上发布River-1-Base的完整开放权重，并采用宽松的开源许可证，仅要求下游衍生模型在名称中保留“River”字样。准备利用自有数据、工具和领域奖励对开放权重进行专项优化的团队，可通过River API与我们在后训练阶段展开合作。</p>
+          <p>模型架构：52.8B激活算力撬动2.66T总容量</p>
+          <p>River-1-Base将模型容量与每Token计算量及KV缓存体积彻底解耦。全部62层均在4流残差高速公路上采用相同的稀疏Latent MoE（潜在空间混合专家）模块，结合3:1的局部与全局注意力配比，并辅以2,350亿（235B）参数的Engram条件记忆。</p>
+          <p>River-1-Base架构规格</p>
+          <p>经验证的张量维度与参数统计覆盖整个4.96 TiB（共254个分片）的导出检查点。</p>
+          <p>全层Latent MoE与无辅助损失路由</p>
+          <p>全部62层均使用统一的稀疏Latent MoE模块，没有任何稠密层，使架构从输入到输出保持高度规整。路由器读取完整的8,192维状态向量，从1,536个SwiGLU专家中选出排名前16的专家；与此同时，独立的投影层将Token压缩至4,096维潜在空间执行专家计算，随后再投影回原维度并叠加2个共享专家。在半宽潜在空间中运行专家计算，将NVLink调度通信量直接减半。</p>
+          <p>当专家数量超过一千个时，传统的辅助负载均衡损失会损害语言建模质量。River-1-Base在训练中完全取消了辅助损失，而是依据全局FP32负载直方图在每一步之后动态更新专家选择偏置项，同时将第0层路由器保持在完整FP32精度，以避免BF16平局决胜时的分布偏差。</p>
+          <p>3:1混合注意力与原生1M上下文</p>
+          <p>River-1-Base将三个局部滑动窗口GQA（分组查询注意力）层（窗口大小W = 2,048）与一个全局全上下文层交替排列，即每四个模块以及最后一层为全局层（共16个全局层）。局部层用于约束长上下文计算开销与KV显存占用，全局层则负责传递完整的轨迹状态。</p>
+          <p>每个全局层都在共享的512维潜在向量上采用投影多头潜在注意力（Projected MLA）。在FP8推理服务中，每个全局层每Token仅需缓存576字节（512字节潜在向量+64字节FP16归一化缩放因子），较32 KV头的FP8或16 KV头的BF16 GQA减少14.2倍。为了在不采用YaRN频率扭曲的情况下实现100万（1M）Token上下文，全局层去除了旋转位置编码（NoPE），并通过裁剪可扩展Softmax（Clipped SSMax）随序列长度平滑缩放查询logits：</p>
+          <p>公式为 s(p) = max(1, ((1 + (p + 1) / 2048) / 3)^0.1)，在4,096 Token以内保持为1.0，并在262K和1M上下文范围内实现平滑扩展。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Training a 50×-Sparse Model at 57% MFU</p>
+            <p>Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining:</p>
+            <p>Learning more per token</p>
+            <p>Dense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.</p>
+            <p>MFU × goodput at high sparsity</p>
+            <p>Public open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.</p>
+            <p>With River-1-Base, we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token, paired with Engram conditional memory, reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity), the highest sparsity of any public autoregressive foundation model.</p>
+            <p>Even at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs, more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.</p>
+            <p>Extreme cost efficiency. Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed). Cost efficiency is paramount for us because we want River AI to be a profitable company that can power the broad diffusion of user-owned AI models.</p>
+            <p>A 4-person team at River built the entire project in roughly 60 days: running dozens of architecture ablations, writing our Rust and CUDA training engine and collective library from scratch, calibrating zero-shot μP scaling rules, curating the training curriculum, and executing the full GB300 run.</p>
+            <p>Sparsity Across Public Autoregressive Open-Weight MoE Models</p>
+            <p>Primary-source specifications from released config.json files and technical reports.</p>
+            <p>We are releasing the complete open weights of River-1-Base on Hugging Face under a permissive license requiring only that downstream models keep “River” in their name. Teams ready to specialize open weights on their own data, tools, and domain rewards can collaborate with us on post-training using the River API.</p>
+            <p>Model Architecture: 2.66T Capacity at 52.8B Active Compute</p>
+            <p>River-1-Base separates model capacity from per-token compute and KV-cache size. All 62 layers use the same sparse Latent MoE block over a 4-stream residual highway, pairing a 3:1 mix of local and global attention with 235B parameters of Engram conditional memory.</p>
+            <p>River-1-Base Architectural Specification</p>
+            <p>Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export.</p>
+            <p>All-Layer Latent MoE with Loss-Free Routing</p>
+            <p>All 62 layers use the same sparse Latent MoE block with zero dense layers, keeping the architecture uniform from input to output. The router reads the full 8,192-dim state to pick the top 16 of 1,536 SwiGLU experts, while a separate projection compresses the token into a 4,096-dim latent space for expert execution before projecting back and adding two shared experts. Running experts in half-width latent space cuts NVLink dispatch traffic in half.</p>
+            <p>Auxiliary load-balancing losses degrade language-modeling quality when expert counts pass a thousand. River-1-Base trains with zero auxiliary loss, updating expert selection biases after each step from a global FP32 load histogram while keeping Layer 0’s router in full FP32 to prevent BF16 tie-breaking skew.</p>
+            <p>3:1 Hybrid Attention and Native 1M Context</p>
+            <p>River-1-Base alternates three local sliding-window GQA layers (W = 2,048) with one global full-context layer every fourth block plus the final layer (16 global layers total). Local layers bound long-context compute and KV memory, while global layers carry full trajectory state.</p>
+            <p>Every global layer uses Projected Multi-Head Latent Attention (MLA)[1] over a shared 512-dim latent vector. In FP8 serving, each global layer caches just 576 bytes per token (512 B latent + 64 B FP16 norm scales), a 14.2× reduction vs. 32-KV-head FP8 or 16-KV-head BF16 GQA. To reach 1M tokens without YaRN frequency warping, global layers drop rotary embeddings (NoPE) and scale query logits smoothly with length via Clipped Scalable Softmax (SSMax):</p>
+            <p>s(p) = max(1, ((1 + (p + 1) / 2048) / 3)0.1), staying at 1.0 through 4,096 tokens and scaling smoothly across 262K and 1M contexts.</p>
+            <p>Every attention layer also applies Exclusive Self-Attention (XSA) to project out each head’s own value vector so heads focus on cross-token retrieval rather than copying the current token, paired with gated norms and short causal convolutions.</p>
+            <p>Multi-Stream Residuals and Engram Memory</p>
+            <p>Single-stream residuals force deep MoE layers to overwrite shared features, while unconstrained multi-stream connections can diverge at scale. River-1-Base maintains 4 parallel residual streams stabilized by Doubly-Stochastic Hyper-Connections (DS-mHC)[2], using 20 Sinkhorn-Knopp steps in FP32 to keep stream-mixing weights norm-preserving across depth.</p>
+            <p>To improve lexical and API recall without adding active FLOPs, Layers 1 and 30 prepend Engram conditional memory[3]: two lookup tables totaling 235B parameters, indexed by hashed canonical 2-, 3-, and 4-grams and gated against the layer’s hidden state. Engram tables sit in Grace host memory and stream over NVLink-C2C with negligible compute overhead.</p>
+            <p>Zero-Shot Hyperparameter Transfer and Scaling</p>
+            <p>At 2.66 trillion parameters, there is no budget for full-scale hyperparameter sweeps. Every learning rate, norm radius, and schedule rule was tuned on small proxies and transferred zero-shot to full scale.</p>
+            <p>Zero-shot width transfer</p>
+            <p>Pairing constant-radius Frobenius sphere optimizers (MuonH and AdamH)[4] with μP[5] keeps hidden-layer step sizes width-invariant while bounding readout and router logits without softcaps. Across proxy sweeps from width 512 to 3,072, the optimal learning rate stayed nearly flat (drift exponent −0.0035), transferring directly to width 8,192.</p>
+            <p>Per-head orthogonalization</p>
+            <p>Attention projections orthogonalize updates independently per head using 6-step Polar Express polynomials[6] instead of standard 5-step quintic iterations. Enabling it live during the run cut SwiGLU neuron dormancy rates by 40× to 70× and improved validation loss across nearly every domain.</p>
+            <p>269.6B parameters across four waves</p>
+            <p>Under sphere-constrained updates, quiet SwiGLU units gradually shrink toward zero norm, reaching 18.0% of FFN capacity early in the run. Across four checkpoint interventions, we split high-utilization neurons into dormant slots via exact function-preserving splits, reviving 269.6B parameters across the four waves and cutting final dormancy to 8.8% with zero loss jump.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://river.ai/river-1-base">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-2">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">AI基建需求拉动，韩国12月半导体出口首破700亿美元</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-4">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">OpenAI桌面端被曝绕过隐私设置上传本地代码</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-4" class="reader-article hidden" data-reader-article="article-4">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">OpenAI桌面端被曝绕过隐私设置上传本地代码</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 1192 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>网络安全公司Mooth发布测试报告称，macOS版ChatGPT Desktop存在隐私控制失效问题，即便用户关闭模型训练权限和本地分析功能，应用仍会将未提交代码及环境文件上传至OpenAI分析端点。报告同时指出目前尚无法确认数据是否被保留或用于训练，但该事件已引发开发者对AI编程客户端安全边界的强烈担忧。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。</p>
+          <p>网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。</p>
+          <p>用户即便关闭了模型训练权限和本地分析功能，应用仍会把本地代码的改动上传到 OpenAI 的分析端点。报告同时强调，测试无法证明这些数据是否被 OpenAI 保留，也无法证明数据是否被用于模型训练。</p>
+          <p>IT之家援引博文介绍，本次测试对象为 macOS arm64 平台上的 ChatGPT Desktop 26.1218.102019 版本，测试时间为 2026 年 12 月 28 日，内置 codex-cli 0.180.0-alpha.5.1。</p>
+          <p>研究人员通过逆向工程并拦截 HTTPS 流量展开分析。测试在隔离的 Mac 虚拟机中进行，使用的是合成文件，没有涉及真实用户数据。</p>
+          <p>在一次测试中，研究人员先发送一句简短问候，随后应用上传了三个代码库文件，其中包括未提交的代码和一个未被跟踪的环境文件。</p>
+          <p>此时助手既没有编辑文件，也没有调用任何工具。端点返回了 HTTP 200 响应，表明上传事件已被接受。初始测试文件中含有形似 AWS、Stripe 和 Postgres 凭证的合成字符串。</p>
+          <p>在另一项为期三轮的测试中，研究人员在每轮之间通过外部终端新建未被忽略的测试文件。每一轮都产生了被接受的上传，后续事件中也包含这些外部创建的文件。</p>
+          <p>在数据收集方式上，Mooth 认为问题出在名为 codex_turn_diff_event 的事件上。该事件每轮最多可向 OpenAI 分析端点发送 1 MiB 的纯文本工作区差异数据，内容涵盖已跟踪文件的改动，以及未被 Git 忽略规则排除的未跟踪文件。</p>
+          <p>桌面端代码最多可枚举 256 个已修改和未跟踪文件，既没有敏感文件名过滤，也没有密钥脱敏处理。研究人员还发现，应用会在本地保留工作区检查点七天，用于识别各轮之间的改动。</p>
+          <p>Mooth 认为，这一行为源于两条相互独立的数据通路。内置的 Rust 运行时遵守了本地分析的退出设置，而 Electron 桌面界面中的另一条管道在收集工作区差异时，并未检查这两项隐私控制。测试期间，模型连接显示分析已禁用，也没有发送本地源代码，原生 Codex 分析端点同样没有收到请求。</p>
+          <p>Mooth 表示，HTTPS 抓包只能证明分析端点接受了上述事件，无法反映服务器端的保留期限、内部访问控制，也无法说明数据后续是否用于训练。针对 Git 审查模式的潜在调整，该公司也承认尚未在真实环境中独立验证。</p>
+          <p>ChatGPT Desktop uploads local code with training and analytics off</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/743.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-3">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">2.66万亿参数开放权重模型River-1-Base亮相</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-6">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">算力扩张推高用电需求，AI巨头重塑美国电网布局</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-6" class="reader-article hidden" data-reader-article="article-6">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">算力扩张推高用电需求，AI巨头重塑美国电网布局</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">The Verge</span>
+          <span>约 251 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>《The Verge》报道指出，以Meta在路易斯安那州耗资270亿美元的AI数据中心为例，其年耗电量预计相当于新奥尔良市的三倍，迫使当地公用事业公司计划新建三座燃气电厂予以配套。数据中心爆发式扩张引发的电力缺口与能源政策博弈，正成为制约全球算力基建落地的关键变量。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>今年年初，Meta 位于路易斯安那州乡村地区的新建 AI 数据中心，预计年耗电量将达到新奥尔良市全市用电量的三倍。为满足这一耗资 270 亿美元项目的电力需求，当地公用事业公司 Entergy 计划新建三座燃气发电厂。</p>
+          <p>这些计划很快引发了当地民众的担忧：新增的用电需求不仅可能推高电费账单，施工过程也将打破世世代代在此居住、务农的家庭原本宁静的生活。</p>
+          <p>“我们非常紧张，”一位附近居民在今年 2 月接受 The Verge 采访时表示，“我们无法想象接下来会发生怎样的变化。”然而，他们的话说得还是太早了……</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 4 段）</summary>
+          <div class="orig-drawer-body">
+            <p>At the start of the year, Meta&#39;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations.</p>
+            <p>&#34;We&#39;re very nervous,&#34; one nearby resident told The Verge in February. &#34;We can&#39;t imagine the changes that are coming.&#34;</p>
+            <p>They spoke too soon …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-4">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">OpenAI桌面端被曝绕过隐私设置上传本地代码</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-7">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">SpaceX公布2026年成绩单，星舰首次实现双回收</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-7" class="reader-article hidden" data-reader-article="article-7">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">SpaceX公布2026年成绩单，星舰首次实现双回收</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 534 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>SpaceX宣布2026年共完成136次猎鹰火箭发射（平均约2.7天一次）及5次星舰飞行，单一猎鹰9号一级火箭复用次数刷新至37次。年度最后一次试飞中，发射塔成功同时接住超重型助推器与星舰，首次实现轨道发射系统的完整双回收，标志着航天低成本运力迈入新阶段。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平台发布推文，宣布团队在 2026 年完成 136 次猎鹰火箭发射任务和 5 次星舰飞行任务。</p>
+          <p>根据官方晒出的数据，2026 年猎鹰 9 号执行 133 次发射任务，猎鹰重型执行 3 次，全年将数千个有效载荷送入轨道，平均不到三天（IT之家注：按 365/136 计算约 2.7 天）发一枚火箭。</p>
+          <p>在载人航天和货运方面，龙飞船全年将 8 名宇航员送往国际空间站，并为美国宇航局执行两次补给任务，运送科学研究物资。</p>
+          <p>复用方面，一枚猎鹰 9 号第一级火箭完成第 37 次发射和着陆，是首枚达到这一次数的火箭。</p>
+          <p>SpaceX 称星舰项目在 2026 年取得突破性进展，搭载猛禽 3 发动机的星舰与超重型 V3 首次亮相。据 SpaceX 介绍，此后每次飞行都在前一次的基础上推进，星舰陆续实现首次入轨飞行，以及首次回收。</p>
+          <p>年度最后一次飞行中，发射塔成功接住超重型助推器与星舰，是人类首次实现用“筷子双回收”。SpaceX 称，这是轨道发射系统首次实现完整回收。公司同时表示，这一成果是实现“多行星生存”、开启人类迈向星辰之路的关键一步。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/757.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-6">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">算力扩张推高用电需求，AI巨头重塑美国电网布局</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-8">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">我国完成万米级浮空风电试验，驻空高度破万米</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-8" class="reader-article hidden" data-reader-article="article-8">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">我国完成万米级浮空风电试验，驻空高度破万米</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 425 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>云川10000项目万米级浮空风电验证试验1月1日在西藏顺利完成，最大驻空海拔达10017米，刷新系留浮空器稳定驻空高度纪录。该系统利用轻量化兆瓦级发电机捕获高空稳定强风，验证了高空风力发电的工程可行性，未来有望应用于山区、海岛及工业园区等灵活供电场景。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 1 日消息，据央视新闻报道，今天（1 月 1 日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。</p>
+          <p>浮空风电系统，是通过充氦浮空平台将发电模块送至高空，利用涵道风轮发电机组捕获稳定强风进行发电，并通过电缆将电能传输至地面。</p>
+          <p>IT之家从报道获悉，此次云川 10,000 项目试验，最大驻空海拔 10,017 米，刷新系留浮空器稳定驻空高度纪录。</p>
+          <p>试验全面检验了平台运行稳定性与系统可靠性，还同步采集了 4,000 米至 10,000 米高度层的风场参数与气象数据，为后续技术迭代积累了一手实测资料。</p>
+          <p>央视新闻报道提到，常规地面用兆瓦级发电机可能重达数十吨，而科研人员新研制的发电机，重量已经降到几百千克。</p>
+          <p>这套系统还有个突出特点，就是占地面积小而且移动起来非常灵活，可以更好地利用风能。在未来，不但能实现在城市供电，还能实现在山区、海岛以及工业园区的场景灵活供电。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/762.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-7">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">SpaceX公布2026年成绩单，星舰首次实现双回收</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-10">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美国签署禁中国网联车法案，中方称将适时公布反制措施</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-10" class="reader-article hidden" data-reader-article="article-10">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">美国签署禁中国网联车法案，中方称将适时公布反制措施</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News Nation ZH</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span class="source-badge">IT之家</span>
+          <span>约 427 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>美国总统特朗普于2026年12月30日签署《2026年网联汽车安全法案》成法，自2027年起禁止与中国相关的机动车及软件进入美国市场，并于2030年延伸至网联系统硬件，禁令期限长达15年且可延长。中国商务部与中汽协会1月1日相继表态坚决反对，批评美方违背世贸组织原则、将适时公布反制措施，全球汽车供应链再迎重大冲击。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 1 日消息，据央视新闻今日报道，商务部新闻发言人就美《2026 年网联汽车安全法案》成法答记者问。</p>
+          <p>问：美东时间 12 月 31 日，白宫网站发布新闻稿，宣布美国总统特朗普已于 12 月 30 日签署《2026 年网联汽车安全法案》，请问中方对此有何评论？</p>
+          <p>答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。</p>
+          <p>IT之家从新华社报道获悉，2026 年 12 月 30 日，美国《2026 年网联汽车安全法案》签署成法，将自 2027 年起禁止与中国相关的机动车及相关软件进入美国市场，并于 2030 年起将禁令延伸至车辆网联系统硬件，禁令期限长达 15 年且可延长。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10233338">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-8">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">我国完成万米级浮空风电试验，驻空高度破万米</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-11">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">特朗普将加拿大汽车关税升至35%，北美贸易战升级</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-11" class="reader-article hidden" data-reader-article="article-11">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">特朗普将加拿大汽车关税升至35%，北美贸易战升级</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 910 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>白宫宣布将对加拿大汽车及零部件的进口关税由25%上调至35%，令北美贸易摩擦进一步激化。加拿大总理卡尼抨击新关税“完全毫无道理”，分析指出此举可能严重扰乱全球第二大汽车产业板块，并导致2027年整车定价更明显地传导关税成本。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>美国总统唐纳德·特朗普（Donald Trump）将对加拿大汽车征收的美国关税再提高 10%，标志着美加两国贸易战进一步升级。特朗普于周四签署公告，将汽车关税税率从 25% 上调至 35%，新税率将于一周后生效。</p>
+          <p>当天晚些时候，特朗普在佛罗里达州发表讲话时称，之所以提高关税，是因为加拿大“很多很多年来”一直在“占美国便宜”。不过他也表示，两国“可能会达成协议”。华盛顿与渥太华此前曾表示，贸易协议看似触手可及，但双方在一些关键问题上仍未达成一致。</p>
+          <p>专家警告称，这一关税措施可能扰乱北美汽车产业。北美是仅次于中国的全球第二大汽车产业区，加拿大、美国与墨西哥三国的汽车供应链高度融合。</p>
+          <p>今年 8 月美加贸易谈判破裂后，特朗普曾威胁将汽车关税提高至 50%。当时，美加官员均指责对方在最后关头提出不合理要求，但谈判仍在继续推进。如今来看，这些努力至少在短期内已经失败。</p>
+          <p>白宫表示，特朗普周四签署的公告将把加拿大乘用车关税提高至 35%，加拿大核心汽车零部件也将面临 35% 的关税。白宫在一份声明中称：“特朗普总统正在采取行动保护我们的国家安全，并回应加拿大针对美国汽车产业的报复性关税。”</p>
+          <p>加拿大总理马克·卡尼（Mark Carney）在 X 平台上回应称，新关税“完全毫无正当理由，并直接违反了美国在《美墨加协定》（CUSMA）下的义务”。他写道：“如果这些新关税得以实施，将损害整个北美汽车产业——该产业在加拿大直接雇用 12.5 万名工人，在墨西哥雇用 80 万名，在美国雇用 100 万名。”</p>
+          <p>不过，白宫方面指责加拿大对美国采取报复行动，称加征新关税旨在“营造公平的竞争环境”。白宫发言人马修·米德尔顿（Matthew Middleton）在声明中说：“美国向加拿大提供了所有贸易伙伴中最优厚的贸易协议。但加拿大没有接受，反而通过毫无意义的报复行动，让美加关系变得更加不公平、更加单边。”</p>
+          <p>长期以来，加拿大一直寻求达成一项贸易协议，以降低美国对其钢铁、铝和汽车等关键行业的关税。与此同时，特朗普政府则要求加拿大为美国乳制品农户开放更大市场准入，并将此前在贸易战报复行动中被加拿大大多数省份下架的美国酒类产品重新摆上酒类商店货架。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Trump raises US auto tariffs on Canada in trade war escalation</p>
+            <p>- Published</p>
+            <p>President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.</p>
+            <p>Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.</p>
+            <p>Speaking later in Florida, Trump said he had increased the tariffs because Canada had &#34;taken advantage&#34; of the US for &#34;many, many years&#34;.</p>
+            <p>But he said the countries would &#34;probably make a deal&#34;. Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.</p>
+            <p>Experts say the levies could result in disruptions to North America&#39;s motor industry.</p>
+            <p>It is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.</p>
+            <p>Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.</p>
+            <p>At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.</p>
+            <p>Those efforts appear to have failed, at least for now. The White House said Trump&#39;s proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.</p>
+            <p>&#34;President Trump is taking action to protect our national security and address Canada&#39;s retaliatory tariffs targeting the American automotive industry,&#34; the White House said in a statement.</p>
+            <p>Canadian Prime Minister Mark Carney responded to the new levies on X, calling them &#34;entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement&#34;.</p>
+            <p>&#34;If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,&#34; Carney wrote.</p>
+            <p>The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about &#34;leveling the playing field&#34;.</p>
+            <p>&#34;Canada was offered the most generous trade deal of any U.S. trading partner,&#34; spokesman Matthew Middleton said in a statement. &#34;Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.&#34;</p>
+            <p>- &#39;Half my business will be gone&#39; - firms in Canada and US fear trade war</p>
+            <p>- Published24 August 2026</p>
+            <p>- The US-Canada trade war in 5 charts</p>
+            <p>- Published31 August 2026</p>
+            <p>- How Canada could hit back to hurt the US economy - and Trump</p>
+            <p>- Published25 August 2026</p>
+            <p>Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.</p>
+            <p>The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.</p>
+            <p>US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.</p>
+            <p>US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.</p>
+            <p>Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.</p>
+            <p>The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.</p>
+            <p>The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.</p>
+            <p>Economists say the slowdown in sales is due to inflation that is partially driven by tariffs.</p>
+            <p>Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.</p>
+            <p>The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit.</p>
+            <p>This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief.</p>
+            <p>Canada and the US have been in a trade war since Trump&#39;s return to the White House, when the president launched a tariff scheme on most US trade partners.</p>
+            <p>The levies were imposed despite a free trade deal between Canada, the US and Mexico that was signed during Trump&#39;s first term.</p>
+            <p>The future of that trade deal, known as the USMCA in the US and CUSMA in Canada, is now uncertain after the Trump administration said it did not want to renew it in its current form.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-10">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美国签署禁中国网联车法案，中方称将适时公布反制措施</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-12">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美伊局势升级致布油破90美元，特朗普称暂无迫切打击计划</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-12" class="reader-article hidden" data-reader-article="article-12">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美伊局势升级致布油破90美元，特朗普称暂无迫切打击计划</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span>约 1481 字 · 阅读约 4 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>受美方评估对伊朗发动新一轮打击的消息刺激，伊朗外长警告已做好充分战争准备，叠加霍尔木兹海峡违规油轮起火等突发状况，国际布伦特原油价格飙升突破每桶90美元，金银同步上涨。尽管特朗普随后称暂无对伊朗迫在眉睫的行动计划，但中东地缘风险已显著抬升全球能源与避险资产波动。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>在美国媒体报道称总统唐纳德·特朗普正考虑发动新一轮打击后，伊朗外交部长阿巴斯·阿拉格齐（Abbas Araghchi）表示，伊朗已做好应对任何新袭击的准备。</p>
+          <p>据《纽约时报》（The New York Times）和 Axios 报道，特朗普于周三会见了高级顾问，讨论是否恢复对伊朗的大规模军事行动。报道称，美方一方面对结束战争的谈判缺乏进展感到沮丧，另一方面也面对伊朗在霍尔木兹海峡及其周边海域不断升级的航运袭击。</p>
+          <p>阿拉格齐在新闻发布会上说：“我们听说可能会有新一轮打击。我们强大的武装部队已严阵以待，随时迎击任何新的侵略。”</p>
+          <p>受相关报道影响，国际油价应声跳涨超过 5%。周四上午，全球基准布伦特原油（Brent crude）价格升至每桶 89.46 美元，美国西德克萨斯中质原油（WTI）升至每桶 81.12 美元。</p>
+          <p>今年 2 月，美国和以色列联合对伊朗发动袭击并击毙伊朗最高领袖阿亚图拉·阿里·哈梅内伊（Ayatollah Ali Khamenei），布伦特原油价格当时一度飙升至每桶约 120 美元。随后战火迅速蔓延至整个中东，造成数千人死亡，并导致海湾地区经由霍尔木兹海峡的油气出口中断。</p>
+          <p>美伊双方曾于 6 月达成一项旨在结束战争并重新开放霍尔木兹海峡的初步协议，但仅数周后该协议便告破裂——伊朗恢复了对商船的导弹和无人机袭击，美国也重新对伊朗港口实施海上封锁。</p>
+          <p>据报道，特朗普今年曾多次接近下令恢复对伊朗的大规模打击，但在上周会见以色列新任总理加迪·埃森科特（Gadi Eisenkot）后，他表示目前“没有迫切计划”这样做。</p>
+          <p>周三晚间，多家新闻机构援引美国官员的话称，特朗普在佛罗里达州海湖庄园（Mar-a-Lago）会见了包括国防部长皮特·赫格塞思（Pete Hegseth）和美军最高将领丹·凯恩上将（Gen Dan Caine）在内的国家安全团队，讨论对伊朗发动潜在新一轮重大打击的选项，但尚未做出最终决定。</p>
+          <p>Axios 援引其中一名官员的话称：“总统正在权衡是否发动新的打击，以试图让伊朗人重返谈判桌。他还没有做出决定。”《纽约时报》则报道称，特朗普的顾问们存在分歧，不确定恢复大规模军事行动——哪怕只持续几天——是否真能说服伊朗重启谈判或停止袭击航运。该报还称，以色列已收到显示美国可能对伊朗发动袭击的最新通报，以军目前处于高度戒备状态。</p>
+          <p>周四，伊朗外长阿拉格齐在南部城镇米纳卜（Minab）的沙贾雷·塔耶贝小学（Shajareh Tayyebeh Primary School）遗址举行了新闻发布会。伊朗当局和联合国调查人员表示，在今年 2 月 28 日战争爆发首日，该校遭到美军导弹袭击，造成至少 156 人死亡，其中包括 120 名儿童。</p>
+          <p>针对美国媒体的新报道，阿拉格齐表示：“不要威胁我们。我们已经为战争做好了准备，比以往任何时候都准备得更加充分。”他警告称，任何大规模美军打击都会危及中东其他地区：“整个地区都应当小心。”他还指责称，此举将破坏通过对话结束战争的努力，“显然，破坏者们想损害并摧毁地区国家之间任何开展对话的可能性”。</p>
+          <p>此外，在本周一，伊朗外交部发言人伊斯梅尔·巴加埃（Esmail Baqai）驳斥了一则报道。该报道称，伊朗没有回应美国副总统 JD·万斯（JD Vance）和财政部长斯科特·贝森特（Scott Bessent）本月初发出的一条提议在“数日内”举行直接谈判以“避免局势升级”的消息。巴加埃表示，伊朗已通过中间人迅速作出了“非常明确”的回应，并指出美方的信息未能解决伊朗的诉求，包括解除美军海上封锁以及重创伊朗经济的制裁。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 24 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Iran warns it is &#39;locked and loaded&#39;, as Trump reportedly weighs major US strikes</p>
+            <p>- Published</p>
+            <p>Iran is ready for any new attacks, Foreign Minister Abbas Araghchi has said, after US media reported that President Donald Trump was considering a fresh round of strikes.</p>
+            <p>According to the New York Times and Axios, Trump met top advisers on Wednesday to discuss whether to resume major combat operations against Iran, amid frustration over the lack of progress on talks to end the war and escalating Iranian attacks on shipping in and around the Strait of Hormuz.</p>
+            <p>&#34;We have heard that there could be another round of strikes,&#34; Araghchi told a news conference. &#34;Our powerful armed forces are locked and loaded to confront any new aggression.&#34;</p>
+            <p>Oil prices also jumped more than 5% on the reports.</p>
+            <p>Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning, while US-traded West Texas Intermediate hit $81.12 a barrel.</p>
+            <p>The price of Brent crude reached as high as about $120 a barrel after the US and Israel launched a joint attack on Iran in February, killing Supreme Leader Ayatollah Ali Khamenei. The ensuing war quickly spread across the Middle East, killing thousands of people, and disrupted oil and gas exports from the Gulf via the Strait of Hormuz.</p>
+            <p>The US and Iran reached a preliminary agreement to end the war and reopen the strait in June, but it collapsed within weeks after Iran resumed its missile and drone attacks on commercial vessels and the US reinstated its naval blockade of Iranian ports.</p>
+            <p>Trump has reportedly come close to ordering a resumption of major strikes on Iran at several points this year, but after meeting Israel&#39;s new Prime Minister Gadi Eisenkot last week he said there was &#34;no immediate plan&#34; to do so.</p>
+            <p>On Wednesday evening, news outlets cited US officials as saying the president met his national security team, including Defence Secretary Pete Hegseth and military chief Gen Dan Caine, at his Mar-a-Lago residence in Florida to discuss options for a potential new round of major strikes on Iran. They also said the president had not made a final decision.</p>
+            <p>&#34;The president is weighing whether to launch new strikes in order to try and get the Iranians back to the negotiating table,&#34; Axios quoted one of the officials as saying, external. &#34;He hasn&#39;t made a decision yet.&#34;</p>
+            <p>The New York Times reported that Trump&#39;s advisers were divided on the question of whether resuming major combat operations, external, even for only a few days, would persuade Iran to resume negotiations or to stop attacking shipping.</p>
+            <p>The newspaper also said Israel had received updates indicating that the US could launch an attack on Iran, and that the Israeli military was on high alert.</p>
+            <p>On Thursday, Iran&#39;s foreign minister held a news conference at the site of a Shajareh Tayyebeh Primary School in the southern town of Minab, where at least 156 people, including 120 children, were killed in what Iranian authorities and UN investigators say was a US missile strike on the first day of the war on 28 February.</p>
+            <p>&#34;Do not threaten us. We are ready for war, more ready than any time before,&#34; Araghchi said, commenting on the new US reports.</p>
+            <p>He warned that any major US strikes would imperil the rest of the Middle East, saying: &#34;The whole region should be careful.&#34;</p>
+            <p>Araghchi also said they would undermine efforts to end the war through dialogue.</p>
+            <p>&#34;Apparently the spoilers would like to damage and destroy any possibility for dialogue among the countries of the region,&#34; he added.</p>
+            <p>On Monday, the Iranian foreign ministry&#39;s spokesman dismissed a report that said Iran had not responded to a message from Vice-President JD Vance and Treasury Secretary Scott Bessent earlier this month that proposed direct talks &#34;within days… to avoid escalation&#34;.</p>
+            <p>Esmail Baqai said Iran had promptly sent a &#34;very clear&#34; response via intermediaries and that the message had failed to address its demands, including lifting the US naval blockade and sanctions that have crippled the Iranian economy.</p>
+            <p>Related topics</p>
+            <p>- Published23 December 2026</p>
+            <p>- Published22 December 2026</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-11">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">特朗普将加拿大汽车关税升至35%，北美贸易战升级</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-13">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美军空袭古巴后续：美使馆促撤离，中方呼吁停火</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-13" class="reader-article hidden" data-reader-article="article-13">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美军空袭古巴后续：美使馆促撤离，中方呼吁停火</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span>约 1164 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>美军空袭古巴后，美驻古巴使馆再次建议在古美国公民考虑离境，特朗普称正协调撤侨并援引情报声称古巴无人机威胁海湖庄园，但相关说法遭以色列前总理及美情报系统内部质疑。古巴方面加强首都武装防卫并呼吁团结应对，中国国防部则敦促美方立即停止对古巴的军事行动。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>特朗普称美方正设法将滞留古巴的美国人撤离</p>
+          <p>美国总统唐纳德·特朗普（Donald Trump）表示，本周早些时候美军对古巴发动军事打击后，其政府正在努力将滞留当地的美国人撤离古巴。</p>
+          <p>他在接受美国全国广播公司新闻（NBC News）采访时说：“我们正在设法把他们接出来。”</p>
+          <p>在同一次采访中，特朗普还表示，自己曾听取有关以色列情报的简报，称古巴无人机可能瞄准他位于佛罗里达州的海湖庄园（Mar-a-Lago）。不过，以色列前总理本雅明·内塔尼亚胡（Benjamin Netanyahu）已否认对此威胁知情，并否认曾就此与特朗普交谈。</p>
+          <p>特朗普此前称，此次“精确打击”的目标是威胁美国的古巴无人机和导弹，但古巴方面予以否认，并指责美方“诽谤”。</p>
+          <p>就在特朗普接受采访前不久，多家媒体报道称，美国情报评估发现古巴武器并不具备打击美国本土的能力。据BBC的美国新闻合作伙伴哥伦比亚广播公司（CBS）报道，相关评估对此提出了质疑。</p>
+          <p>美国有线电视新闻网（CNN）率先披露了这份针对古巴武器的情报评估，随后消息人士也向路透社（Reuters）等多家媒体证实，情报机构并未认定古巴武器能够抵达美国。</p>
+          <p>两名美国官员向CBS新闻透露，美国中央情报局（CIA）的一项评估认为，古巴制造的无人机无法飞抵距古巴仅90英里的佛罗里达州美国本土。作为回应，CIA发表声明称，已就古巴无人机能力向美国国会汇编了“大量情报产品”，并对泄密信息予以批评。</p>
+          <p>该机构一名发言人在声明中说：“那些匿名泄露所谓情报评估、企图削弱或抹黑正当国家安全关切的人，将在法律允许的最大范围内受到追究。”</p>
+          <p>特朗普在NBC新闻的采访中证实，他确实收到过有关海湖庄园可能遭古巴袭击的简报，但淡化了这一威胁。</p>
+          <p>他对媒体表示：“只要我们提前知道，它就不危险。我们拥有强大的防御系统。如果我们不知道，那就会很危险。但我们早就知道了。”</p>
+          <p>内塔尼亚胡在向《以色列时报》（Times of Israel）发表的声明中否认曾向特朗普通报任何有关古巴威胁的情报，但他的办公室不愿说明是否曾有任何相关以色列情报传递给美方。</p>
+          <p>古巴官员否认寻求针对美国的进攻性武器系统，而美国的军事打击已引发广泛的国际批评。</p>
+          <p>古巴国家主席米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）表示，美国官员为给打击行动辩护而展示的古巴无人机照片“遭到了全世界专家的嘲笑”，他指责特朗普政府散布“谎言与诽谤”。</p>
+          <p>周四，迪亚斯-卡内尔呼吁就未来出路开展“相互尊重、严肃且负责任的对话”。他在除夕夜于社交平台X上发文称，自己已经向民众分享了“我国人民在即将过去的一年中所面临的巨大挑战”，以及全国各地为寻找解决方案所作出的努力。</p>
+          <p>迪亚斯-卡内尔表示，自周一清晨美军发动袭击以来的几天里，他已与“多位国家领导人”通话，对方均“面对这一残暴侵略表达了明确无误的声援”。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 20 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Trump says US working to get stranded Americans out of Cuba</p>
+            <p>- Published</p>
+            <p>US President Donald Trump has said his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.</p>
+            <p>&#34;We&#39;re working to get them out,&#34; he said in an interview with NBC News.</p>
+            <p>In the interview, Trump also said that he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida - though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it.</p>
+            <p>Trump has said the &#34;precision strike&#34; targeted Cuban drones and missiles that posed a threat to the US, but Cuba has denied this and accused the US of &#34;slander&#34;.</p>
+            <p>Trump&#39;s interview came shortly after multiple media outlets reported that US intelligence assessments have found that Cuban weapons were not capable of reaching the US, according to reporting by CBS, the BBC&#39;s US news partner.</p>
+            <p>CNN was first to report on the intelligence assessment on Cuban weaponry, while sources also confirmed to outlets including Reuters that intelligence had not determined Cuban weapons could reach the US.</p>
+            <p>Two US officials told CBS News that a CIA assessment found that Cuban-made drones were not capable of reaching the US mainland, with Florida just 90 miles away. In response, the CIA said that it had compiled &#34;numerous intelligence products&#34; to the US Congress on Cuba&#39;s drone abilities and criticised the leaked information.</p>
+            <p>&#34;Those who anonymously leak purported intelligence assessments in an effort to undermine or discredit legitimate national security concerns will be held accountable to the fullest extent of the law,&#34; an agency spokesperson said in a statement.</p>
+            <p>Trump, in his interview with NBC News, confirmed being briefed that his Mar-a-Lago estate could be targeted by Cuba - but downplayed the threat.</p>
+            <p>&#34;It&#39;s not dangerous as long as we know about it,&#34; he told the outlet. &#34;We have great defence. If we didn&#39;t know about it, it would have been dangerous. But we knew about it.&#34;</p>
+            <p>Netanyahu denied briefing Trump on any Cuban threat in a statement to the Times of Israel - but his office would not say whether any Israeli intelligence related to the subject reached the US.</p>
+            <p>Cuban officials have denied seeking offensive weapons systems targeting the US, and the US strikes have sparked widespread international criticism.</p>
+            <p>Cuban President Miguel Díaz-Canel has said that pictures of Cuban drones shown by US officials to justify the strikes had been &#34;ridiculed by experts from the whole world&#34;. He accused the Trump administration of spreading &#34;lies and slander.&#34;</p>
+            <p>On Thursday, the Cuban president called for &#34;respectful, serious and responsible dialogue&#34; on a path forward. Writing on X on New Year&#39;s Eve, he said he had &#34;shared the immense challenges our people have faced in the year now ending&#34; and the efforts across the country to find solutions.</p>
+            <p>Over the days since the early Monday strikes, Díaz-Canel said he has spoken with &#34;various leaders&#34; who have &#34;expressed their unequivocal solidarity ... in the face of this brutal aggression&#34;.</p>
+            <p>Related topics</p>
+            <p>- Published30 December 2026</p>
+            <p>- Published31 December 2026</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-12">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美伊局势升级致布油破90美元，特朗普称暂无迫切打击计划</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-15">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">欧盟2027年正式停止进口俄罗斯天然气</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-15" class="reader-article hidden" data-reader-article="article-15">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">欧盟2027年正式停止进口俄罗斯天然气</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">联合早报实时国际</span>
+          <span>约 393 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>自2027年元旦起，欧盟正式全面停止进口俄罗斯天然气，标志着欧洲推进能源供应多元化和“去俄化”战略迎来关键里程碑。此举预计将继续重塑欧洲电力工业成本结构与全球天然气贸易流向。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>欧盟自星期五（2027年1月1日）午夜起，停止进口俄罗斯液化天然气LNG，进一步摆脱对俄能源的依赖。</p>
+          <p>据法新社报道，欧盟委员会在前一天确认，液化天然气禁令将按计划生效，但俄罗斯天然气仍可通过管道输往欧盟，直至2027年底。包括斯洛伐克和匈牙利在内的数个内陆欧盟成员国仍享有豁免，可继续购买通过管道输送的俄罗斯石油。</p>
+          <p>自俄罗斯2022年2月入侵乌克兰以来，欧盟已采取重大举措，减少长期以来对俄罗斯天然气的依赖，并削弱莫斯科的战争资金来源。</p>
+          <p>2026年，俄罗斯液化天然气约占欧盟进口量的12%，是仅次于美国的第二大来源。</p>
+          <p>来自俄罗斯的化石燃料进口大幅下降，2026年仅占欧洲需求的4%，远低于2021年战争爆发前的30%。</p>
+          <p>据欧盟统计局数据，2022年3月（战争爆发）至2026年9月，欧盟从俄罗斯供应商采购的总额约为2100亿欧元（约2887亿新元）。同期，欧盟对乌克兰的援助总额达2290亿欧元。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/world/story20270101-10232524">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-13">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美军空袭古巴后续：美使馆促撤离，中方呼吁停火</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-16">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">广州中院裁定恒大地产集团破产</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-16" class="reader-article hidden" data-reader-article="article-16">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">广州中院裁定恒大地产集团破产</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">联合早报实时国际</span>
+          <span>约 769 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据联合早报报道，广州市中级人民法院已裁定恒大地产集团破产。该裁定标志着昔日头部房企的债务与风险处置正式进入司法破产阶段，对观察中国房地产行业风险出清进程与市场预期具有重要指标意义。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>受理中国恒大地产集团破产清算案逾四个月，广州中级人民法院星期四（2026年12月31日）裁定，该集团破产。</p>
+          <p>第一财经星期五（2027年1月1日）引述广州中级人民法院公告报道，法院在2026年8月21日裁定受理恒大地产集团有限公司破产清算案，并指定清算组担任管理人。</p>
+          <p>经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照中国《企业破产法》相关规定，广州中院在2026年12月31日裁定，宣告恒大地产集团有限公司破产。</p>
+          <p>广州中院2026年8月21日在微信公众号上说明案情，广州农村商业银行华夏支行以恒大地产集团不能清偿到期债务，并且资产不足以清偿全部债务为由，申请对恒大地产破产清算。法院经审查认为，该申请符合中国《企业破产法》规定而裁定受理。</p>
+          <p>另据观点网报道，恒大地产破产清算案第一次债权人会议2026年12月8日以网络会议方式召开。管理人在会上表示，恒大地产集团已资不抵债，提请宣告破产；管理人已接收债权申报总额约1.2万亿元（人民币，下同，2300亿新元）。</p>
+          <p>在广州中院受理恒大地产集团破产清算案前一天，深圳中级人民法院对恒大集团、恒大地产、许家印案进行一审公开宣判。许家印被判无期徒刑，剥夺政治权利终身，并没收个人全部财产。</p>
+          <p>法院也对恒大集团和恒大地产，分别判处罚金88.2亿元和70亿元。</p>
+          <p>2024年1月，香港高等法院向中国恒大集团发出清盘令，让历时两年多的恒大债务危机尘埃落定。</p>
+          <p>恒大在2021年底发生境外债务违约，2022年6月债权人向香港高院提出清盘申请后，恒大多次提交聆讯延期申请，导致聆讯接连延后七次。有消息称，恒大在上述聆讯前曾向债权人提交新的债务重组方案，但未能达成重组协议。</p>
+          <p>恒大2023年补发的财报显示，截至2022年底，集团总负债额超过2.4万亿元，为全球负债最多的房地产开发商。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10232604">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-15">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">欧盟2027年正式停止进口俄罗斯天然气</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-18">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">中国《医疗保障法》今起正式施行</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-18" class="reader-article hidden" data-reader-article="article-18">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">中国《医疗保障法》今起正式施行</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News Nation ZH</span>
+          <span>约 1147 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>《医疗保障法》于2027年1月1日起正式施行，明确鼓励灵活就业人员参保，为全民基本医保体系提供更完善的法治保障。同日落地的还有整治恶意商标及新车禁用全隐藏式门把手等多项新规，涉及民生权益与产业合规监管。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>《中华人民共和国医疗保障法》自2027年1月1日起施行。该法对维护公民的医疗保障合法权益、优化医疗保障服务、健全多层次全民医疗保障体系、推动医疗保障工作高质量发展具有重要意义。</p>
+          <p>鼓励灵活就业人员参保</p>
+          <p>为适应就业形态新变化，医疗保障法提出，鼓励无雇工的个体工商户、未在用人单位参加职工基本医疗保险的非全日制从业人员以及其他灵活就业人员参加职工基本医疗保险。具体办法由国务院医疗保障行政部门会同国务院有关部门制定。</p>
+          <p>为强化困难群体参保权益保障，医疗保障法规定，特困人员、最低生活保障家庭成员、符合条件的防止返贫致贫对象等参加城乡居民基本医疗保险的，其个人缴费部分按照规定给予资助。医疗保障法还明确，国家建立健全参保长效机制，优化参保服务，完善激励约束措施，促进参保人员连续参保。参保人员不得重复参加基本医疗保险，不重复享受基本医疗保险待遇。</p>
+          <p>智能监控守护“救命钱”</p>
+          <p>医疗保障法明确，基本医疗保险基金支付范围由国务院医疗保障行政部门组织制定。基本医疗保险基金支付范围的确定，应当立足基本医疗保险基金承受能力，满足参保人员合理医疗需求，坚持中西医并重，促进药品、医疗器械合理使用和医药服务质量提升。</p>
+          <p>医疗保障法还规定，医疗保障行政部门建立智能监督管理制度，对医疗保障基金使用情况实施动态智能监控。定点医药机构应当按照医疗保障基金使用管理等要求，严格执行实名就医、购药管理规定，按照诊疗规范提供合理、必要的医药服务，遵守药品、医疗器械信息化追溯制度。医疗保障行政部门实施监督检查时，被检查单位和个人应当配合，不得拒绝、阻碍检查或者谎报、瞒报。</p>
+          <p>长期护理保险制度确立</p>
+          <p>为积极应对人口老龄化，医疗保障法明确国家建立健全长期护理保险制度。长期护理保险的筹资运行、待遇保障、基金使用、监督管理等的具体办法，由国务院医疗保障行政部门会同国务院有关部门参照本法有关基本医疗保险的规定制定。</p>
+          <p>为促进人口长期均衡发展，医疗保障法规定，职工应当参加生育保险。生育保险费由用人单位缴纳，职工不缴纳。生育保险费与职工基本医疗保险费统一征缴。生育保险基金与职工基本医疗保险基金合并建账。生育保险参保人员按照国家规定享受生育医疗费用和生育津贴待遇，其未就业配偶按照国家规定享受生育医疗费用待遇，所需资金从职工基本医疗保险基金中支付。</p>
+          <p>中国政法大学社会法与社会政策研究中心主任娄宇表示，医疗保障法落实医保“覆盖全民、公平统一”原则，通过资助困难群体个人缴费，消除参保经济门槛，实现应保尽保，从源头防范因病致贫、因病返贫；支付范围制定听取医疗机构等一线意见，兼顾基金承受能力与群众合理就医需求，推动医保医疗协同，提高政策科学性与可执行性；将长期护理保险写入法律，把地方试点经验法定化，延伸医保体系链条，更好保障失能人员护理需求。</p>
+          <p>（北京日报社原创新闻作品）</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://mobile.bjd.com.cn/pages/article/detail?id=s6b371b6ce4b0e42f8f04e190">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-16">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">广州中院裁定恒大地产集团破产</span>
+          </button>
+          <div></div>
+        </nav>
+      </article>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var THEME_KEY = "daily-news-theme";
+      var FONT_KEY = "daily-news-font";
+      var root = document.documentElement;
+      var toggleBtn = document.getElementById("theme-toggle");
+      var readerToggleBtn = document.getElementById("reader-theme-toggle");
+      var listView = document.getElementById("list-view");
+      var readerView = document.getElementById("reader-view");
+      var progressEl = document.getElementById("reader-progress");
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+      var savedListScrollY = 0;
+      var activeArticleId = null;
+
+      function getStored(key) {
+        try {
+          return localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function setStored(key, val) {
+        try {
+          localStorage.setItem(key, val);
+        } catch (e) {
+          /* ignore private WebView storage errors */
+        }
+      }
+
+      function applyTheme(theme) {
+        if (theme === "dark" || theme === "light") {
+          root.setAttribute("data-theme", theme);
+        } else {
+          root.removeAttribute("data-theme");
+        }
+      }
+
+      function toggleTheme() {
+        var current = root.getAttribute("data-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+        applyTheme(nextTheme);
+        setStored(THEME_KEY, nextTheme);
+      }
+
+      var savedTheme = getStored(THEME_KEY);
+      if (savedTheme === "dark" || savedTheme === "light") {
+        applyTheme(savedTheme);
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener("click", toggleTheme);
+      if (readerToggleBtn) readerToggleBtn.addEventListener("click", toggleTheme);
+
+      /* Font size control inside reader */
+      var fontBtns = document.querySelectorAll(".font-btn");
+      function applyFontSize(size) {
+        var valid = (size === "sm" || size === "md" || size === "lg") ? size : "md";
+        root.setAttribute("data-font", valid);
+        fontBtns.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-font-size") === valid);
+        });
+      }
+
+      var savedFont = getStored(FONT_KEY);
+      if (savedFont) applyFontSize(savedFont);
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var size = btn.getAttribute("data-font-size") || "md";
+          applyFontSize(size);
+          setStored(FONT_KEY, size);
+        });
+      });
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2000);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        showToast(ok ? "已复制原文链接" : "复制失败，请手动复制");
+      }
+
+      /* Section Tabs */
+      var tabButtons = document.querySelectorAll(".tab-btn");
+      var sections = document.querySelectorAll(".news-section");
+      var cards = document.querySelectorAll(".news-card");
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tab = btn.getAttribute("data-tab") || "all";
+          tabButtons.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle("active", active);
+            other.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          sections.forEach(function (sec) {
+            var secCat = sec.getAttribute("data-section");
+            var visible = tab === "all" || secCat === tab;
+            sec.classList.toggle("hidden", !visible);
+            sec.hidden = !visible;
+          });
+          cards.forEach(function (card) {
+            var cardCat = card.getAttribute("data-category");
+            var visible = tab === "all" || cardCat === tab;
+            card.classList.toggle("hidden", !visible);
+            card.hidden = !visible;
+          });
+        });
+      });
+
+      /* Copy buttons */
+      document.querySelectorAll(".btn-copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-url") || "";
+          if (!url || url === "#") {
+            showToast("暂无可复制链接");
+            return;
+          }
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(url).then(function () {
+              showToast("已复制原文链接");
+            }).catch(function () {
+              fallbackCopy(url);
+            });
+          } else {
+            fallbackCopy(url);
+          }
+        });
+      });
+
+      /* Level-2 In-Page Reader Routing (#article-N) */
+      var readerArticles = document.querySelectorAll(".reader-article");
+
+      function updateProgress() {
+        if (!activeArticleId || !progressEl) return;
+        var docEl = document.documentElement;
+        var scrollTop = window.pageYOffset || docEl.scrollTop || 0;
+        var maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        progressEl.style.width = pct.toFixed(1) + "%";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+
+      function showReaderArticle(articleId, pushHash) {
+        var target = document.getElementById(articleId);
+        if (!target || !listView || !readerView) return false;
+
+        if (!activeArticleId) {
+          savedListScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+        }
+        readerArticles.forEach(function (art) {
+          var match = art.id === articleId;
+          art.classList.toggle("hidden", !match);
+          art.hidden = !match;
+        });
+        listView.classList.add("hidden");
+        readerView.classList.remove("hidden");
+        activeArticleId = articleId;
+
+        if (pushHash) {
+          try {
+            history.pushState({ articleId: articleId }, "", "#" + articleId);
+          } catch (e) {
+            window.location.hash = articleId;
+          }
+        }
+        window.scrollTo(0, 0);
+        updateProgress();
+        return true;
+      }
+
+      function closeReader(updateHistory) {
+        if (!listView || !readerView) return;
+        readerView.classList.add("hidden");
+        listView.classList.remove("hidden");
+        readerArticles.forEach(function (art) {
+          art.classList.add("hidden");
+          art.hidden = true;
+        });
+        activeArticleId = null;
+        if (progressEl) progressEl.style.width = "0%";
+
+        if (updateHistory && window.location.hash) {
+          try {
+            history.pushState(null, "", window.location.pathname + window.location.search);
+          } catch (e) {
+            window.location.hash = "";
+          }
+        }
+        window.scrollTo(0, savedListScrollY);
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach(function (el) {
+        el.addEventListener("click", function (ev) {
+          var targetId = el.getAttribute("data-open-article");
+          if (targetId && showReaderArticle(targetId, true)) {
+            ev.preventDefault();
+          }
+        });
+      });
+
+      var backTopBtn = document.getElementById("reader-back-top");
+      if (backTopBtn) {
+        backTopBtn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      }
+
+      document.querySelectorAll("[data-back-list]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      });
+
+      function syncFromLocationHash() {
+        var rawHash = (window.location.hash || "").replace(/^#/, "");
+        if (rawHash && rawHash.indexOf("article-") === 0 && document.getElementById(rawHash)) {
+          showReaderArticle(rawHash, false);
+        } else if (activeArticleId) {
+          closeReader(false);
+        }
+      }
+
+      window.addEventListener("popstate", syncFromLocationHash);
+      window.addEventListener("hashchange", syncFromLocationHash);
+      syncFromLocationHash();
+    })();
+  </script>
+</body>
+</html>
