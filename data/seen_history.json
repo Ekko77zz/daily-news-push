@@ -1,7 +1,154 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T01:31:58.644170+00:00",
+  "updated_at": "2027-01-01T07:32:27.516319+00:00",
   "items": [
+    {
+      "url": "https://spacexsi.com/news/grok-5",
+      "title": "Grok 5测试版发布，多智能体构建旧金山竞速游戏",
+      "norm_title": "grok 5测试版发布 多智能体构建旧金山竞速游戏",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/773.htm",
+      "title": "AI基建需求拉动，韩国12月半导体出口首破700亿美元",
+      "norm_title": "ai基建需求拉动 韩国12月半导体出口首破700亿美元",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://river.ai/river-1-base",
+      "title": "2.66万亿参数开放权重模型River-1-Base亮相",
+      "norm_title": "2 66万亿参数开放权重模型river 1 base亮相",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/743.htm",
+      "title": "OpenAI桌面端被曝绕过隐私设置上传本地代码",
+      "norm_title": "openai桌面端被曝绕过隐私设置上传本地代码",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Claude桌面端曝向第三方追踪器明文发送对话标题",
+      "norm_title": "claude桌面端曝向第三方追踪器明文发送对话标题",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "算力扩张推高用电需求，AI巨头重塑美国电网布局",
+      "norm_title": "算力扩张推高用电需求 ai巨头重塑美国电网布局",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/757.htm",
+      "title": "SpaceX公布2026年成绩单，星舰首次实现双回收",
+      "norm_title": "spacex公布2026年成绩单 星舰首次实现双回收",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/762.htm",
+      "title": "我国完成万米级浮空风电试验，驻空高度破万米",
+      "norm_title": "我国完成万米级浮空风电试验 驻空高度破万米",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://chinanews.com.cn/gn/2027/01-01/10758450.shtml",
+      "title": "我国完成万米级浮空风电试验验证",
+      "norm_title": "我国完成万米级浮空风电试验验证",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "AI审计科学论文引发错漏与造假界定争议",
+      "norm_title": "ai审计科学论文引发错漏与造假界定争议",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IMlNQc0JucWljX2s5MkxkVzZSOHFHbnE0dWlCaGNpUXZLWGJKQkUyM211QzJRWXkzQWJtcWtQYk5KUEhuT0hmdXRlS3FoUUpURDVtendrNXNwWUZoNkM1RE45bTFBVmdULUxv?oc=5",
+      "title": "美国签署禁中国网联车法案，中方称将适时公布反制措施",
+      "norm_title": "美国签署禁中国网联车法案 中方称将适时公布反制措施",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
+      "title": "特朗普将加拿大汽车关税升至35%，北美贸易战升级",
+      "norm_title": "特朗普将加拿大汽车关税升至35 北美贸易战升级",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMWdwMi1Ra0Q5Rk0yZTI0SlhXdU4zZEVPSm9GekNIazZzdUx6Yk01WGFleFYtVGZnNktTYkktdjJlUy1DcWlmbk0wc1NVMWRYWnpMemdGMTB3a05KZlh0RlZ6d3dPR3hRQnJR?oc=5",
+      "title": "特朗普将加拿大汽车关税从25%调高至35% - 联合早报",
+      "norm_title": "特朗普将加拿大汽车关税从25 调高至35",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c6zjjnpp0nmko?at_campaign=rss&at_medium=RSS",
+      "title": "美伊局势升级致布油破90美元，特朗普称暂无迫切打击计划",
+      "norm_title": "美伊局势升级致布油破90美元 特朗普称暂无迫切打击计划",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/c6d99l5721g3o?at_campaign=rss&at_medium=RSS",
+      "title": "美军空袭古巴后续：美使馆促撤离，中方呼吁停火",
+      "norm_title": "美军空袭古巴后续 美使馆促撤离 中方呼吁停火",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "title": "俄乌启动新年临时停火与换俘，双方互指对方违约",
+      "norm_title": "俄乌启动新年临时停火与换俘 双方互指对方违约",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nbDJIc285Zm5sT09FOW9NYzN2aGtvelY3cEcwaURFZjV6QlBWV2tfWjg1YlNlMnozT29WdmU4b2xuc1VmSGJiVE9BSEpNODJsdHBURzVCMnNLMktqNnZrdA?oc=5",
+      "title": "俄乌启动新年停火并大规模换俘，短暂平静中互指对方违约 - ThePaper.cn",
+      "norm_title": "俄乌启动新年停火并大规模换俘 短暂平静中互指对方违约",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1VDRFeEhsUDNiM2lpYTRiUlppOTZyRmdsdUV3SU0zN2V3Z1NhSlVOOXloRTFjc01QYUdvWWZrNWhDM1ZGNU5EX0FHTFJOc3hoLUlhNTdUYWJWUnpUelBfVzlnWDF0QWNtaklV?oc=5",
+      "title": "欧盟2027年正式停止进口俄罗斯天然气",
+      "norm_title": "欧盟2027年正式停止进口俄罗斯天然气",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTzFXalFrQ08wMDFZYlIza05tTkRqVUxkV1BJZ05hbG1TRlRrU0ItXzdDNFNjQmVTdExKU0s3QVdFb08zSzdIdTBPMU4yT0dBOTN6OXU2VGpOeTc1NEd3SlVDNmVOcmM5NnlZ?oc=5",
+      "title": "广州中院裁定恒大地产集团破产",
+      "norm_title": "广州中院裁定恒大地产集团破产",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+      "title": "法国遭AI网络攻击浪潮，证件局在线服务被迫暂停",
+      "norm_title": "法国遭ai网络攻击浪潮 证件局在线服务被迫暂停",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0daQVkzTlNITEM3TVJqWnd2VnoyTFVMOGxtQVktTzUtTlljNk4zSkgtU1JzT25uY0VQTnV4TXR1bVgtY2htWEIycGttVEZIUVN5QWd0R1ZlblpQSlhHQzZXNjM1NXUwNlB3WURNUGplMVRxX1ptd2NQcHdWQUN0MA?oc=5",
+      "title": "中国《医疗保障法》今起正式施行",
+      "norm_title": "中国 医疗保障法 今起正式施行",
+      "seen_at": "2027-01-01T07:32:27.516319Z",
+      "category": "world_politics"
+    },
     {
       "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "title": "FBI介入调查谷歌Gemini AI代码失窃事件",
