@@ -1,0 +1,2291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>每日早报 · 2027-01-02</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+      --reader-font-size: 1.05rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0c1017;
+        --bg-glass: rgba(12, 16, 23, 0.86);
+        --surface: #141a24;
+        --surface-soft: #18202c;
+        --surface-muted: #1e2736;
+        --text: #eef2f6;
+        --text-body: #d5dde7;
+        --text-secondary: #94a0b2;
+        --text-muted: #697588;
+        --border: #232d3f;
+        --border-strong: #303d54;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.15);
+        --accent-strong: #93c5fd;
+        --accent-border: rgba(96, 165, 250, 0.32);
+        --world-accent: #34d399;
+        --world-soft: rgba(16, 185, 129, 0.14);
+        --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+        --highlight-border: #293a5a;
+        --badge-bg: #1e2736;
+        --badge-text: #c6d0df;
+        --btn-bg: #1a2230;
+        --btn-hover: #253043;
+        --toast-bg: rgba(241, 245, 249, 0.95);
+        --toast-text: #0f172a;
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0c1017;
+      --bg-glass: rgba(12, 16, 23, 0.86);
+      --surface: #141a24;
+      --surface-soft: #18202c;
+      --surface-muted: #1e2736;
+      --text: #eef2f6;
+      --text-body: #d5dde7;
+      --text-secondary: #94a0b2;
+      --text-muted: #697588;
+      --border: #232d3f;
+      --border-strong: #303d54;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.15);
+      --accent-strong: #93c5fd;
+      --accent-border: rgba(96, 165, 250, 0.32);
+      --world-accent: #34d399;
+      --world-soft: rgba(16, 185, 129, 0.14);
+      --highlight-bg: linear-gradient(145deg, #151d2a 0%, #172033 100%);
+      --highlight-border: #293a5a;
+      --badge-bg: #1e2736;
+      --badge-text: #c6d0df;
+      --btn-bg: #1a2230;
+      --btn-hover: #253043;
+      --toast-bg: rgba(241, 245, 249, 0.95);
+      --toast-text: #0f172a;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f6f5f0;
+      --bg-glass: rgba(246, 245, 240, 0.86);
+      --surface: #ffffff;
+      --surface-soft: #faf9f5;
+      --surface-muted: #edece6;
+      --text: #17191c;
+      --text-body: #2c313a;
+      --text-secondary: #5c6370;
+      --text-muted: #868e9c;
+      --border: #e5e2d9;
+      --border-strong: #d5d1c5;
+      --accent: #1d4ed8;
+      --accent-soft: #eef4ff;
+      --accent-strong: #1e3a8a;
+      --accent-border: #c7d9fe;
+      --world-accent: #0f766e;
+      --world-soft: #ecfdf5;
+      --highlight-bg: linear-gradient(145deg, #ffffff 0%, #f3f6ff 100%);
+      --highlight-border: #d4e0fc;
+      --badge-bg: #f1f3f7;
+      --badge-text: #3b4252;
+      --btn-bg: #f8f7f3;
+      --btn-hover: #ebe9e1;
+      --toast-bg: rgba(23, 25, 28, 0.92);
+      --toast-text: #f8fafc;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow: 0 6px 22px rgba(15, 23, 42, 0.055);
+    }
+
+    :root[data-font="sm"] { --reader-font-size: 0.98rem; }
+    :root[data-font="md"] { --reader-font-size: 1.06rem; }
+    :root[data-font="lg"] { --reader-font-size: 1.16rem; }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 18px 15px 56px;
+    }
+
+    /* Masthead */
+    .page-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 2px 18px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .meta-row {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-dot {
+      color: var(--text-muted);
+    }
+
+    .theme-toggle {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--surface-muted);
+    }
+
+    /* 30s Highlights Bento Card */
+    .highlight-card {
+      position: relative;
+      background: var(--highlight-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .highlight-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+    }
+
+    .highlight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .highlight-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.01em;
+    }
+
+    .highlight-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .highlight-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text-body);
+    }
+
+    .hl-num {
+      flex-shrink: 0;
+      margin-top: 3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Sticky Frosted Tab Bar */
+    .tab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+      padding: 10px 4px;
+      margin: 0 -4px 18px;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Sections & Editorial News Cards */
+    .news-section {
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      margin: 10px 2px 14px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      letter-spacing: -0.01em;
+    }
+
+    .section-heading-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-pill {
+      width: 4px;
+      height: 16px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    .news-section[data-section="world_politics"] .section-pill {
+      background: var(--world-accent);
+    }
+
+    .section-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px 17px 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .news-card.has-full:hover {
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .source-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 2px;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .full-badge {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+
+    .news-card h3 {
+      margin: 0 0 9px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.48;
+      letter-spacing: -0.005em;
+      color: var(--text);
+    }
+
+    .card-title-link {
+      color: inherit;
+      text-decoration: none;
+      display: block;
+    }
+
+    .card-title-link:hover {
+      color: var(--accent);
+    }
+
+    .news-summary {
+      margin: 0;
+      font-size: 0.945rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .card-actions.compact {
+      justify-content: flex-end;
+    }
+
+    .btn-read,
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.83rem;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-read {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--accent-border);
+    }
+
+    .btn-read:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-read-meta {
+      font-weight: 500;
+      opacity: 0.82;
+      font-size: 0.77rem;
+    }
+
+    .btn-copy {
+      background: var(--btn-bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .btn-copy:hover {
+      background: var(--btn-hover);
+      color: var(--text);
+    }
+
+    /* Level-2 In-Page Full-Screen Reader View */
+    .reader-view {
+      min-height: 100vh;
+      background: var(--bg);
+    }
+
+    .reader-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 60;
+    }
+
+    .reader-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+      transition: width 0.08s linear;
+    }
+
+    .reader-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: var(--bg-glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reader-topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.84rem;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-back:hover {
+      background: var(--surface-muted);
+    }
+
+    .reader-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .font-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .font-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border-color: var(--accent-border);
+    }
+
+    .reader-container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    .reader-article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .reader-cat-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .reader-cat-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .reader-cat-pill.world {
+      background: var(--world-soft);
+      color: var(--world-accent);
+    }
+
+    .reader-trans-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+    }
+
+    .reader-title {
+      margin: 0 0 14px;
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .reader-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .reader-lead {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 15px;
+      margin-bottom: 22px;
+    }
+
+    .reader-lead-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-strong);
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .reader-lead p {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .reader-body p {
+      margin: 0 0 1.15em;
+      font-size: var(--reader-font-size);
+      line-height: 1.9;
+      color: var(--text-body);
+      letter-spacing: 0.01em;
+      text-align: justify;
+    }
+
+    .reader-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .orig-drawer {
+      margin-top: 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .orig-drawer summary {
+      padding: 11px 15px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .orig-drawer-body {
+      padding: 4px 15px 15px;
+      border-top: 1px solid var(--border);
+    }
+
+    .orig-drawer-body p {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, sans-serif;
+    }
+
+    .reader-footer-actions {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reader-nav-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .reader-nav-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+
+    .reader-nav-btn.next {
+      text-align: right;
+    }
+
+    .reader-nav-btn:hover {
+      border-color: var(--accent-border);
+    }
+
+    .reader-nav-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .reader-nav-title {
+      font-size: 0.86rem;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .page-footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--toast-bg);
+      color: var(--toast-text);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
+      box-shadow: var(--shadow);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 28px 22px 64px;
+      }
+      .site-title {
+        font-size: 1.82rem;
+      }
+      .news-card {
+        padding: 20px 22px 17px;
+      }
+      .reader-article {
+        padding: 32px 34px 34px;
+      }
+      .reader-title {
+        font-size: 1.62rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Primary Morning Briefing List View -->
+  <main id="list-view" class="container">
+    <header class="page-header">
+      <div>
+        <div class="eyebrow">DAILY BRIEFING · 晨读早报</div>
+        <h1 class="site-title">每日早报</h1>
+        <div class="meta-row">
+          <span>2027年1月2日 · 周六</span>
+          <span class="meta-dot">·</span>
+          <span>共 17 条精选</span>
+          <span class="meta-dot">·</span>
+          <span>约 4 分钟</span>
+          <span class="meta-dot">·</span>
+          <span>12 篇含全文详读</span>
+        </div>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓 主题</button>
+    </header>
+
+    <section class="highlight-card" aria-label="30秒核心导读">
+      <div class="highlight-header">
+        <h2 class="highlight-title">⚡ 30 秒今日核心导读</h2>
+        <span class="highlight-tag">速览要点</span>
+      </div>
+      <ul class="highlight-list">
+        <li>
+          <span class="hl-num">01</span>
+          <span>美以重启对伊朗大规模联合军事打击并击中福尔多核设施，伊朗多名高层身亡，中东战事急剧升级并引发外交与航空外溢。</span>
+        </li>
+        <li>
+          <span class="hl-num">02</span>
+          <span>霍尔木兹海峡航运受阻推升国际油价飙升，美国将中东七国旅行警告升至最高级，国会民主党人就接连动武酝酿弹劾特朗普。</span>
+        </li>
+        <li>
+          <span class="hl-num">03</span>
+          <span>美国纽约州AI安全法等多州科技监管新规2027年开年正式生效，前沿模型开发者面临更严格的架构公开与合规评估义务。</span>
+        </li>
+        <li>
+          <span class="hl-num">04</span>
+          <span>Anthropic与AI录音厂商Plaud接连曝出数据外传与云端泄露事件，AI服务商数据治理与用户隐私风险集中凸显。</span>
+        </li>
+        <li>
+          <span class="hl-num">05</span>
+          <span>马斯克与杨立昆罕见达成共识，认为大语言模型无法实时控制机器人，具身智能研发聚焦低延迟专用模型与世界模型路线。</span>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="板块筛选">
+      <button type="button" class="tab-btn active" data-tab="all" role="tab" aria-selected="true">全部 (17)</button>
+      <button type="button" class="tab-btn" data-tab="ai_tech" role="tab" aria-selected="false">AI 与科技 (8)</button>
+      <button type="button" class="tab-btn" data-tab="world_politics" role="tab" aria-selected="false">国内外要闻 (9)</button>
+    </nav>
+
+    <section class="news-section" data-section="ai_tech">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🤖 AI 与科技</span>
+        <span class="section-count">8 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">01</span>
+            <span class="source-badge">IT之家</span>
+            <span class="source-badge">机器之心</span>
+            <span class="source-badge">36氪</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-1" data-open-article="article-1">马斯克与杨立昆达成共识：大语言模型无法实时控制机器人</a>
+        </h3>
+        <p class="news-summary">特斯拉CEO马斯克与图灵奖得主杨立昆在讨论第三代Optimus演示时罕见达成一致，认为没有任何大语言模型能够将功耗与延迟压低至实时控制机器人的水平。马斯克透露Optimus当前动作周期约55毫秒、视觉处理延迟约110毫秒，最终执行视觉到动作转换的是规模极小的专用模型。这一表态进一步印证具身智能正从硬套语言模型转向低延迟控制与物理世界预测架构。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-1" data-open-article="article-1">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/945.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">02</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">36氪</span>
+          </div>
+        </div>
+        <h3>
+          美国纽约州AI安全法等多州科技监管新规正式生效
+        </h3>
+        <p class="news-summary">随着2027年到来，美国多个州的AI与社交媒体监管新规正式落地，其中纽约州AI安全法要求前沿模型开发者公开安全架构并定期开展安全评估。相关州级法规还涵盖限制面向未成年人的算法推荐、约束未披露的AI深度伪造以及应对AI算力带来的能源成本压力。这标志着美国州级AI治理迈入强制合规执行期，头部模型企业的透明度成本将明显上升。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">03</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">量子位</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-3" data-open-article="article-3">Anthropic承认两年多来向第三方平台传输Claude聊天标题与位置数据</a>
+        </h3>
+        <p class="news-summary">Anthropic公开承认，过去两年多里公司“无意中”将Claude用户的聊天标题和位置信息发送给了第三方反欺诈平台Sift，并表示对方并不需要全部此类数据、公司本不应进行传输。在学术界近期频频披露AI追踪器与隐私隐患的背景下，该事件进一步削弱了开发者与企业客户对闭源模型厂商数据边界管控的信任。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-3" data-open-article="article-3">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">04</span>
+            <span class="source-badge">The Verge</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+        </div>
+        <h3>
+          AI录音厂商Plaud确认云存储遭未授权访问，部分录音及摘要泄露
+        </h3>
+        <p class="news-summary">独立AI录音硬件厂商Plaud于2026年12月31日确认，其AWS云存储的局部区域曾遭黑客未授权访问，导致部分用户的录音、转写文本和AI摘要被访问，受影响人数暂未公布。Plaud称漏洞已修复且尚无数据滥用证据，将向受影响工作区补偿90天会员。该事件暴露了AI随身硬件在云端存储与转录环节的安全短板。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">05</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-5" data-open-article="article-5">苹果拟为Apple Music引入AI歌单功能，测试版调用Gemini 3 Flash</a>
+        </h3>
+        <p class="news-summary">iOS 27固件代码显示，苹果计划将Apple Music的「新发现」页面改版为「Actually New」，并加入根据用户偏好一键生成约50首歌曲个性化歌单的AI功能。值得注意的是，当前测试版本在后台调用的是谷歌Gemini 3 Flash模型，正式版是否切换为自研模型尚不确定，反映出苹果在消费端AI应用中延续务实的外部合作思路。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-5" data-open-article="article-5">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/943.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">06</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-6" data-open-article="article-6">日立、索尼等11家日本企业联手学界补强芯片设计人才短板</a>
+        </h3>
+        <p class="news-summary">据日经亚洲报道，日立、索尼半导体解决方案、爱德万测试等11家企业将加入东京科学大学牵头的半导体创新与共创平台（SiCA），自今年4月起面向高校学生和企业员工开设芯片设计课程与实训，目标在十年内培养超6600名人才。此前日本政府重点押注晶圆制造产能建设，此次产官学联动旨在系统补齐本土半导体设计环节的长期短板。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-6" data-open-article="article-6">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/939.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">07</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-7" data-open-article="article-7">印度首富阿达尼宣布进军AI模型与算力服务，延伸千亿美元基建布局</a>
+        </h3>
+        <p class="news-summary">印度阿达尼集团董事长高塔姆·阿达尼公布了涵盖AI、储能、核电等领域的五项跨世代战略押注，宣布将在既定1000亿美元绿电数据中心（规划2035年前建成5GW容量）投资基础上，进一步对外提供AI模型与算力服务。依托低成本能源与本土工业资源，传统基建巨头正加速向全球AI算力与模型服务层纵向扩张。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-7" data-open-article="article-7">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/935.htm">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="ai_tech">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">08</span>
+            <span class="source-badge">量子位</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-8" data-open-article="article-8">蚂蚁开源全双工语音模型LLaDA3.0-Live，采用扩散与自回归双轨架构</a>
+        </h3>
+        <p class="news-summary">蚂蚁集团正式开源全双工语音AI模型LLaDA3.0-Live，通过扩散与自回归双轨并行架构推进语音交互向实时全双工形态演进。该开源发布为行业提供了新的低延迟语音交互技术方案，有望加速多模态AI助手在自然对话场景的落地。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-8" data-open-article="article-8">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2027/01/520456.html">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="news-section" data-section="world_politics">
+      <h2 class="section-heading">
+        <span class="section-heading-left"><span class="section-pill"></span>🌍 国内外要闻</span>
+        <span class="section-count">9 篇</span>
+      </h2>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">09</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">澎湃新闻聚合</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-9" data-open-article="article-9">美以重启对伊朗大规模联合打击，动用“炸弹之母”并击中福尔多核设施</a>
+        </h3>
+        <p class="news-summary">美国与以色列自周五夜间起对伊朗发动新一轮大规模导弹与无人机联合打击，美方称动用了威力最大的非核武器“炸弹之母”，伊朗原子能组织证实福尔多核设施遭袭，德黑兰随后关闭领空并发射导弹反击。伊朗总统佩泽希齐扬誓言对侵略者予以有力回击，中东局势骤然滑向新一轮全面冲突。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-9" data-open-article="article-9">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">10</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">澎湃新闻聚合</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+        </div>
+        <h3>
+          美以空袭致伊朗多名高层身亡，以方称正评估最高领袖遇袭状况
+        </h3>
+        <p class="news-summary">据多方消息证实，伊朗最高国家安全委员会副秘书阿里·巴盖里以及伊斯兰革命领袖高级顾问赛义德·贾利利在美以空袭中身亡。与此同时，以色列方面评估认为伊朗最高领袖穆杰塔巴·哈梅内伊或已遇袭身亡，但目前尚无法独立确认，伊朗官方媒体则呼吁民众勿打听官员下落并强调国家治理不受干扰。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://news.southcn.com/node_bd3d21235a/4867fd159b.shtml">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">11</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+        </div>
+        <h3>
+          霍尔木兹海峡航运受阻，油轮遇袭风险推升国际油价飙升
+        </h3>
+        <p class="news-summary">伊朗伊斯兰革命卫队宣布禁止油轮停靠海湾和阿曼湾港口，并警告将直接打击违规油轮及其装载点，霍尔木兹海峡附近接连传出油轮爆炸起火消息。分析人士警告新一轮冲突将显著抬高国际油价，暗盘市场布伦特原油涨超6%、纽约原油涨超8%，全球能源供应链面临严峻考验。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.politico.com/news/2027/01/01/trump-iran-attacks-oil-prices-higher-01147270">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">12</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">澎湃新闻聚合</span>
+            <span class="source-badge">中国新闻网要闻</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-12" data-open-article="article-12">战火波及中东航空与外交安全，美国上调七国旅行警告至最高级</a>
+        </h3>
+        <p class="news-summary">受美以对伊打击及拦截导弹碎片落入阿联酋境内影响，阿联酋一度部分关闭领空，迪拜机场多架航班延误或取消，阿联酋航空随后称已恢复办理值机。美国务院连夜将巴林、约旦、科威特、阿曼、卡塔尔、沙特及阿联酋七国旅行建议升至最高级并要求外交人员“就地避难”，英国撤离驻伊使馆人员，美驻伊拉克使馆亦遭无人机袭击，中国驻伊朗及阿联酋使领馆已发布安全提醒。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-12" data-open-article="article-12">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 2 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://news.cnr.cn/sq/20270102/t20270102_527922871.shtml">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">13</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+            <span class="source-badge">Google News World ZH</span>
+            <span class="source-badge">联合早报实时国际</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-13" data-open-article="article-13">美接连对古巴与伊朗动武，国会民主党人酝酿弹劾特朗普</a>
+        </h3>
+        <p class="news-summary">在民主党即将掌控国会前夕，特朗普政府接连在古巴和伊朗发动重大军事行动，引发华盛顿激烈宪政冲突。美国国会多名民主党议员表示将提交弹劾条款，参议院民主党领袖亦宣称将动用一切宪法手段叫停对伊战争，而白宫方面与分析人士称总统或视重启伊朗战事为“最后一击”。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-13" data-open-article="article-13">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 3 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">14</span>
+            <span class="source-badge">BBC World</span>
+            <span class="source-badge">Google News World EN</span>
+          </div>
+          <span class="full-badge">译文全文</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-14" data-open-article="article-14">以色列空袭加沙致至少20名巴勒斯坦人死亡</a>
+        </h3>
+        <p class="news-summary">据加沙医疗人员和目击者称，以色列发动的空袭造成至少20名巴勒斯坦人死亡，包括至少两名儿童，创下以色列总理艾森科特上任以来单日较高伤亡记录。艾森科特此前誓言彻底终结哈马斯统治，加沙地带近期几乎每日均遭遇军事打击，中东多线冲突风险持续叠加。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-14" data-open-article="article-14">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 4 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">15</span>
+            <span class="source-badge">Google News World EN</span>
+          </div>
+        </div>
+        <h3>
+          英国正式实施“无烟一代”禁令，成欧洲首个终身禁售香烟国家
+        </h3>
+        <p class="news-summary">英国旨在打造“无烟一代”的里程碑式控烟法案正式生效，自今年起年满18岁的群体将终身被禁止购买香烟，使英国成为欧洲首个实施代际烟草销售禁令的国家。该政策将长期重塑公共卫生支出结构与烟草行业市场预期，并为其他国家推进类似控烟立法提供样本。</p>
+        <div class="card-actions compact">
+          <button type="button" class="btn-copy" data-copy-url="https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">16</span>
+            <span class="source-badge">联合早报实时国际</span>
+            <span class="source-badge">IT之家</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-16" data-open-article="article-16">比亚迪2026年全球销量破460万辆夺冠，增速放缓至0.07%创六年新低</a>
+        </h3>
+        <p class="news-summary">比亚迪公布2026年全年销量达460.58万辆，蝉联中国车市及全球新能源车销量冠军，其中海外年销量首次突破180万辆、同比增长76.5%，董事长王传福新年向全国经销商派发近10亿元红包。不过受高基数及国内市场竞争白热化影响，其全球总销量同比仅微增0.07%，增幅创下六年来新低，凸显新能源车企出海已成核心增长引擎。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-16" data-open-article="article-16">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 1 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10235191">复制原文链接</button>
+        </div>
+      </article>
+      <article class="news-card has-full" data-category="world_politics">
+        <div class="card-top">
+          <div class="source-list">
+            <span class="card-index">17</span>
+            <span class="source-badge">Google News Nation ZH</span>
+          </div>
+          <span class="full-badge">全文可读</span>
+        </div>
+        <h3>
+          <a class="card-title-link" href="#article-17" data-open-article="article-17">我国第四次全国农业普查现场登记全面展开</a>
+        </h3>
+        <p class="news-summary">第四次全国农业普查现场入户登记工作正式全面启动，全国超300万名普查人员进村开展调查摸底。作为摸清“三农”家底、衔接粮食安全与乡村振兴宏观决策的基础性国情国力调查，此次普查结果将为后续农业补贴、产业规划和农村基础设施建设提供关键数据支撑。</p>
+        <div class="card-actions">
+          <a class="btn-read" href="#article-17" data-open-article="article-17">
+            <span>阅读全文</span>
+            <span class="btn-read-meta">· 约 7 分钟</span>
+          </a>
+          <button type="button" class="btn-copy" data-copy-url="http://xm.fjsen.com/2027-01/02/content_32309382.htm">复制原文链接</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <div>生成时间：2027-01-02T15:00:33.620761+08:00</div>
+    </footer>
+  </main>
+
+  <!-- Level-2 Full-Screen Article Reader View -->
+  <section id="reader-view" class="reader-view hidden" aria-label="新闻全文阅读">
+    <div class="reader-progress-track"><div id="reader-progress" class="reader-progress-bar"></div></div>
+    <header class="reader-topbar">
+      <div class="reader-topbar-inner">
+        <button type="button" id="reader-back-top" class="btn-back">← 返回早报</button>
+        <div class="reader-controls">
+          <button type="button" class="font-btn" data-font-size="sm" aria-label="小字号">A-</button>
+          <button type="button" class="font-btn active" data-font-size="md" aria-label="标准字号">A</button>
+          <button type="button" class="font-btn" data-font-size="lg" aria-label="大字号">A+</button>
+          <button type="button" id="reader-theme-toggle" class="theme-toggle" aria-label="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="reader-container">
+      <article id="article-1" class="reader-article hidden" data-reader-article="article-1">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">马斯克与杨立昆达成共识：大语言模型无法实时控制机器人</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span class="source-badge">机器之心</span>
+          <span class="source-badge">36氪</span>
+          <span>约 1202 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>特斯拉CEO马斯克与图灵奖得主杨立昆在讨论第三代Optimus演示时罕见达成一致，认为没有任何大语言模型能够将功耗与延迟压低至实时控制机器人的水平。马斯克透露Optimus当前动作周期约55毫秒、视觉处理延迟约110毫秒，最终执行视觉到动作转换的是规模极小的专用模型。这一表态进一步印证具身智能正从硬套语言模型转向低延迟控制与物理世界预测架构。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识：没有任何 AI 大模型能实时控制机器人。</p>
+          <p>马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。</p>
+          <p>马斯克还给出了 Optimus 的具体性能数据，平均约每 55 毫秒执行一次动作，视觉处理延迟约为 110 毫秒。</p>
+          <p>杨立昆一直认为，拿驱动聊天机器人的大语言模型来开发机器人，从技术路线的选择上就错了。</p>
+          <p>据IT之家了解，这场讨论的起因，是 X 用户 brivael 于 1 月 1 日分享了特斯拉第三代 Optimus 的演示视频，顺带嘲讽了一番杨立昆，还畅想起到了 2030 年，一支 Optimus 机器人大军能建造出些什么。</p>
+          <p>杨立昆回应称，如果到了 2030 年，机器人的核心依然是处理离散 Token 的语言模型，那他就认错。反过来，如果届时机器人采用的是世界模型，那就说明他是对的。世界模型能够学习物理世界的运行规律，并据此预测接下来会发生什么。</p>
+          <p>杨立昆还问道：“纯粹好奇，你知道这次 Optimus 演示用的是什么 AI 架构吗？”</p>
+          <p>马斯克认为，杨立昆说对了一部分，随即谈起了自己眼中更难解决的问题。</p>
+          <p>机器人既要大幅压缩海量视频，又不能丢失其中的语义信息，而且大约每 50 毫秒就得处理一次，也就是每秒 20 次。处理后的信息还得足够丰富，才能驱动拥有众多自由度的通用人形机器人。</p>
+          <p>杨立昆接话道：“没错。”他还试着猜了猜特斯拉的技术方案，认为特斯拉很可能在神经网络底层采用卷积模块、高层采用 Transformer 模块，以最大限度提高效率。</p>
+          <p>马斯克回复道：“确实如此，该是谁的功劳就是谁的功劳。”在视频压缩的最初几个环节，卷积模块的效率极高。接下来的工作则需要交给一系列智能密度极高的小型 Transformer 模型。ChatGPT 等聊天机器人采用的正是 Transformer 神经网络架构。</p>
+          <p>至于这些模型如何分工，马斯克透露，绝大部分智能都集中在编码器一侧，解码工作只需要一个极小的 Transformer 模型就能完成。</p>
+          <p>帖文末尾，马斯克还提议让“大语言模型”这个叫法退出历史舞台，理由是所有大模型早就不只会处理文字了。</p>
+          <p>相关阅读：</p>
+          <p>《公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战》</p>
+          <p>《马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼》</p>
+          <p>《“AI 教父”杨立昆吐槽特斯拉 Roadster“完全不实用”，马斯克回怼“放屁”》</p>
+          <p>《“AI 教父”杨立昆锐评马斯克：xAI“失败”、SpaceX 出色、特斯拉 FSD 有用》</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/945.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <div></div>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-3">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">Anthropic承认两年多来向第三方平台传输Claude聊天标题与位置数据</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-3" class="reader-article hidden" data-reader-article="article-3">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">Anthropic承认两年多来向第三方平台传输Claude聊天标题与位置数据</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">The Verge</span>
+          <span class="source-badge">量子位</span>
+          <span>约 316 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>Anthropic公开承认，过去两年多里公司“无意中”将Claude用户的聊天标题和位置信息发送给了第三方反欺诈平台Sift，并表示对方并不需要全部此类数据、公司本不应进行传输。在学术界近期频频披露AI追踪器与隐私隐患的背景下，该事件进一步削弱了开发者与企业客户对闭源模型厂商数据边界管控的信任。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>Anthropic 表示，公司在超过两年的时间里“无意中”将 Claude 聊天标题和位置数据发送给了第三方反欺诈平台 Sift。据 Axios 和《商业内幕》（Business Insider）此前报道，Anthropic 在周五发布的一份更新说明中写道：“Sift 并不需要所有这些数据，我们本不该发送。”Sift 官网信息显示，该平台会收集用户与平台交互的相关信息。</p>
+          <p>就在作出这一承认的几天前，Anthropic 刚从 Claude 桌面端应用中移除了一个名为“Umber Finch”的模块，该模块会在后台收集用户的设备信息。据 Axios 报道，Anthropic 近期还移除了另一款名为“Glistening……”的工具。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 3 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Anthropic said it &#34;unintentionally&#34; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &#34;Sift doesn&#39;t need all this data, and we shouldn&#39;t have sent it,&#34; as reported earlier by Axios and Business Insider. Sift&#39;s website says it collects information about how users interact with a platform.</p>
+            <p>The admission comes just days after Anthropic removed a &#34;Umber Finch&#34; module from the Claude desktop app that gathered information about users&#39; devices in the background. As reported by Axios, Anthropic recently removed a tool called &#34;Glistening …</p>
+            <p>Read the full story at The Verge.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-1">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">马斯克与杨立昆达成共识：大语言模型无法实时控制机器人</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-5">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">苹果拟为Apple Music引入AI歌单功能，测试版调用Gemini 3 Flash</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-5" class="reader-article hidden" data-reader-article="article-5">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">苹果拟为Apple Music引入AI歌单功能，测试版调用Gemini 3 Flash</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 413 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>iOS 27固件代码显示，苹果计划将Apple Music的「新发现」页面改版为「Actually New」，并加入根据用户偏好一键生成约50首歌曲个性化歌单的AI功能。值得注意的是，当前测试版本在后台调用的是谷歌Gemini 3 Flash模型，正式版是否切换为自研模型尚不确定，反映出苹果在消费端AI应用中延续务实的外部合作思路。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。</p>
+          <p>据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。</p>
+          <p>具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试版本在后台使用谷歌技术，依靠 Gemini 3 Flash 模型处理相关任务，目前尚不知道苹果是否会在最终版本中转用自家模型。</p>
+          <p>此外，itspdfu 还透露苹果计划重塑「资料库」页面，将用户收藏的歌曲划分为不同主题类别，例如“用户曾经喜欢、但已经很久没有播放的歌曲”。苹果希望通过这种方式帮助用户重新发现旧音乐，而不是让用户始终局限于重复播放熟悉的曲目。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/943.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-3">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">Anthropic承认两年多来向第三方平台传输Claude聊天标题与位置数据</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-6">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">日立、索尼等11家日本企业联手学界补强芯片设计人才短板</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-6" class="reader-article hidden" data-reader-article="article-6">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">日立、索尼等11家日本企业联手学界补强芯片设计人才短板</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 698 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据日经亚洲报道，日立、索尼半导体解决方案、爱德万测试等11家企业将加入东京科学大学牵头的半导体创新与共创平台（SiCA），自今年4月起面向高校学生和企业员工开设芯片设计课程与实训，目标在十年内培养超6600名人才。此前日本政府重点押注晶圆制造产能建设，此次产官学联动旨在系统补齐本土半导体设计环节的长期短板。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 2 日消息，据日经亚洲今天（1 月 2 日）报道，日立、索尼集团等 11 家日本企业将携手培养芯片设计工程师，加入东京科学大学牵头的产官学合作项目。</p>
+          <p>芯片设计一直被视为日本半导体产业的短板，此举旨在提升日本在该领域的竞争力。</p>
+          <p>图源：Pixabay</p>
+          <p>为振兴本土半导体产业，日本政府此前主要把精力放在扩大芯片制造产能上，既引进台积电赴日建厂，又推动成立了芯片制造商 Rapidus。</p>
+          <p>此次，11 家企业将加入东京科学大学牵头的半导体创新与共创平台（SiCA）搭建的合作框架。从今年 4 月起，SiCA 计划面向大学生和民营企业员工开课，教学内容涵盖半导体设计领域的多项技术。</p>
+          <p>据IT之家了解，学员可以根据自身需求，从多门线上课程中挑选感兴趣的内容点播学习。除了理论教学，课程还安排了芯片设计实训。</p>
+          <p>参与项目的企业包括日立、索尼半导体解决方案、爱德万测试、三井住友银行等，以色列芯片代工巨头高塔半导体的关联企业也将参与其中。</p>
+          <p>各家企业将协助 SiCA 授课、设计实训课题，还可以借此机会为自家员工开展再培训，接收学员到企业实习，甚至直接从中招揽人才。</p>
+          <p>师资短缺也是日本面临的一大难题，能够系统讲授各类先进芯片设计技术的教师十分有限。为让更多人有机会学习，SiCA 计划推出在线课程等教学资源。</p>
+          <p>日本尖端半导体技术中心（LSTC）估计，未来 10 年，日本芯片设计人才缺口将达 9000 人。SiCA 则力争在 10 年内培养出超过 6600 名人才。</p>
+          <p>日本经济产业省还计划于今年 4 月成立半导体设计中心，让企业通过云端使用芯片设计软件、获取不同功能模块的电路设计数据，降低车企等进入芯片设计领域的门槛。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/939.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-5">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">苹果拟为Apple Music引入AI歌单功能，测试版调用Gemini 3 Flash</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-7">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">印度首富阿达尼宣布进军AI模型与算力服务，延伸千亿美元基建布局</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-7" class="reader-article hidden" data-reader-article="article-7">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">印度首富阿达尼宣布进军AI模型与算力服务，延伸千亿美元基建布局</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">IT之家</span>
+          <span>约 632 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>印度阿达尼集团董事长高塔姆·阿达尼公布了涵盖AI、储能、核电等领域的五项跨世代战略押注，宣布将在既定1000亿美元绿电数据中心（规划2035年前建成5GW容量）投资基础上，进一步对外提供AI模型与算力服务。依托低成本能源与本土工业资源，传统基建巨头正加速向全球AI算力与模型服务层纵向扩张。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至对外提供 AI 模型和算力服务。</p>
+          <p>▲ 图源阿达尼集团官网</p>
+          <p>当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是可再生能源与电池储能、核电、铝业和飞机制造。</p>
+          <p>阿达尼集团此前承诺斥资 1,000 亿美元（IT之家注：现汇率约合 6,679.5 亿元人民币），到 2035 年建成总容量达 5GW 的绿电数据中心。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符合他走出传统基建领域、推动集团业务多元化的构想。随着在美国的法律纠纷得到解决，集团海外融资更加便利，扩张计划也随之提速。</p>
+          <p>阿达尼在帖文中写道：“这五项押注并非各自为战，而是共同构成一个飞轮。低成本能源驱动人工智能，人工智能让我们打造的一切精益求精，本土生产的材料则让我们牢牢掌握工业自主权。”</p>
+          <p>阿达尼还提出精简管理层级、进一步下放决策权，并在集团各项业务中推广自主 AI 智能体，提升效率，加快各项计划落地。</p>
+          <p>核电方面，阿达尼集团计划投资超过 2.5 万亿卢比（现汇率约合 1,778.25 亿元人民币），建设总装机容量达 10GW 的核电项目，征地工作已在印度四个邦展开。</p>
+          <p>集团还计划扩大可再生能源全天候供电规模，满足不断增长的工业用电需求，同时大举发展铝业，并借助战略合作进军飞机制造领域。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.ithome.com/1/050/935.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-6">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">日立、索尼等11家日本企业联手学界补强芯片设计人才短板</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-8">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">蚂蚁开源全双工语音模型LLaDA3.0-Live，采用扩散与自回归双轨架构</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-8" class="reader-article hidden" data-reader-article="article-8">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill">
+🤖 AI 与科技          </span>
+        </div>
+
+        <h1 class="reader-title">蚂蚁开源全双工语音模型LLaDA3.0-Live，采用扩散与自回归双轨架构</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">量子位</span>
+          <span>约 1123 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>蚂蚁集团正式开源全双工语音AI模型LLaDA3.0-Live，通过扩散与自回归双轨并行架构推进语音交互向实时全双工形态演进。该开源发布为行业提供了新的低延迟语音交互技术方案，有望加速多模态AI助手在自然对话场景的落地。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行</p>
+          <p>Siri这下怕是真要提前退休了。</p>
+          <p>鹭羽 发自 凹非寺</p>
+          <p>量子位 | 公众号 QbitAI</p>
+          <p>不ber，Skydive刚把实时交互炒热，开源界这么快就杀出狠角色了？？</p>
+          <p>今天刷到蚂蚁刚开源的语音模型LLaDA3.0-Live，直接给我看精神了。</p>
+          <p>全双工、中英双语+9种方言、还能边聊边干活。</p>
+          <p>Siri、小X这代语音助手，这下怕是真要提前退休了……（doge）</p>
+          <p>来来来，先感受一波什么叫真正的嘴上说杭州、耳朵听北京。</p>
+          <p>这边LLaDA3.0-Live还在滔滔不绝推荐杭州的演出呢，话刚说到一半，用户突然插嘴说想去北京玩。</p>
+          <p>结果AI连犹豫都没犹豫，话茬生生停在半截，再开口已经在问你北京的行程和预算了。</p>
+          <p>更离谱的还在后头。</p>
+          <p>把它和桌面智能体Agent-Venus连在一起，用户直接动动嘴就能指挥它干活，写偏了随时喊停返工。</p>
+          <p>主打一个哪里不对「喊」哪里～</p>
+          <p>跑分也完全不虚。</p>
+          <p>模型在AAIndex全双工对话动态评测中狂揽94.3分，Full-Duplex-Bench v3任务委派上也有53.0%，双双拿下开源第一。</p>
+          <p>正常接话、打断暂停、插话续聊，三项平均延迟更是全部压进1秒以内，连闭源语音标杆的GPT-Live都被甩在身后。</p>
+          <p>翻开技术报告一看，咱就更意外了。</p>
+          <p>这个总参数7.9B、只激活1.3B的小模型，居然是靠扩散+自回归大脑跑出来的？</p>
+          <p>语音AI终于学会了看时机说话</p>
+          <p>不知道大家有没有过类似的经历：</p>
+          <p>跟早年Siri这类语音助手说话，稍微停下来思考两秒钟，它就以为你讲完了；等它开始长篇大论，你想纠正两句，又怎么都插不进去。</p>
+          <p>问题就出在传统的半双工交互上，得一方说完，才轮到另一方。</p>
+          <p>其实挺机械的。</p>
+          <p>咱人类打电话从来都不是回合制，所以现在主流的语音模型都在往全双工走。</p>
+          <p>真正的全双工，会要求AI在开口说话的同时，耳朵还得持续理解用户的真实意图，然后动态调整接下来的动作——</p>
+          <p>此刻该闭嘴、该接着讲，还是该顺势改口。</p>
+          <p>这恰好也是Artificial Analysis的AAIndex对话动态评测要考察的能力。</p>
+          <p>四个分项里，LLaDA3.0-Live处理停顿拿到92分，轮流接话97分，处理用户打断91分，识别附和97分。</p>
+          <p>平均94.3分，超过了闭源的GPT-Realtime（93.9分），距离GPT-Live（97.3分）也只有3分差距。</p>
+          <p>划重点！它还是唯一一个四项全部达到90分的开源模型。</p>
+          <p>尤其是识别附和这项，比同为开源选手的英伟达PersonaPlex要高出9分，追平了GPT-Live。</p>
+          <p>再看直接影响聊天体感的延迟速度：</p>
+          <p>- 正常聊完一句，平均0.73秒接话；</p>
+          <p>- 中途打断，平均0.60秒停下；</p>
+          <p>- 用户插话，平均0.99秒开始下一句回复。</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.qbitai.com/2027/01/520456.html">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-7">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">印度首富阿达尼宣布进军AI模型与算力服务，延伸千亿美元基建布局</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-9">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美以重启对伊朗大规模联合打击，动用“炸弹之母”并击中福尔多核设施</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-9" class="reader-article hidden" data-reader-article="article-9">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美以重启对伊朗大规模联合打击，动用“炸弹之母”并击中福尔多核设施</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">澎湃新闻聚合</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 1440 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>美国与以色列自周五夜间起对伊朗发动新一轮大规模导弹与无人机联合打击，美方称动用了威力最大的非核武器“炸弹之母”，伊朗原子能组织证实福尔多核设施遭袭，德黑兰随后关闭领空并发射导弹反击。伊朗总统佩泽希齐扬誓言对侵略者予以有力回击，中东局势骤然滑向新一轮全面冲突。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>美国和以色列对伊朗发动了一系列打击，重新点燃了这场在过去一年里对全球经济产生巨大影响、代价高昂的战争。</p>
+          <p>伊朗首都德黑兰及全国各地传出爆炸声。美国总统唐纳德·特朗普（Donald Trump）证实了对伊朗发动“导弹、空中及无人机打击”；以色列国防军（IDF）则表示，打击目标包括“位于伊朗中部和西部的军事指挥官、导弹发射阵地以及防空系统”。</p>
+          <p>伊朗领导层誓言作出“毁灭性”回应。以色列全境响起防空警报，约旦、迪拜等中东其他地区也传出了爆炸声并报告面临导弹威胁。</p>
+          <p>在经历了数月未能取得进展的施压与外交努力后，此次打击标志着双方大规模敌对行动的重启。这场战争始于近一年前，当时美以在 2 月对伊朗发动联合袭击，导致伊朗最高领袖阿亚图拉·阿里·哈梅内伊（Ayatollah Ali Khamenei）身亡。</p>
+          <p>伊朗境内发生了什么？</p>
+          <p>格林尼治时间周五 22 时 15 分左右，伊朗官方媒体开始报道全国多个城市传出连串爆炸声，德黑兰、马什哈德（Mashhad）和伊斯法罕（Isfahan）均在受袭城市之列。</p>
+          <p>美国中央司令部（Centcom）证实，已在伊朗投下一枚被称为“炸弹之母”（Mother of All Bombs）的武器。中央司令部称，这枚代号 GBU-43 的大型空爆炸弹（Massive Ordnance Air Blast）是在打击开始后的第一个小时内投向伊朗一座岛屿的。外界普遍报道称，这是美军武器库中威力最强的非核弹药。</p>
+          <p>由于地面细节难以核实，目前尚不清楚具体受损程度。英国广播公司（BBC）事实核查团队“BBC Verify”核实了社交媒体上的多段视频，画面显示马什哈德升起大团浓烟，德黑兰一处公寓楼群内有建筑受损并起火。</p>
+          <p>特朗普在其社交平台“真相社交”（Truth Social）上发文证实，美方是此次袭击的发起方。以色列国防军也证实参与了行动，并表示：“我们已恢复打击行动，以削弱（伊朗的）核计划并阻断其重建努力。”</p>
+          <p>一名美国高级军事官员和情报官员向 BBC 在美国的合作伙伴哥伦比亚广播公司（CBS News）透露，伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei）是此次打击的目标之一。该消息人士称，哈梅内伊目前的状况尚不清楚，BBC 也无法独立核实其是否成为打击目标。</p>
+          <p>特朗普在接受《纽约时报》（New York Times）采访时表示，伊朗最高领袖穆杰塔巴·哈梅内伊与伊斯兰革命卫队（IRGC）指挥官在打击中丧生的概率“可能是五五开，也可能是七三开”。</p>
+          <p>伊朗官方媒体报道称，伊朗最高领袖高级顾问、前核谈判代表赛义德·贾利利（Saeed Jalili）及其家人在袭击中遇难。据伊朗官方媒体报道，伊朗西北部城市大不里士（Tabriz）附近的两座主要桥梁在打击中受损，当地官员也报告称有多人死伤。</p>
+          <p>根据自 2 月打击开始以来的官方伤亡报告，随着冲突蔓延，伊朗及中东其他地区估计已有数千人丧生，但专家认为实际数字仍被低估。</p>
+          <p>周六，伊朗最高联合军事指挥部表示，其武装部队已针对美以袭击展开“毁灭性且果断的回应”。以色列据报遭遇一系列导弹袭击，迪拜传出爆炸声，约旦、沙特阿拉伯和科威特等国也表示正在应对导弹威胁。</p>
+          <p>格林尼治时间 0 时 46 分，负责中东军事行动的美国中央司令部发表声明称，已“对伊朗伊斯兰革命卫队发起重大作战行动”，且行动仍在继续。</p>
+          <p>BBC 新闻获悉，美国在打击伊朗的行动中未使用英国在该地区的军事基地。英国政府此前曾表示，英国基地仅可供美方用于其所称的“特定防御行动”。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 36 段）</summary>
+          <div class="orig-drawer-body">
+            <p>What we know about US and Israel&#39;s latest strikes on Iran</p>
+            <p>- Published</p>
+            <p>The US and Israel have launched a series of strikes on Iran, reigniting a costly war that has had a huge impact on the global economy in the past year.</p>
+            <p>Explosions were heard in capital Tehran and across the country as US President Donald Trump confirmed a &#34;missile, aerial, and drone attack&#34; on Iran, while the Israel Defense Forces (IDF) said targets had included &#34;military commanders, missile launch sites, and aerial defense systems in central and western Iran&#34;.</p>
+            <p>Iranian leaders have vowed a &#34;crushing&#34; response. Air raid sirens have been heard across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai.</p>
+            <p>These strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway.</p>
+            <p>The war began nearly a year ago, when the US and Israel launched a joint attack on Iran in February that killed Supreme Leader Ayatollah Ali Khamenei.</p>
+            <p>What has happened in Iran?</p>
+            <p>A series of explosions began to be reported across Iranian cities by state media at about 22:15 GMT on Friday. Tehran, Mashhad and Isfahan were among the cities targeted.</p>
+            <p>US Central Command (Centcom) confirmed has said that it dropped a weapon known as the Mother of All Bombs on Iran: also known as a GBU-43 Massive Ordnance Air Blast, it was dropped on an Iranian island during the first hour of the attack, Centcom said. It is widely reported to be the most powerful non-nuclear munition in the US arsenal.</p>
+            <p>Details on the ground are difficult to verify so the extent of the damage is still unclear.</p>
+            <p>BBC Verify has verified social media video clips which show a large cloud of smoke rising in Mashhad and a damaged building and fire at an apartment complex in Tehran.</p>
+            <p>Trump confirmed the US was behind the attacks in a post, external on his Truth Social platform.</p>
+            <p>The IDF also confirmed its involvement, saying: &#34;We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it&#34;.</p>
+            <p>A senior US military official and intelligence official has told the BBC&#39;s US partner CBS News that the Iranian Supreme Leader Mojtaba Khamenei was targeted in the strikes.</p>
+            <p>The source said the status of Khamenei is not known and the BBC has not been able to independently verify if he was targeted.</p>
+            <p>President Trump has given an interview to the New York Times which is quoting him as saying there is a &#34;50-50, maybe 70-30&#34; chance that Iranian Supreme Leader Mojtaba Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed in a strike.</p>
+            <p>Iranian state media is reporting Saeed Jalili, a senior adviser to Iran&#39;s supreme leader and former nuclear negotiator, and his family have been killed in an attack.</p>
+            <p>Two major bridges in north-western Iran near the city of Tabriz were damaged in the strikes, according to state media. And officials in the area also reported that several people had been killed and wounded.</p>
+            <p>Official casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount.</p>
+            <p>On Saturday, Iran&#39;s top joint military command said its armed forces had started a &#34;crushing and decisive response&#34; to US and Israeli attacks.</p>
+            <p>A series of missile strikes have been reported in Israel, explosions were heard in Dubai and countries including Jordan, Saudi Arabia and Kuwait are saying they are responding to missile threats.</p>
+            <p>At 00:46 GMT US Central Command (Centcom), the part of the US military which oversees operations in the Middle East, issued a statement saying it had &#34;initiated major combat operations against Iran&#39;s Islamic Revolutionary Guard Corps&#34; and operations were ongoing.</p>
+            <p>BBC News has been told that British bases in the region were not used in US strikes on Iran. The UK government has previously said that British bases could only be used by the US for what they described as &#34;specific defensive operations&#34;.</p>
+            <p>What&#39;s happening in Israel?</p>
+            <p>Israel&#39;s military has said that planning for the attacks had been underway for months.</p>
+            <p>Shortly after the strikes on Iran began sirens began to sound across Israel, with our correspondent reporting that she was woken in Jerusalem by sirens and alerts on her phone and heard several loud explosions.</p>
+            <p>The IDF said missiles had been launched from Iran towards Israel and warned people to shelter.</p>
+            <p>Pictures show missiles in the sky over Israeli cities and some munitions being intercepted by the Iron Dome air defence system.</p>
+            <p>Israel&#39;s Prime Minister Gadi Eisenkot, who is just three weeks into office, released a statement warning that the operation in Iran may be a &#34;prolonged effort&#34; and that the &#34;coming days will be challenging&#34;.</p>
+            <p>Police in Tel Aviv said debris from munitions was falling on the city.</p>
+            <p>A spokesperson for Israel&#39;s ambulance service said as of 02:45 IST (00:45 GMT) it had treated 40 people who were injured while seeking shelter from Iranian missiles, with 17 of those evacuated to hospital.</p>
+            <p>Iran&#39;s Islamic Revolutionary Guard Corps (IRGC) has said it used ballistic missiles and &#34;swarms&#34; of drones to attack bases from which the US and Israel launched the strikes.</p>
+            <p>It said Israel&#39;s defence ministry was targeted, as well as the Palmachim airbase and Haifa naval base.</p>
+            <p>The US and Israeli militaries have not commented on the claims.</p>
+            <p>How has the US reacted?</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-8">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">蚂蚁开源全双工语音模型LLaDA3.0-Live，采用扩散与自回归双轨架构</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-12">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">战火波及中东航空与外交安全，美国上调七国旅行警告至最高级</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-12" class="reader-article hidden" data-reader-article="article-12">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">战火波及中东航空与外交安全，美国上调七国旅行警告至最高级</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">澎湃新闻聚合</span>
+          <span class="source-badge">中国新闻网要闻</span>
+          <span>约 678 字 · 阅读约 2 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>受美以对伊打击及拦截导弹碎片落入阿联酋境内影响，阿联酋一度部分关闭领空，迪拜机场多架航班延误或取消，阿联酋航空随后称已恢复办理值机。美国务院连夜将巴林、约旦、科威特、阿曼、卡塔尔、沙特及阿联酋七国旅行建议升至最高级并要求外交人员“就地避难”，英国撤离驻伊使馆人员，美驻伊拉克使馆亦遭无人机袭击，中国驻伊朗及阿联酋使领馆已发布安全提醒。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>��������������1����Ϣ������������ɫ�лָ������ʵĴ���ж�������פ�ж��������⽻��Ա�ѽӵ����͵ر��ѡ�ָ���������Ժ�����õ���7�����ҵ����н��������������</p>
+          <p>������Ϣ�ƣ��������°�ȫ��ʾ����פ��ɫ�С������������֡������ء���������Լ�����⽻��Ա�ѱ�Ҫ�͵ر��ѡ����ڰ��ֺͿ���������������Ҳ�������ȡͬ����������ֱ������֪ͨ�����ڰ���������������Ҫ���첢��ȫ���ؼ��У���������ֱ������֪ͨ����</p>
+          <p>����������Ժ�������֡�Լ���������ء���������������ɳ�ذ������Ͱ����������н������������4����Ҫ��������������ǰ������</p>
+          <p>�༭:����</p>
+          <p>���ྫ����Ѷ����Ӧ���г����ء���������ͻ��ˡ���ӭ�ṩ����������24Сʱ��������400-800-0088��������Ҳ��ͨ�����������ľ��������Ͷ��ƽ̨������Ͷ�ߡ���Ȩ�����������°�Ȩ������������У�δ����Ȩ����ת�ء�ת������ϵ��cnrbanquan@cnr.cn��������ԭ������Ϊ���ǽ������Ρ�</p>
+          <p>������ά��</p>
+          <p>��ע��������</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://news.cnr.cn/sq/20270102/t20270102_527922871.shtml">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-9">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美以重启对伊朗大规模联合打击，动用“炸弹之母”并击中福尔多核设施</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-13">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">美接连对古巴与伊朗动武，国会民主党人酝酿弹劾特朗普</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-13" class="reader-article hidden" data-reader-article="article-13">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">美接连对古巴与伊朗动武，国会民主党人酝酿弹劾特朗普</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span class="source-badge">Google News World ZH</span>
+          <span class="source-badge">联合早报实时国际</span>
+          <span>约 1187 字 · 阅读约 3 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>在民主党即将掌控国会前夕，特朗普政府接连在古巴和伊朗发动重大军事行动，引发华盛顿激烈宪政冲突。美国国会多名民主党议员表示将提交弹劾条款，参议院民主党领袖亦宣称将动用一切宪法手段叫停对伊战争，而白宫方面与分析人士称总统或视重启伊朗战事为“最后一击”。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>在11月惨烈的中期选举过后，美国总统唐纳德·特朗普（Donald Trump）一度看似已放弃重启对伊朗军事行动的想法。美国选民在此次选举中对特朗普所在的共和党给予了全面重击，而民调显示，伊朗战争带来的经济代价——尤其是燃油价格上涨——是背后的主要原因。</p>
+          <p>就在选举结束几天后，当被问及是否计划升级这场冲突时，特朗普曾对哥伦比亚广播公司（CBS）表示：“嗯，我并不打算这么做。我认为没有任何理由这样做。”</p>
+          <p>然而，一如特朗普执政期间的一贯风格，局势在短时间内就可能发生剧变。近期某个节点，他似乎改变了主意——在与高级军事顾问举行了一系列会议后，最终在元旦当天发动了大规模导弹和无人机袭击。</p>
+          <p>特朗普在旗下社交平台“真实社交”（Truth Social）宣布最新打击行动时，列举了一系列外界耳熟能详的理由。但这一次，他补充称自己正在解密有关伊朗不当行为的新证据，其中包括他所称的伊朗持续研发核武器和化学武器的企图，以及针对美国政治领导人和平民的阴谋。</p>
+          <p>特朗普还警告伊朗，如果其以袭击地区能源设施作为报复，他将下令“彻底摧毁”伊朗的经济和基础设施。不过，目前已有报道称，伊朗正朝着阿拉伯联合酋长国和沙特阿拉伯等美国在该地区的盟友发射导弹。</p>
+          <p>特朗普所称的解密证据究竟有多大实质分量仍有待观察。预计他将于周六上午在海湖庄园（Mar-a-Lago）召开新闻发布会，届时多名高级官员将陪同出席，他可能会借此为此次重大军事行动进行辩护。</p>
+          <p>目前尚不清楚这位美国总统愿意动用多大规模的军事力量，去打破这场已陷入脆弱僵局数月的冲突。不过，他对通过外交途径解决问题的兴趣似乎已大幅减弱。</p>
+          <p>“我和他们谈判过了，”特朗普周五晚间对《纽约时报》表示，“我给过他们每一次机会。我并不是真的寻求谈判。我们并不在寻求达成协议。”</p>
+          <p>特朗普选择在此时重启重大敌对行动，距离民主党正式接管国会仅剩两天——民主党已在11月的选举中同时夺得众议院和参议院多数席位。这一时间点的选择或许并非巧合。</p>
+          <p>就在几天前，特朗普还下令轰炸了古巴哈瓦那的军用仓库。在接下来的日子里，随着国内政治格局变化，总统在海外采取如此剧烈的军事举措可能会面临更大阻力。</p>
+          <p>民主党人已经承诺，将动用国会权力对特朗普的军事行动展开积极调查，并表示将投票切断针对古巴和伊朗两国进攻性美军行动的拨款。</p>
+          <p>即将就任参议院多数党领袖的查克·舒默（Chuck Schumer）在一份声明中表示：“特朗普花了十个月时间把美国更深地拖入这场灾难性的战争。新一届参议院民主党多数派将动用我们掌握的一切宪法工具来约束他。”</p>
+          <p>即将就任众议院议长的哈基姆·杰弗里斯（Hakeem Jeffries）在周五打击行动发动后也表示：“众议院民主党人将推进具有约束力的立法，以结束这场鲁莽且代价高昂的伊朗‘自选战争’。”</p>
+          <p>特朗普几乎肯定会否决任何此类法案，这意味着新年伊始，白宫与国会之间就将上演一场高风险的正面交锋。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 32 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Analysis: Trump reignites Iran war and readies for fight with Congress</p>
+            <p>- Published</p>
+            <p>In the aftermath of November&#39;s bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran.</p>
+            <p>American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs of the Iran War - namely rising fuel prices - were a major reason why.</p>
+            <p>When asked just days after those elections whether he planned to escalate that conflict, he told CBS: &#34;Well, I&#39;m not looking to. I don&#39;t think there&#39;s any reason to.&#34;</p>
+            <p>As always with a Trump presidency, much can change in a short amount of time.</p>
+            <p>At some point recently, he appears to have reversed course - culminating in a series of meetings with top military advisers and these major New Year&#39;s Day missile and drone strikes.</p>
+            <p>In announcing the latest attacks on his Truth Social website, Trump offered a familiar list of justifications. This time, however, he added that he was declassifying new evidence of Iranian malfeasance – including what he said were ongoing efforts to develop nuclear and chemical weapons and plots against US political leaders and civilian populations.</p>
+            <p>Trump also warned Iran that if they responded to the attacks by targeting regional energy facilities, he would order the &#34;obliteration&#34; of its economy and infrastructure. Already, however, there are reports of Iran firing missiles at US allies in the region, including the United Arab Emirates and Saudi Arabia.</p>
+            <p>- Burnham urged alternative to Iran strikes in Trump call, No 10 says</p>
+            <p>- Published7 hours ago</p>
+            <p>- Iran warns it is &#39;locked and loaded&#39;, as Trump reportedly weighs major US strikes</p>
+            <p>- Published31 December 2026</p>
+            <p>- Watch: BBC reports from inside Havana shipyard targeted by US strikes</p>
+            <p>- Published13 hours ago</p>
+            <p>It remains to be seen how substantive Trump&#39;s declassified evidence may be, and he is likely to make the case for this major military action at a news conference at Mar-a-Lago on Saturday morning where he will be flanked by his top officials.</p>
+            <p>It is also unclear just how far the American president is willing to go to use the US military to break a conflict that had been mired in an uneasy deadlock for months. It appears, however, that his appetite for diplomacy had waned.</p>
+            <p>&#34;I&#39;ve negotiated with them,&#34; he told the New York Times on Friday night. &#34;I&#39;ve given them every chance. I&#39;m not really looking for negotiations. We&#39;re not looking for a deal.&#34;</p>
+            <p>Trump&#39;s decision to renew major hostilities, however, comes just two days before Democrats take control of Congress after they won majorities in both the House and Senate in November. That timing may not be a coincidence.</p>
+            <p>Just days ago, Trump also ordered a bombing strike on military warehouses in Havana, Cuba. These dramatic moves abroad might be harder for the president to make in the days and months ahead.</p>
+            <p>Democrats are already promising to use Congress&#39;s power to aggressively investigate Trump&#39;s military actions, and they say they will vote to cut off funding for offensive US military operations against both nations.</p>
+            <p>&#34;Trump has spent ten months digging America deeper into this disastrous war,&#34; incoming Senate Majority Leader Chuck Schumer said in a statement. &#34;The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.&#34;</p>
+            <p>&#34;House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran,&#34; Hakeem Jeffries, the incoming House Speaker, said after the strikes were launched on Friday.</p>
+            <p>Trump is sure to veto any such measures, setting up a high-stakes showdown just days into the new year.</p>
+            <p>That could be just the start of his battle with Congress, potentially shaping the final chapter of his presidency. California Congressman Ro Khanna for example, said he intends to bring impeachment proceedings against Trump for what he says is the illegal use of US military force.</p>
+            <p>Trump may welcome such a political fight, which could help rally conservatives back to his side as past impeachment efforts did. One of his top aides is already lobbing rhetorical barbs at the opposition party.</p>
+            <p>&#34;The president just declassified intelligence showing Iran has launched a vast effort to assassinate US public officials,&#34; White House Chief of Staff Stephen Miller wrote on X. &#34;The first official response from the Democrat Party is to force a US surrender to the Islamists planning these attacks.&#34;</p>
+            <p>It is an early sign that the White House is ready and willing to take an aggressive approach with Congress as Democrats try to rein in its actions in Iran.</p>
+            <p>Ten months ago, Trump believed he could reshape the Middle East and topple Iran&#39;s government with American bombs and missiles directed at the nation&#39;s leaders and military facilities.</p>
+            <p>Now he is counting on more bombs and missiles - directed at new leaders and facilities - to do what the first round of warfare was unable to accomplish.</p>
+            <p>Trump has two years until his presidency comes to an end. He will never again stand before voters, so any further electoral risks will be borne by his fellow Republicans. It is his legacy – and history&#39;s judgement on his decision to go to war with Iran – that is clearly on his mind with Friday&#39;s actions.</p>
+            <p>Democrats, who have roundly condemned the Iran War and Trump&#39;s latest moves, already have made up theirs.</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-12">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">战火波及中东航空与外交安全，美国上调七国旅行警告至最高级</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-14">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">以色列空袭加沙致至少20名巴勒斯坦人死亡</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-14" class="reader-article hidden" data-reader-article="article-14">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+          <span class="reader-trans-pill">AI 中文全文编译</span>
+        </div>
+
+        <h1 class="reader-title">以色列空袭加沙致至少20名巴勒斯坦人死亡</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">BBC World</span>
+          <span class="source-badge">Google News World EN</span>
+          <span>约 1480 字 · 阅读约 4 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>据加沙医疗人员和目击者称，以色列发动的空袭造成至少20名巴勒斯坦人死亡，包括至少两名儿童，创下以色列总理艾森科特上任以来单日较高伤亡记录。艾森科特此前誓言彻底终结哈马斯统治，加沙地带近期几乎每日均遭遇军事打击，中东多线冲突风险持续叠加。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>据医疗消息人士称，新年伊始，以色列在加沙地带发动的空袭和炮击已造成20名巴勒斯坦人死亡。</p>
+          <p>亲属和目击者表示，在伤亡最惨重的一起袭击中，2027年刚到来几分钟，加沙城一处民宅便遭到以色列炮击，导致一家七口丧生，其中包括两名儿童和一名妇女。</p>
+          <p>以色列军方称，其打击目标是五名以上的“恐怖分子”，其中包括一名据称曾在2023年10月7日哈马斯领导的袭击中潜入以色列境内的狙击手。以军将五名死者指认为哈马斯军事分支成员，称其在加沙地带多处地点的打击行动中被击中。</p>
+          <p>自新任总理加迪·艾森科特（Gadi Eisenkot）宣誓终结哈马斯在加沙的统治并就任以来，以色列几乎每天都会发动袭击。据巴勒斯坦卫生官员统计，已有数十名巴勒斯坦人在这些袭击中丧生，其中至少包括八名儿童和四名妇女。</p>
+          <p>以军点名列出至少24名死者，称其为巴勒斯坦武装组织哈马斯和伊斯兰圣战组织（Islamic Jihad）成员；而哈马斯则指责以色列以停火为掩护，继续袭击平民。</p>
+          <p>周五，加沙街头救护车呼啸而过，救援人员竭力赶往袭击现场施救。由哈马斯管理的加沙卫生部（其数据被联合国视为可靠）表示，加沙中部有10人死亡，北部有8人死亡，南部有2人死亡。</p>
+          <p>加沙城遇袭家庭的亲属向英国广播公司（BBC）证实，七名死者中包含两名分别年仅5岁和14岁的儿童，以及一名37岁的妇女。加沙城的希法医院（al-Shifa Hospital）表示，已接收该起袭击造成的七具遗体，其中包括两名儿童。</p>
+          <p>加沙民防机构发言人告诉BBC，由于以色列炮火过于猛烈，其救援队数小时内都无法接近那处遇袭民宅。</p>
+          <p>死者之一是瓦利德·哈利利（Walid al-Khalili），他是活跃在加沙北部的非营利组织巴勒斯坦医疗救济协会（Palestinian Medical Relief Society）的一名急救人员。</p>
+          <p>他的好友哈利勒·阿布·沙马拉（Khalil Abu Shamala）在脸书（Facebook）发帖悼念，称哈利利与妻子、孩子及其他亲人一同遇难，是这一年尤为惨痛的结局。</p>
+          <p>“我不知道该用什么言语来哀悼瓦利德·哈利利，”他写道，“他是一个慷慨且忠诚的人，总是乐于助人。他从不吝惜笑容，待人接物的善良与风度难以言表。”</p>
+          <p>在社交媒体广泛流传的一段视频中，一名参加哈利利家族成员葬礼的妇女痛哭呼喊：“停止战争，停止杀戮。世界在庆祝生命，而加沙却在向它的人民告别。”</p>
+          <p>加沙地带其他地区也报告了多起袭击事件。代尔拜拉赫（Deir al-Balah）的一起袭击造成两名巴勒斯坦人死亡；而在加沙中部扎瓦伊达（al-Zawayda）以西的萨瓦拉地区（al-Sawarah），一辆属于沿海市政水务局（Coastal Municipalities Water Utility）的车辆遇袭，导致三人丧生。</p>
+          <p>在加沙北部，一名巴勒斯坦人在杰巴利耶难民营（Jabalia refugee camp）的安瓦尔·阿齐兹广场（Anwar Aziz Square）附近遇难；另有一人在一场针对代尔拜拉赫市长之子的车辆袭击中死亡。</p>
+          <p>加沙卫生部表示，以色列军方已在加沙造成超过75,000名巴勒斯坦人死亡，其中大多数是平民。这一数字包括自去年10月由美国斡旋的停火协议生效以来丧生的1,800多名巴勒斯坦人。</p>
+          <p>本轮加沙战争由2023年10月7日哈马斯领导的对以色列南部的袭击引发，当时有近1,200人遇害，251人被劫持为人质。</p>
+          <p>艾森科特此前表示，哈马斯的军事分支必须被摧毁，无论通过美国总统唐纳德·特朗普的和平计划还是武力手段。然而，这项美国计划在过去14个月里基本陷入停滞，哈马斯解除武装问题成为关键症结。</p>
+        </div>
+
+        <details class="orig-drawer">
+          <summary>展开英文原文对照（共 31 段）</summary>
+          <div class="orig-drawer-body">
+            <p>Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say</p>
+            <p>- Published</p>
+            <p>Twenty Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.</p>
+            <p>In one of the deadliest attacks, seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City minutes after 2027 started, relatives and witnesses said.</p>
+            <p>The Israeli military said it had targeted more than five &#34;terrorists&#34;, including a sniper it said had infiltrated Israeli territory during the Hamas-led attacks on 7 October 2023.</p>
+            <p>It identified five men killed as members of Hamas&#39;s military wing, who had been targeted in strikes at several locations across the Gaza Strip.</p>
+            <p>There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza.</p>
+            <p>Dozens of Palestinians have been killed, among them at least eight children and four women, according to Palestinian health officials.</p>
+            <p>The Israeli military has named at least 24 people killed it says were members of the Palestinian armed groups Hamas and Islamic Jihad, while Hamas has accused Israel of using the ceasefire as cover for further attacks on civilians.</p>
+            <p>On Friday, ambulances could be heard rushing through the streets as rescuers tried to reach those caught in the attacks.</p>
+            <p>Gaza&#39;s Hamas-run health ministry, whose figures are considered reliable by the UN, said 10 people had been killed in the central Strip, eight in the north and two in the south.</p>
+            <p>Relatives of the family whose home was struck in Gaza City confirmed to the BBC that the seven people killed included two children aged five and 14, and a 37-year-old woman.</p>
+            <p>Gaza City&#39;s al-Shifa Hospital said it had received seven bodies, including those of two children, from the strike.</p>
+            <p>Gaza&#39;s Civil Defence agency spokesman told the BBC that its rescue teams had been unable to reach the family home for several hours because of the intensity of the Israeli bombardment.</p>
+            <p>Among those killed was Walid al-Khalili, a paramedic with the Palestinian Medical Relief Society, a non-profit organisation operating in northern Gaza.</p>
+            <p>His friend, Khalil Abu Shamala, paid tribute to him in a Facebook post, describing al-Khalili&#39;s death alongside his wife, children and other relatives as a particularly painful end to the year.</p>
+            <p>&#34;I don&#39;t know how to find the words to mourn Walid al-Khalili,&#34; he wrote. &#34;He was a generous and devoted man, always ready to help others. He never lost his smile, and his kindness and manners in dealing with people were beyond words.&#34;</p>
+            <p>In a video shared widely on social media, a woman attending the funeral of members of the al-Khalili family could be seen crying and shouting: &#34;Stop the war, stop the killing. The world is celebrating life, while Gaza is saying goodbye to its people.&#34;</p>
+            <p>Other attacks were reported in different parts of the Strip.</p>
+            <p>Two Palestinians were killed in an attack in Deir al-Balah, while three others died when a vehicle belonging to the Coastal Municipalities Water Utility was struck in the al-Sawarah area west of al-Zawayda in central Gaza.</p>
+            <p>In northern Gaza, a Palestinian was killed near Anwar Aziz Square in Jabalia refugee camp, while another died when a vehicle was hit in an attack targeting the son of Deir al-Balah&#39;s mayor.</p>
+            <p>The territory&#39;s health ministry has said that more than 75,000 Palestinians, mostly civilians, had been killed by the Israeli military in Gaza. Those figures include more than 1,800 Palestinians killed since a US-brokered ceasefire came into force last October.</p>
+            <p>The war in Gaza was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when nearly 1,200 people were killed and 251 taken hostage.</p>
+            <p>Eisenkot has said Hamas&#39;s military wing must be destroyed either through US President Donald Trump&#39;s peace plan or by force. The US plan has largely stalled for 14 months, with Hamas&#39;s disarmament a key sticking point.</p>
+            <p>The Palestinian group has agreed to give up its weapons in exchange for a phased Israeli withdrawal from more than 60% of Gaza currently occupied by its forces, but Israel insists the Palestinian group must fully disarm before it pulls its forces out.</p>
+            <p>Most of Gaza&#39;s population is displaced and an estimated 1.4 million people live in tents or makeshift shelters that offer little protection from the cold, rain and wind.</p>
+            <p>The change of government in Israel has also brought expectations among the international community of more aid being allowed into Gaza to alleviate the humanitarian crisis.</p>
+            <p>The UN has said that restrictions imposed by Israel on the entry of critical supplies and equipment, together with funding shortfalls, are constraining aid agencies&#39; efforts to protect displaced families from the harsh winter weather.</p>
+            <p>Israeli officials have said supplies were already being allowed in by Israel, including more than 120,000 tents. Earlier in December, Israel&#39;s new foreign minister Yair Lapid said the suffering of people in Gaza was a &#34;human tragedy&#34;.</p>
+            <p>- Published13 December 2026</p>
+            <p>- Published1 December 2026</p>
+          </div>
+        </details>
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-13">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">美接连对古巴与伊朗动武，国会民主党人酝酿弹劾特朗普</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-16">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">比亚迪2026年全球销量破460万辆夺冠，增速放缓至0.07%创六年新低</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-16" class="reader-article hidden" data-reader-article="article-16">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">比亚迪2026年全球销量破460万辆夺冠，增速放缓至0.07%创六年新低</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">联合早报实时国际</span>
+          <span class="source-badge">IT之家</span>
+          <span>约 599 字 · 阅读约 1 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>比亚迪公布2026年全年销量达460.58万辆，蝉联中国车市及全球新能源车销量冠军，其中海外年销量首次突破180万辆、同比增长76.5%，董事长王传福新年向全国经销商派发近10亿元红包。不过受高基数及国内市场竞争白热化影响，其全球总销量同比仅微增0.07%，增幅创下六年来新低，凸显新能源车企出海已成核心增长引擎。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>IT之家 1 月 2 日消息，比亚迪 2026 年全年销售 4,605,774 辆汽车创新高，昨日（1 日）官宣成为中国汽车市场车企 / 品牌销量冠军以及全球新能源车市场销量冠军。</p>
+          <p>比亚迪集团品牌及公关处总经理李云飞今日发文，称在开年第一天的首场线上会议上，王总（比亚迪集团董事长兼总裁王传福）现场向全国经销商发了近 10 亿元红包，有近 400 名主要经销商参会。</p>
+          <p>从会议现场照片看，与王传福共同出席的还有比亚迪四大品牌及销售板块负责人：腾势汽车总经理李慧、海洋网销售事业部总经理张卓、王朝网销售事业部总经理路天、方程豹事业部总经理熊甜波。</p>
+          <p>针对网友提问“仰望怎么没参会”，李云飞在评论区回应称，本次会议是面向外部经销商的会议，仰望属于内部直营销售体系，因此未参会属正常情况。</p>
+          <p>IT之家附博主 @小迪快报 公布的比亚迪乘用车品牌 2026 年销量：</p>
+          <p>王朝：2026 全年累计 1,827,936 辆</p>
+          <p>海洋：2026 全年累计 2,003,542 辆</p>
+          <p>腾势：2026 全年累计 172,927 辆</p>
+          <p>方程豹：2026 全年累计 432,194 辆</p>
+          <p>仰望：2026 全年累计 4,137 辆</p>
+          <p>相关阅读：</p>
+          <p>《全球冠军：比亚迪汽车 2026 年销售超 460 万辆创历史新高，海外年销量首次突破 180 万辆同比增长 76.5%》</p>
+          <p>《比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆》</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="https://www.zaobao.com.sg/news/china/story20270101-10235191">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-14">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">以色列空袭加沙致至少20名巴勒斯坦人死亡</span>
+          </button>
+          <button type="button" class="reader-nav-btn next" data-open-article="article-17">
+            <span class="reader-nav-label">下一篇全文 →</span>
+            <span class="reader-nav-title">我国第四次全国农业普查现场登记全面展开</span>
+          </button>
+        </nav>
+      </article>
+      <article id="article-17" class="reader-article hidden" data-reader-article="article-17">
+        <div class="reader-cat-row">
+          <span class="reader-cat-pill world">
+🌍 国内外要闻          </span>
+        </div>
+
+        <h1 class="reader-title">我国第四次全国农业普查现场登记全面展开</h1>
+
+        <div class="reader-meta">
+          <span class="source-badge">Google News Nation ZH</span>
+          <span>约 2790 字 · 阅读约 7 分钟</span>
+        </div>
+
+        <div class="reader-lead">
+          <div class="reader-lead-label">核心摘要</div>
+          <p>第四次全国农业普查现场入户登记工作正式全面启动，全国超300万名普查人员进村开展调查摸底。作为摸清“三农”家底、衔接粮食安全与乡村振兴宏观决策的基础性国情国力调查，此次普查结果将为后续农业补贴、产业规划和农村基础设施建设提供关键数据支撑。</p>
+        </div>
+
+        <div class="reader-body">
+          <p>| 厦门市第四次全国农业普查入户登记昨日启动 摸清新时代“三农”家底 为乡村全面振兴提供统计支撑 厦门市六区普查员代表上台宣誓。（本组图/记者 卢剑豪 摄） 启动仪式现场，厦门市六区普查员代表接受授旗。 厦门日报讯（记者 沈彦彦 通讯员 颜艺芬 王慧祥）2027年1月1日上午，厦门市第四次全国农业普查（以下简称“四农普”）入户登记启动活动在翔安区后山岩举行。活动以“农业普查 利国利家”为主题，通过宣传片展播、文艺表演、普查员宣誓、授旗启动等环节，正式拉开全市农业普查入户登记序幕。 启动活动现场，厦门琴海之声童声合唱团的孩子们以一首《稻香》唱出对土地、农耕和丰收的敬意。歌声背后，农业普查连接千家万户的意象跃然眼前：普查对象的每一次配合、每一项填报，汇聚起来就是国家治理的基础数据，也是城市精准施策的重要依据。 来自全市六个区的18名普查员代表集体宣誓，表达依法普查、真实普查、精准普查的决心。随后，市农普办主任、市统计局二级巡视员彭勇为六区代表授旗。一面面普查队旗，既是责任的传递，也是工作的动员。随着活动启动，全市2881名普查指导员、普查员将走向田间地头、涉农社区和农业经营主体，坚持实地入户、见人见地，把普查工作做到一线、落到实处。 彭勇表示，与第三次全国农业普查相比，本次普查的时代内涵更加丰富。普查在摸清农业生产条件、粮食和大食物生产情况的基础上，新增农业新质生产力、宜居宜业和美乡村建设等内容，将多元化食物供给、新型经营主体、现代设施农业、智慧农业等新情况纳入调查。 据介绍，普查方法也在与时俱进。本次普查实行全面普查与抽样调查相结合、长短表相结合，约90%的普通农户填报短表，规模农业经营户和统一抽取的约10%普通农户填报长表；农业生产经营单位除现场采集外，还可选择互联网自主填报。普查既保留了入户走访的扎实作风，也通过部门行政记录比对、线上填报等方式减少重复入户，为基层减负、为普查提质。 “数据真实是普查工作的生命线。”彭勇表示，厦门将高质量、高标准推进第四次全国农业普查，坚持实地入户、见人见地，坚决杜绝闭门估算、照底册补填。在清查阶段，厦门将落实多源比对、逐级校验，进一步夯实普查对象底册；在登记阶段，采取公式审核、人工审核、现场核实相结合的方式，对异常数据逐条回访核实。同时，逐级组织数据审核、核查和验收评估，按比例抽取普查小区开展事后质量抽查，客观评估基础数据质量。厦门还将健全数据质量追溯和问责机制，坚决防范和惩治统计造假、弄虚作假，对普查工作中的违纪违法行为依纪依法处理，保障普查数据真实、准确、可靠。 普查员进入农业生产经营单位开展入户登记工作。 普查数据取之于民、用之于民。根据《中华人民共和国统计法》和新修订的《全国农业普查条例》，对能够识别或者推断单个普查对象身份的资料，不得对外提供、泄露，不得用于统计以外的目的。普查数据采集、传输、存储系统落实网络安全等级保护要求，数据传输全程加密，对外公布的均为汇总资料。普查人员入户时将统一佩戴普查员证或普查指导员证，普查对象可主动查验证件。 按照全国统一安排，厦门将在2027年3月31日前完成入户登记。全市2881名普查指导员、普查员将逐户走访、逐项核实，为厦门留下一份真实、准确、完整的“三农”底账。 现场 “四农普”有哪些新变化？ 记者跟随普查员入户，为您揭秘 新年伊始，厦门市第四次全国农业普查入户登记正式启动，普查员带着证件、手持移动终端，走进厦门市涉农社区、田间大棚和农业经营主体，把新时代“三农”的真实家底一笔一笔记录下来。昨日，记者跟随普查员，看看“四农普”究竟怎么普查。 普查新增农业新质生产力等内容 “您好，我是普查员，这是我的普查证件。”在翔安区新店街道溪尾社区，普查员敲开农户陈先生的家门，先出示证件，再说明普查目的。屋内，陈先生已经拿出户口簿、土地承包经营权证等，配合核对家庭人口、土地流转、种植养殖和农业收入等情况。 “2026年这块田收了多少斤稻谷？”“您还有没有从事养殖、渔业等其他经营？”“还有其他非农业收入吗？”……普查员一边询问，一边根据陈先生回答在移动终端上录入信息，屏幕上的普查表逐项生成。普查内容既包括耕地面积、农业设施、粮食和重要农产品生产等传统指标，也新增了农业新质生产力、宜居宜业和美乡村建设等内容。新型经营主体、现代设施农业、智慧农业、多元化食物供给等新情况，都被纳入调查视野。 普查员来到农户的田间开展登记工作。 在一处田间，普查员对照经营台账，核实现代设施农业面积、种植品种、生产经营情况。卫星遥感、无人机航拍、移动终端采集、人工智能辅助……第四次全国农业普查正在用更科学的方法、更智能的手段，记录厦门农业农村发展的新变化。“我们通过无人机对地块边界和设施分布进行航拍；还有卫星遥感影像与实地核查数据相互印证。”据普查人员介绍，厦门已组织遥感测量组深入48个样本村开展水稻播种面积实地核查和拍照留证，并同步完成畜禽养殖设施空间勾画、经纬度定位。 普查数据传输全程加密 现场，AI也成为普查员的“随身助手”。依托普查业务知识库，普查人员可以随时查询普查方案、行业分类、亩产参考和填报口径。遇到土地流转、行业归属、标准时点等问题，系统能够快速检索权威依据，帮助普查员统一答复标准。“很多问题以前要翻方案、打电话确认，现在可以直接为农户提供标准化解答。”一名普查员说，AI的应用，让普查员可以更好地为普查对象提供高水平服务，获得高质量信息。 “对于需要入户核实的，我们坚持见人见地。”普查指导员表示，普查坚决杜绝闭门估算、照底册补填，必须通过实地走访和现场核实，把真实情况摸清楚。农业生产经营单位也可以选择互联网自主填报。入户过程中，信息安全始终是普查对象关心的问题。普查员明确告知，普查取得的单位和个人资料严格限定用于普查目的，不得对外提供、泄露，不得用于统计以外的目的。普查数据传输全程加密，对外发布的均为汇总资料，不包含能够识别或者推断单个普查对象身份的明细信息。 “对厦门而言，农业占比虽然不高，但在城市‘菜篮子’保供、城乡融合发展、对台农业交流合作、促进农民共同富裕等方面具有重要作用。”在入户登记现场，市第四次全国农业普查领导小组副组长、市统计局局长李薇告诉记者，农业普查每十年开展一次，第四次全国农业普查是新征程上“三农”领域的重大国情国力调查，既是对农业生产方式、农村发展面貌、农民生活变化的一次全面盘点，也是对粮食安全、乡村振兴、城乡融合等重大战略实施成效的一次集中检验。 李薇说，全市统计系统将坚决落实党中央、国务院决策部署和省、市工作要求，坚持依法普查、科学普查、真实普查，以高度负责的态度抓实抓细入户登记、数据审核、质量抽查等各环节工作，确保圆满完成第四次全国农业普查任务。（记者 沈彦彦 通讯员 颜艺芬 王慧祥） |</p>
+        </div>
+
+
+        <div class="reader-footer-actions">
+          <button type="button" class="btn-back" data-back-list="1">← 返回早报列表</button>
+          <button type="button" class="btn-copy" data-copy-url="http://xm.fjsen.com/2027-01/02/content_32309382.htm">复制原文链接</button>
+        </div>
+
+        <nav class="reader-nav-grid" aria-label="上下篇全文切换">
+          <button type="button" class="reader-nav-btn prev" data-open-article="article-16">
+            <span class="reader-nav-label">← 上一篇全文</span>
+            <span class="reader-nav-title">比亚迪2026年全球销量破460万辆夺冠，增速放缓至0.07%创六年新低</span>
+          </button>
+          <div></div>
+        </nav>
+      </article>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var THEME_KEY = "daily-news-theme";
+      var FONT_KEY = "daily-news-font";
+      var root = document.documentElement;
+      var toggleBtn = document.getElementById("theme-toggle");
+      var readerToggleBtn = document.getElementById("reader-theme-toggle");
+      var listView = document.getElementById("list-view");
+      var readerView = document.getElementById("reader-view");
+      var progressEl = document.getElementById("reader-progress");
+      var toastEl = document.getElementById("toast");
+      var toastTimer = null;
+      var savedListScrollY = 0;
+      var activeArticleId = null;
+
+      function getStored(key) {
+        try {
+          return localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function setStored(key, val) {
+        try {
+          localStorage.setItem(key, val);
+        } catch (e) {
+          /* ignore private WebView storage errors */
+        }
+      }
+
+      function applyTheme(theme) {
+        if (theme === "dark" || theme === "light") {
+          root.setAttribute("data-theme", theme);
+        } else {
+          root.removeAttribute("data-theme");
+        }
+      }
+
+      function toggleTheme() {
+        var current = root.getAttribute("data-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var nextTheme = current ? (current === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+        applyTheme(nextTheme);
+        setStored(THEME_KEY, nextTheme);
+      }
+
+      var savedTheme = getStored(THEME_KEY);
+      if (savedTheme === "dark" || savedTheme === "light") {
+        applyTheme(savedTheme);
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener("click", toggleTheme);
+      if (readerToggleBtn) readerToggleBtn.addEventListener("click", toggleTheme);
+
+      /* Font size control inside reader */
+      var fontBtns = document.querySelectorAll(".font-btn");
+      function applyFontSize(size) {
+        var valid = (size === "sm" || size === "md" || size === "lg") ? size : "md";
+        root.setAttribute("data-font", valid);
+        fontBtns.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-font-size") === valid);
+        });
+      }
+
+      var savedFont = getStored(FONT_KEY);
+      if (savedFont) applyFontSize(savedFont);
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var size = btn.getAttribute("data-font-size") || "md";
+          applyFontSize(size);
+          setStored(FONT_KEY, size);
+        });
+      });
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2000);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        showToast(ok ? "已复制原文链接" : "复制失败，请手动复制");
+      }
+
+      /* Section Tabs */
+      var tabButtons = document.querySelectorAll(".tab-btn");
+      var sections = document.querySelectorAll(".news-section");
+      var cards = document.querySelectorAll(".news-card");
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tab = btn.getAttribute("data-tab") || "all";
+          tabButtons.forEach(function (other) {
+            var active = other === btn;
+            other.classList.toggle("active", active);
+            other.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          sections.forEach(function (sec) {
+            var secCat = sec.getAttribute("data-section");
+            var visible = tab === "all" || secCat === tab;
+            sec.classList.toggle("hidden", !visible);
+            sec.hidden = !visible;
+          });
+          cards.forEach(function (card) {
+            var cardCat = card.getAttribute("data-category");
+            var visible = tab === "all" || cardCat === tab;
+            card.classList.toggle("hidden", !visible);
+            card.hidden = !visible;
+          });
+        });
+      });
+
+      /* Copy buttons */
+      document.querySelectorAll(".btn-copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var url = btn.getAttribute("data-copy-url") || "";
+          if (!url || url === "#") {
+            showToast("暂无可复制链接");
+            return;
+          }
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(url).then(function () {
+              showToast("已复制原文链接");
+            }).catch(function () {
+              fallbackCopy(url);
+            });
+          } else {
+            fallbackCopy(url);
+          }
+        });
+      });
+
+      /* Level-2 In-Page Reader Routing (#article-N) */
+      var readerArticles = document.querySelectorAll(".reader-article");
+
+      function updateProgress() {
+        if (!activeArticleId || !progressEl) return;
+        var docEl = document.documentElement;
+        var scrollTop = window.pageYOffset || docEl.scrollTop || 0;
+        var maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        progressEl.style.width = pct.toFixed(1) + "%";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+
+      function showReaderArticle(articleId, pushHash) {
+        var target = document.getElementById(articleId);
+        if (!target || !listView || !readerView) return false;
+
+        if (!activeArticleId) {
+          savedListScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+        }
+        readerArticles.forEach(function (art) {
+          var match = art.id === articleId;
+          art.classList.toggle("hidden", !match);
+          art.hidden = !match;
+        });
+        listView.classList.add("hidden");
+        readerView.classList.remove("hidden");
+        activeArticleId = articleId;
+
+        if (pushHash) {
+          try {
+            history.pushState({ articleId: articleId }, "", "#" + articleId);
+          } catch (e) {
+            window.location.hash = articleId;
+          }
+        }
+        window.scrollTo(0, 0);
+        updateProgress();
+        return true;
+      }
+
+      function closeReader(updateHistory) {
+        if (!listView || !readerView) return;
+        readerView.classList.add("hidden");
+        listView.classList.remove("hidden");
+        readerArticles.forEach(function (art) {
+          art.classList.add("hidden");
+          art.hidden = true;
+        });
+        activeArticleId = null;
+        if (progressEl) progressEl.style.width = "0%";
+
+        if (updateHistory && window.location.hash) {
+          try {
+            history.pushState(null, "", window.location.pathname + window.location.search);
+          } catch (e) {
+            window.location.hash = "";
+          }
+        }
+        window.scrollTo(0, savedListScrollY);
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach(function (el) {
+        el.addEventListener("click", function (ev) {
+          var targetId = el.getAttribute("data-open-article");
+          if (targetId && showReaderArticle(targetId, true)) {
+            ev.preventDefault();
+          }
+        });
+      });
+
+      var backTopBtn = document.getElementById("reader-back-top");
+      if (backTopBtn) {
+        backTopBtn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      }
+
+      document.querySelectorAll("[data-back-list]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeReader(true);
+        });
+      });
+
+      function syncFromLocationHash() {
+        var rawHash = (window.location.hash || "").replace(/^#/, "");
+        if (rawHash && rawHash.indexOf("article-") === 0 && document.getElementById(rawHash)) {
+          showReaderArticle(rawHash, false);
+        } else if (activeArticleId) {
+          closeReader(false);
+        }
+      }
+
+      window.addEventListener("popstate", syncFromLocationHash);
+      window.addEventListener("hashchange", syncFromLocationHash);
+      syncFromLocationHash();
+    })();
+  </script>
+</body>
+</html>
