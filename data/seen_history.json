@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T07:32:27.516319+00:00",
+  "updated_at": "2027-01-02T06:59:36.019267+00:00",
   "items": [
+    {
+      "url": "https://ithome.com/1/050/945.htm",
+      "title": "马斯克与杨立昆达成共识：大语言模型无法实时控制机器人",
+      "norm_title": "马斯克与杨立昆达成共识 大语言模型无法实时控制机器人",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "美国纽约州AI安全法等多州科技监管新规正式生效",
+      "norm_title": "美国纽约州ai安全法等多州科技监管新规正式生效",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic承认两年多来向第三方平台传输Claude聊天标题与位置数据",
+      "norm_title": "anthropic承认两年多来向第三方平台传输claude聊天标题与位置数据",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "AI录音厂商Plaud确认云存储遭未授权访问，部分录音及摘要泄露",
+      "norm_title": "ai录音厂商plaud确认云存储遭未授权访问 部分录音及摘要泄露",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/943.htm",
+      "title": "苹果拟为Apple Music引入AI歌单功能，测试版调用Gemini 3 Flash",
+      "norm_title": "苹果拟为apple music引入ai歌单功能 测试版调用gemini 3 flash",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/939.htm",
+      "title": "日立、索尼等11家日本企业联手学界补强芯片设计人才短板",
+      "norm_title": "日立 索尼等11家日本企业联手学界补强芯片设计人才短板",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://ithome.com/1/050/935.htm",
+      "title": "印度首富阿达尼宣布进军AI模型与算力服务，延伸千亿美元基建布局",
+      "norm_title": "印度首富阿达尼宣布进军ai模型与算力服务 延伸千亿美元基建布局",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://qbitai.com/2027/01/520456.html",
+      "title": "蚂蚁开源全双工语音模型LLaDA3.0-Live，采用扩散与自回归双轨架构",
+      "norm_title": "蚂蚁开源全双工语音模型llada3 0 live 采用扩散与自回归双轨架构",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "ai_tech"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/ck9ddqxx042do?at_campaign=rss&at_medium=RSS",
+      "title": "美以重启对伊朗大规模联合打击，动用“炸弹之母”并击中福尔多核设施",
+      "norm_title": "美以重启对伊朗大规模联合打击 动用 炸弹之母 并击中福尔多核设施",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DY0x1eU4zd0pZX2xQZHFSaHh0RW1nVVVKYkJKYTZRWU8tVE1LMVF5eFYyMFRzbHBFYUZmeFVZY0FnbHNkdDhOWWlVZzJiY3VLaVdLYTlmOGhJWFVjR0k0dUZIdVlJS1lO?oc=5",
+      "title": "美以空袭致伊朗多名高层身亡，以方称正评估最高领袖遇袭状况",
+      "norm_title": "美以空袭致伊朗多名高层身亡 以方称正评估最高领袖遇袭状况",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+      "title": "霍尔木兹海峡航运受阻，油轮遇袭风险推升国际油价飙升",
+      "norm_title": "霍尔木兹海峡航运受阻 油轮遇袭风险推升国际油价飙升",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tRFU1QnNIQUxZV1pyZmFRNFhFWmZxSlRPX2VBdWFRWS1LZDd0dk5WWXk5WFl5bU9pU0dhcDRTQ2xNaDk3TThraWxPM3A2Y2ZON0NWWEtMR1QwU095Z05GUG5BYVNkMW9l?oc=5",
+      "title": "战火波及中东航空与外交安全，美国上调七国旅行警告至最高级",
+      "norm_title": "战火波及中东航空与外交安全 美国上调七国旅行警告至最高级",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/cmkggry0lkxgo?at_campaign=rss&at_medium=RSS",
+      "title": "美接连对古巴与伊朗动武，国会民主党人酝酿弹劾特朗普",
+      "norm_title": "美接连对古巴与伊朗动武 国会民主党人酝酿弹劾特朗普",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqd2w0Mjh5SVdkOUVWSGF3Vkw2ajRjcFlrbm81amN1RkpRSkxMbkNXQ0otektEeUNWYjhud0s5Z2lBeG5SOHVSM245Y2lCNEFCY0E5RXc1MzBlUQ?oc=5",
+      "title": "伊朗战事再起，美国会民主党人欲弹劾特朗普 - 上观",
+      "norm_title": "伊朗战事再起 美国会民主党人欲弹劾特朗普",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_campaign=rss&at_medium=RSS",
+      "title": "以色列空袭加沙致至少20名巴勒斯坦人死亡",
+      "norm_title": "以色列空袭加沙致至少20名巴勒斯坦人死亡",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
+      "title": "英国正式实施“无烟一代”禁令，成欧洲首个终身禁售香烟国家",
+      "norm_title": "英国正式实施 无烟一代 禁令 成欧洲首个终身禁售香烟国家",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVSXJ2RjYyMG5nZGFtWDF6dGpyRXJaem5jNmZUWDBGUWhxcUU1WjJBbzBPaWV0eS0zWVZ4X0xfdTdmVDdLWWg3OHV5SGt5c0lQNzFIdDZQcVBJckxBNEd4aFliNTdlRVg3eVpZ?oc=5",
+      "title": "比亚迪2026年全球销量破460万辆夺冠，增速放缓至0.07%创六年新低",
+      "norm_title": "比亚迪2026年全球销量破460万辆夺冠 增速放缓至0 07 创六年新低",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qb09HSFdDd2xqWDdlRDJWTjU0dFFBRjFEZGRXS09JZ21nZTZmRzdUSDZzZHphbEIxRXQxUDhzcG4ySm9KM1gxTkdVZW1FNTNiR1pnWFZaVUEtd21aV2lrUw?oc=5",
+      "title": "我国第四次全国农业普查现场登记全面展开",
+      "norm_title": "我国第四次全国农业普查现场登记全面展开",
+      "seen_at": "2027-01-02T06:59:36.019267Z",
+      "category": "world_politics"
+    },
     {
       "url": "https://spacexsi.com/news/grok-5",
       "title": "Grok 5测试版发布，多智能体构建旧金山竞速游戏",
